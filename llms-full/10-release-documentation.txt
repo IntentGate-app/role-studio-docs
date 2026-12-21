@@ -1,0 +1,158 @@
+IntentGate Role Studio documentation, plain text: Release documentation
+Section of llms-full.txt; the entry point is llms.txt.
+
+------------------------------------------------------------------------
+
+Role Studio macOS 1.4.0 release notes
+=====================================
+Page id: rs.10.macos-1-4-0-release-notes
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/10-release-documentation/macos-1-4-0-release-notes.md
+Edition: Role Studio macOS
+Product version: 1.4.0
+Status: Accepted
+
+Role Studio macOS 1.4.0 is the first release under the name IntentGate Role Studio. It brings the role engineering workbench of the earlier RBAC Workbench versions to the Mac as a native, signed and notarised application, with the same analysis engine and the same data.
+
+| | |
+| Product | IntentGate Role Studio for macOS |
+| Version | 1.4.0 (build 1400020; signed with an Apple Developer ID and notarised by Apple; formal acceptance in progress) |
+| Status | In acceptance |
+| Requirements | A Mac with Apple silicon, macOS 11 Big Sur or later |
+| Distribution | Disk image signed with an Apple Developer ID and notarised by Apple, with a SHA-256 checksum file |
+
+WHAT IS NEW FOR MAC USERS
+
+Role Studio now opens in its own window with a Mac sidebar, toolbar and menus. The Go menu opens the main pages with Command-1 to Command-7, Settings (Command-comma) and Switch Project (Shift-Command-P) open Project & members, Edit › Find (Command-F) searches the current page, and Control-Command-S hides the sidebar. Opening the application a second time brings the existing window to the front. The application follows the Mac's Light or Dark appearance and respects Reduce Motion and Increase Contrast. It is signed and notarised, so macOS confirms where it comes from.
+
+The work starts on My Work, which lists what is waiting for you, and Notifications shows what has changed in the project. Role Studio macOS uses plain-language wording instead of specification codes. Business roles, Access profiles, Technical roles, Access findings and the role mining candidates are shown in tables that you can sort, filter and navigate with the keyboard, with a column chooser and a side panel for the selected row.
+
+Role mining has tabs for candidates, outliers, sensitive access and limitations, and the candidate panel explains each measure. On a Mac, the local operator can turn a candidate into a draft business role for further design; the draft still goes through the approval gates. Each role shows its approval path, its readiness checks and, when publication is blocked, the reason.
+
+Imports read a workbook worksheet by worksheet. Role Studio lists every worksheet with the data type it suggests, shows for each item it needs the column it would use and that column's first values, and lets you choose another column or another data type. Check all rows checks every row with the import's own rules before anything is imported, and the import is offered only after a check without problems. Your column choices are remembered for the next file with the same columns. See Imports [page rs.04.imports].
+
+On Project & members, the as-of date of a new project is filled in with today's date and can be picked from a calendar. Data quality names the area, the record, the problem and who corrects it in business terms, with the rule code as a reference, and shows the original quarantined rows on request. Role mining names each candidate's anchor in business terms, for example "Job function" followed by its code.
+
+A download never replaces an existing file in your Downloads folder, and File › Cancel Download stops a download that is running.
+
+Projects created with earlier RBAC Workbench versions open unchanged, because Role Studio keeps the data folder ~/Library/Application Support/RBAC Workbench.
+
+WHAT IS NEW IN BUILD 1400020
+
+Imports merge by default. Importing a file again updates only what that file delivered before and keeps what other files delivered; a record that two files deliver differently is kept as it was and listed on Data quality. To make one worksheet the complete content of its data type, choose Replace on the worksheet screen, read the list of earlier imports it replaces and confirm it. See Merge or replace [page rs.04.imports#merge-or-replace].
+
+HR extracts import with less preparation. Role Studio recognises more HR, Dutch, German and SAP column names, keeps the suggested columns when you choose another data type, and reads an organisation hierarchy delivered with one column per level. An assignment without its own job code or organisation unit takes them from its position. A job-code worksheet that names job functions without codes gives derived job function codes beginning DERIVED-JF-. Data quality, the Eligibility matrix and the Excel reports show whether a record came from a source file or was derived by Role Studio. Excel error cells, formulas without a saved result, date-formatted identifiers, a title row above the column names and a file without a readable worksheet are now reported in plain words. A project setting on Project & members recognises an organisation unit that names itself as its parent as the valid root.
+
+Role mining can also work top-down from HR structure alone. Choose the Mining method on the Role mining page: HR-driven mining proposes eligibility criteria per job function, cluster of job codes and organisation subtree, for people or, without named employees, for positions. Every such candidate is labelled "HR-only proposal: eligibility criteria only, not validated access", and a role promoted from it is blocked from production, assignments and export until validated access is designed. See Role mining [page rs.04.role-mining#top-down-hr-driven-mining].
+
+KNOWN LIMITATIONS
+
+- XLSX imports are limited by a per-workbook memory budget (about 1.2 million unstyled cells; a 25,000-identity unstyled SAP export fits). Styled or dated exports fit fewer rows. For full-scale SAP extracts, use CSV.
+- Downloads to exFAT or FAT volumes. If your Downloads folder is on a volume formatted as exFAT or FAT (for example some USB sticks or SD cards), Role Studio saves an export there directly under its file name, so the file is visible before it is complete. Open or copy it only after the notice "Saved to Downloads", which then says that the file was visible while it was being written. Keep your Downloads folder on your Mac's own disk (APFS or Mac OS Extended), which is the macOS default; downloads there are not affected.
+- At 200 percent zoom, all controls remain reachable with the keyboard, and the page scrolls sideways.
+- Some pages still show technical values, such as finding classes, in their original form.
+- Approvals are not recorded on a Mac with a single local operator, and IGA packages remain drafts while no approved evidence system is integrated.
+
+Known limitations [page rs.10.known-limitations] lists all limitations of this release with what to do instead.
+
+INSTALL OR UPGRADE
+
+New users follow Install Role Studio on a Mac [page rs.02.macos-installation]. Users of an earlier version follow Upgrade Role Studio on a Mac [page rs.02.macos-upgrade] and make a backup of the data folder first.
+
+Related pages: Compatibility [page rs.10.compatibility], Known limitations [page rs.10.known-limitations], What Role Studio is [page rs.01.what-is-role-studio].
+
+
+------------------------------------------------------------------------
+
+Version compatibility
+=====================
+Page id: rs.10.compatibility
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/10-release-documentation/compatibility.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+This page states which systems each edition runs on and how projects carry over between versions.
+
+Role Studio macOS 1.4.0 runs on Macs with Apple silicon and macOS 11 Big Sur or later. The release is built only for Apple silicon; there is no build for Intel-based Macs. It is distributed as a disk image signed with an Apple Developer ID and notarised by Apple.
+
+Role Studio stores its projects in the data folder of the earlier RBAC Workbench product, ~/Library/Application Support/RBAC Workbench, and the folder keeps that name. Projects created with earlier RBAC Workbench versions on the same Mac user account therefore open in Role Studio 1.4.0 without an export or import step. Quit the earlier version before you start Role Studio; two copies cannot use the same data at the same time, and Role Studio refuses to start while another copy is open.
+
+Before you go back to an earlier version, ask support whether that version can open data that Role Studio 1.4.0 has used, and keep a copy of the data folder made while Role Studio was not running.
+
+
+------------------------------------------------------------------------
+
+Known limitations
+=================
+Page id: rs.10.known-limitations
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/10-release-documentation/known-limitations.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+This page lists what Role Studio macOS 1.4.0 does not do, or does only within limits, so that you can plan around it. Each item says what to do instead.
+
+DATA AND IMPORTS
+
+XLSX imports are limited by a per-workbook memory budget (about 1.2 million unstyled cells; a 25,000-identity unstyled SAP export fits). Styled or dated exports fit fewer rows. For full-scale SAP extracts, use CSV.
+
+A text file may have at most 3,000,000 data rows per sheet or file. When a limit is reached, the message names it. Split the extract or deliver it as CSV.
+
+Dates in month-first order, such as 12/31/2025, are read day first. They are either quarantined as unreadable or read as a different date. Deliver dates as YYYY-MM-DD, or convert month-first dates before importing.
+
+An import merges by source: a source is a file name together with its worksheet. A re-import updates only what the same file and worksheet delivered before, so a corrected extract under a new file name does not remove the records of the old one, and records it delivers with different values are set aside for review. Give corrected extracts the same file name, or choose Replace on the worksheet screen to make one worksheet the complete content of its data type (see Merge or replace [page rs.04.imports#merge-or-replace]).
+
+Accounts are matched to people by person key, alias and recorded override. Matching by email address, user principal name or domain account name for selected applications cannot be configured on a Mac. Deliver such identifiers as aliases (see Account correlation [page rs.05.account-correlation]).
+
+Role Studio macOS does not pseudonymise data on import. Leave names and other details that the work does not need out of the extracts.
+
+GOVERNANCE AND OUTPUTS
+
+On a Mac, with a single local operator, approvals are not recorded. Gate decisions need a governance party resolved by the register and an approver other than the designer. Prepare the design on the Mac and have it approved by the responsible people.
+
+No approved evidence system is integrated in this release. Recorded approval evidence stays pending when it is verified, so IGA packages are always drafts and production publication fails closed. Do not use a draft package to configure production access.
+
+Advanced role mining is not part of this release.
+
+THE MAC
+
+Role Studio macOS runs on Macs with Apple silicon and macOS 11 or later. It is not offered for Intel-based Macs.
+
+If your Downloads folder is on a volume formatted as exFAT or FAT (for example some USB sticks or SD cards), Role Studio saves an export there directly under its file name, because such a volume cannot complete the save in one step. While the file is being written, it is already visible in Downloads under its name before it is complete. The notice "Saved to Downloads" appears only when the file is complete and checked, and says that the file was visible while it was being written. Open or copy the file only after that notice. Keep your Downloads folder on your Mac's own disk (APFS or Mac OS Extended), which is the macOS default, to avoid this.
+
+If OneDrive synchronises a folder on the Mac, the OneDrive target is listed first under Reports and publishing and is selected by default. Check the publication target before you publish, and choose This computer unless publishing to OneDrive has been agreed. The same folder is offered as an import source on the Imports page. The OneDrive page, which browses OneDrive and document libraries with a Microsoft 365 sign-in, is not available on a Mac.
+
+There is no action that deletes a single project. Archive finished projects, and delete the whole data folder when the data must go (see Data folder and backup on a Mac [page rs.06.macos-data-folder-and-backup]).
+
+The data folder must stay on the Mac's own storage. When it starts, Role Studio refuses to use a data folder whose path contains OneDrive, SharePoint, Dropbox, iCloud or CloudStorage, in any letter case. This check reads only the folder's path, so it does not detect every synchronised folder: iCloud Drive's own folder, ~/Library/Mobile Documents, is not recognised, for example, and neither is a folder that a sync service synchronises under another name. Keep the data folder outside iCloud Drive, Google Drive, OneDrive, Dropbox and any other synchronisation service, because a database that is synchronised while it is in use can be damaged.
+
+If the database and the files in the data folder come from different moments, for example after only part of the data folder was restored, generating reports can fail with "Conflict - nothing was saved: this item already exists" although one report file was written. In that case the message is inaccurate. Quit Role Studio, restore the whole data folder from one backup and generate again (see Common errors in the application [page rs.08.common-errors]).
+
+ACCESSIBILITY
+
+At 200 percent zoom the page scrolls sideways, and all controls remain reachable with the keyboard. Choose a smaller zoom level with View › Zoom Out (Command-−) if you prefer to see the whole width of a page.
+
+Some pages still show technical values, such as finding classes, in their original form.
+
+Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts] describes how Role Studio follows the accessibility settings of the Mac.
+
+Related pages: Release notes [page rs.10.macos-1-4-0-release-notes], Compatibility [page rs.10.compatibility], Algorithms and limitations [page rs.09.algorithms-and-limitations].
+
+
+------------------------------------------------------------------------
+
+Upgrade guidance
+================
+Page id: rs.10.upgrade-guidance
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/10-release-documentation/upgrade-guidance.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+This page points to the right upgrade procedure for your edition and says what to check before and after an upgrade.
+
+For Role Studio macOS, follow Upgrade Role Studio on a Mac [page rs.02.macos-upgrade]. In short: back up the data folder, quit Role Studio, replace the application from the new disk image and open it again. Projects from earlier releases, including projects created with earlier RBAC Workbench versions, open unchanged. Going back to an earlier release means restoring the backup made before the upgrade.
+
+Before any upgrade, read the release notes [page rs.10.macos-1-4-0-release-notes] and Known limitations [page rs.10.known-limitations] of the new release, and make sure no import or report generation is running. After the upgrade, open a project, check that its imports, roles and audit trail are there, and check that the audit trail reports its records as intact.
+
+Related pages: Upgrade Role Studio on a Mac [page rs.02.macos-upgrade], Compatibility [page rs.10.compatibility].

@@ -1,0 +1,24 @@
+Start here: Role Studio macOS from installation to deliverables
+===============================================================
+Page id: rs.start-here
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/start-here-macos.md
+Edition: Role Studio macOS
+Product version: 1.4.0
+Status: Accepted
+
+This page is the route through the documentation for a pilot or a first engagement with Role Studio macOS. Follow the steps in order. Each step names the page that holds the procedure; this page adds no instructions of its own. Documentation contents [page rs.contents-macos] lists every page, and Role Studio macOS [page rs.macos] introduces the edition.
+
+| Step | What you do | Read |
+| 1. Check the fit | Confirm that a desktop application for one role engineer, which keeps all data on one Mac, suits the work | Run a role engineering pilot on a Mac [page rs.03.macos-pilot-guide], What Role Studio macOS can do [page rs.01.macos-capabilities], Who Role Studio is for and which edition to choose [page rs.01.audiences-and-edition-choice], Practical use cases for IAM consultants [page rs.01.consultant-use-cases], Architecture and supported environments [page rs.01.architecture] |
+| 2. Prepare the Mac | Put the security measures in place before any real workforce data reaches the Mac, and agree them with the data owner | Security and privacy on a Mac [page rs.07.macos-security-and-privacy], Data handling and synthetic data [page rs.07.data-handling], Security and compliance control mapping [page rs.07.macos-control-mapping] |
+| 3. Install | Install the application from the disk image and check the download | Install Role Studio on a Mac [page rs.02.macos-installation], Version compatibility [page rs.10.compatibility] |
+| 4. First start | Open the application, find your way around and practise with fictional data | First start on a Mac [page rs.03.first-start-macos], Try Role Studio with demonstration data [page rs.03.demonstration-data], Understand the dashboard [page rs.03.understanding-the-dashboard] |
+| 5. Create a project | Create a separate project for the engagement | Create a project [page rs.03.create-a-project] |
+| 6. Prepare and import data | Prepare the HR, access and SAP extracts, import them in the recommended order and review the rows that were set aside | Prepare HR and access data for a Mac project [page rs.05.macos-data-preparation], Import file formats [page rs.05.import-file-formats], Import field reference [page rs.05.macos-import-field-reference], HR extracts [page rs.05.hr-extracts], SAP role extracts [page rs.05.sap-role-extracts], Matching accounts to people [page rs.05.account-correlation], Import your first HR and access data [page rs.03.import-your-first-data], Imports [page rs.04.imports], Data quality [page rs.04.data-quality] |
+| 7. Mine and design roles | Run role mining, read the candidates and outliers, and turn a candidate into a draft role | Run your first role analysis [page rs.03.first-role-analysis], Role mining [page rs.04.role-mining], Promote a mining candidate to a draft role [page rs.04.promote-a-candidate], Business roles [page rs.04.business-roles], Role mining methods and their limits [page rs.09.algorithms-and-limitations] |
+| 8. Produce the deliverables | Generate the reports, the design workbook and the IGA package, then download or publish them to a target you checked | Deliverables of Role Studio on a Mac [page rs.01.macos-deliverables], Reports and publishing [page rs.04.reports-and-publishing], Design Workbook (offline review and bulk edit) [page rs.04.design-workbook], Design Workbook sheets [page rs.09.design-workbook-sheets], Vendor-neutral IGA package [page rs.05.iga-package], Approvals and publication readiness [page rs.04.approvals-and-publication] |
+| 9. Back up | Back up the data folder regularly and before every upgrade, and know how to restore and how to delete the data at the end | Data folder and backup on a Mac [page rs.06.macos-data-folder-and-backup], Upgrade Role Studio on a Mac [page rs.02.macos-upgrade] |
+| 10. Troubleshoot | Read a message, find the log file and send support information | Start-up and service messages on a Mac [page rs.08.macos-start-up-messages], Common errors in the application [page rs.08.common-errors], Log file and support information on a Mac [page rs.08.macos-log-file], Performance guidance [page rs.08.performance] |
+| 11. Know the limits | Check what this version does not do, or does only within limits, before you promise a result | Known limitations [page rs.10.known-limitations], Role Studio macOS 1.4.0 release notes [page rs.10.macos-1-4-0-release-notes] |
+
+Terms are defined in the glossary [page rs.01.glossary]. Every page states the edition and version it describes and carries a notice under its title while the release is in acceptance.

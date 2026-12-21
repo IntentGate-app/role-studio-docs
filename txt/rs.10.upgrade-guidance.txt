@@ -1,0 +1,15 @@
+Upgrade guidance
+================
+Page id: rs.10.upgrade-guidance
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/10-release-documentation/upgrade-guidance.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+This page points to the right upgrade procedure for your edition and says what to check before and after an upgrade.
+
+For Role Studio macOS, follow Upgrade Role Studio on a Mac [page rs.02.macos-upgrade]. In short: back up the data folder, quit Role Studio, replace the application from the new disk image and open it again. Projects from earlier releases, including projects created with earlier RBAC Workbench versions, open unchanged. Going back to an earlier release means restoring the backup made before the upgrade.
+
+Before any upgrade, read the release notes [page rs.10.macos-1-4-0-release-notes] and Known limitations [page rs.10.known-limitations] of the new release, and make sure no import or report generation is running. After the upgrade, open a project, check that its imports, roles and audit trail are there, and check that the audit trail reports its records as intact.
+
+Related pages: Upgrade Role Studio on a Mac [page rs.02.macos-upgrade], Compatibility [page rs.10.compatibility].

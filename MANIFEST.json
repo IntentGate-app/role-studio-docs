@@ -1,0 +1,844 @@
+{
+ "base_url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/",
+ "built": "2026-12-21",
+ "edition_set": [
+  "macos"
+ ],
+ "files": {
+  "CHANGELOG.md": {
+   "bytes": 157,
+   "sha256": "f954e3ca5b99cecc308c313cbe45157c73c3c64bb53256f93787c42197f8f963"
+  },
+  "README.md": {
+   "bytes": 2307,
+   "sha256": "d9b3fdcb274de94b54ecf89dd9090b9dec6e7abb0afbef54eecd66798b10d6dd"
+  },
+  "docs-index.json": {
+   "bytes": 91580,
+   "sha256": "e48464e9a23159c515300186720403c407e7ce1609d9b0220e447ba9e8202ef2"
+  },
+  "docs/01-product-overview/architecture.md": {
+   "bytes": 2466,
+   "sha256": "3092b8af5ec16575e75c0fe8e5fd02f587d0bdc964d7cc76dff9a27c2a38dd24"
+  },
+  "docs/01-product-overview/audiences-and-edition-choice.md": {
+   "bytes": 6860,
+   "sha256": "57d64d3e2edf3437400d5f5110106ac1d0e869322dcb00e80bd0938f814b3472"
+  },
+  "docs/01-product-overview/consultant-use-cases.md": {
+   "bytes": 8185,
+   "sha256": "f0b1c3326af8820acab2a486c63d5132544e06d240997f4d894810f38c8b2ae7"
+  },
+  "docs/01-product-overview/glossary.md": {
+   "bytes": 6581,
+   "sha256": "31a982aa96035867bf0e6728425ca1136144df37a2abefd7225d1d8f9adf6509"
+  },
+  "docs/01-product-overview/macos-capabilities.md": {
+   "bytes": 37379,
+   "sha256": "118d062b1def96834c545383bc3a134c494569148344c692cb126ada6c5ca8c2"
+  },
+  "docs/01-product-overview/macos-deliverables.md": {
+   "bytes": 6813,
+   "sha256": "07c7165c19c069863f7966cc20c3308af715754c58061315dbc746349d7c23e9"
+  },
+  "docs/01-product-overview/purpose-value-and-lifecycle.md": {
+   "bytes": 5149,
+   "sha256": "ea9760eb483eb99646e55140087fc099f00c2d565902ca2aca344b5a6a9d6428"
+  },
+  "docs/01-product-overview/what-is-role-studio.md": {
+   "bytes": 4211,
+   "sha256": "7399957b68af5ce45ad0810f36f3f3cc85c3c9b428fb90b2c2bb0197bf8f5459"
+  },
+  "docs/02-installation-and-deployment/macos-installation.md": {
+   "bytes": 4403,
+   "sha256": "8f4cde2d75b9c12c9d7ad3aab25d8233606d52ffb4b973c505a0492cf5a3246f"
+  },
+  "docs/02-installation-and-deployment/macos-upgrade.md": {
+   "bytes": 3008,
+   "sha256": "200fedfa2db4e70bb4737349c8c5d07f30c163f10ff8d8304f6713a86af56daa"
+  },
+  "docs/03-getting-started/create-a-project.md": {
+   "bytes": 3955,
+   "sha256": "c55467b5085d92e0a72f2711945f94cc665c7ebe77461b07239a4ae322f018cd"
+  },
+  "docs/03-getting-started/demonstration-data.md": {
+   "bytes": 3569,
+   "sha256": "49ea68aba29d298f430c1b5d24d25ee109eef2f92163ccb680541370b7d956a7"
+  },
+  "docs/03-getting-started/first-role-analysis.md": {
+   "bytes": 5100,
+   "sha256": "e371f5d119bfed53e99589847420e8b5a8a9b749b44c91ec090019577c47d62b"
+  },
+  "docs/03-getting-started/first-start-macos.md": {
+   "bytes": 6247,
+   "sha256": "cca2647d2f96277e06802fa26f2b32bb56ead047365cdce693b3ec9554622448"
+  },
+  "docs/03-getting-started/import-your-first-data.md": {
+   "bytes": 7353,
+   "sha256": "2b7d72f95c27c28aa0b88ae217612f201fefad0b034ce00ac04212e0cb560b27"
+  },
+  "docs/03-getting-started/macos-pilot-guide.md": {
+   "bytes": 9030,
+   "sha256": "b915c425b5e637e569ebc066adbc868155b2786ca8b8e240a5a67602bbf541c8"
+  },
+  "docs/03-getting-started/understanding-the-dashboard.md": {
+   "bytes": 4700,
+   "sha256": "9d5ffcd621eeca82ccd375d436e62b58ede54b0b8832af22cd3512174bc82ffe"
+  },
+  "docs/04-user-manual/access-findings.md": {
+   "bytes": 6197,
+   "sha256": "1cf55c4bd725b7fae1f7c920eb14c4b53f5ad098de2055d5424c23d29c47c6c0"
+  },
+  "docs/04-user-manual/access-profiles.md": {
+   "bytes": 4620,
+   "sha256": "60bb371bba148339a255755b67998db4425daef07ba96eea07fb370e5796a2fb"
+  },
+  "docs/04-user-manual/approvals-and-publication.md": {
+   "bytes": 6405,
+   "sha256": "509669e19791a2356a2f2f7445a2aca2d362ae8e760aa7eb839e4b68369fe8b9"
+  },
+  "docs/04-user-manual/audit-trail.md": {
+   "bytes": 5793,
+   "sha256": "a3493f0ee10623105740585cd42be3c7bea16922e6895c0a8d133591575da400"
+  },
+  "docs/04-user-manual/birthright-access.md": {
+   "bytes": 4835,
+   "sha256": "c288d65932c1a2c95e4bcccabd50647ac33ced7372ea838bd054304f389cb424"
+  },
+  "docs/04-user-manual/business-roles.md": {
+   "bytes": 8291,
+   "sha256": "aabd2c149eab710bdcb6400f51777573b7e72aaac22a9ff8726c8f25988ca790"
+  },
+  "docs/04-user-manual/dashboard.md": {
+   "bytes": 5931,
+   "sha256": "d74ec8db59b99b22b0c92ceddabad4a3a64979fe16cde29dc3a1ee1b72c558a1"
+  },
+  "docs/04-user-manual/data-quality.md": {
+   "bytes": 11816,
+   "sha256": "9c8cdfae2e3dee1b8df33a675cb78489fe876ddbb9af2cc697459b089b7c6934"
+  },
+  "docs/04-user-manual/design-workbook.md": {
+   "bytes": 4984,
+   "sha256": "718b7fe33fe46b3ca52418fe925e8da8ee6e5d117b2586a1c40991139a73889d"
+  },
+  "docs/04-user-manual/eligibility.md": {
+   "bytes": 6175,
+   "sha256": "3543f363a408f60e90979b813ad18841de1c9549d48f0d02fb164bb112e404e9"
+  },
+  "docs/04-user-manual/example-joiner-and-mover.md": {
+   "bytes": 7947,
+   "sha256": "29ac0cfdddce7eb0898efc2742fcc4f092cc6f1d9a880ed57ec08e46f2d2b793"
+  },
+  "docs/04-user-manual/imports.md": {
+   "bytes": 17254,
+   "sha256": "6292b5b76f4749bb9fc0059a9819c61c9c7372d79d821da0ec602aa977528c21"
+  },
+  "docs/04-user-manual/lifecycle-simulation.md": {
+   "bytes": 7803,
+   "sha256": "7ddfc549bf6e4d82a60f8a20113a4a4d680df9f9a2758257ba10ba09c83ddb46"
+  },
+  "docs/04-user-manual/my-access.md": {
+   "bytes": 3882,
+   "sha256": "427988d3a69408420573888b4bfa3c330c3970085620cd9478ff516c019b81ce"
+  },
+  "docs/04-user-manual/my-work.md": {
+   "bytes": 7550,
+   "sha256": "f10e1e078981bca9981b1b913c9da1a464dc41b5d0c0606608f9d58814811807"
+  },
+  "docs/04-user-manual/notifications.md": {
+   "bytes": 4078,
+   "sha256": "2e9df007fe480eb88ab2c4494f0c80b99f92e4a9b921ec3442fdf7edc10db467"
+  },
+  "docs/04-user-manual/project-and-members.md": {
+   "bytes": 6939,
+   "sha256": "324bde7258a9472faec0205b56c6e3fec7ab49b1247c5e1ac4f51f2c16e9c9c8"
+  },
+  "docs/04-user-manual/promote-a-candidate.md": {
+   "bytes": 7150,
+   "sha256": "ee0614709ac2c26b0a6848cef7907acff9974c0a9a3ca2f1793eb7eb15a47dbd"
+  },
+  "docs/04-user-manual/rbac-mapping.md": {
+   "bytes": 4009,
+   "sha256": "969f39b5b4696953e2e3fb5a920beb0c3752f06a2abb8a0c563c99852de56ab3"
+  },
+  "docs/04-user-manual/reports-and-publishing.md": {
+   "bytes": 9286,
+   "sha256": "c475d82375c50c62285c46e4f41a5354ffdda1eec4dac3aa29313e484d2d049d"
+  },
+  "docs/04-user-manual/reports-for-you.md": {
+   "bytes": 4260,
+   "sha256": "fbed4089e905dc7ceeeed6bb5f3c61b9cd8c30808d4f70ae8482223aa93119d6"
+  },
+  "docs/04-user-manual/responsibilities.md": {
+   "bytes": 8127,
+   "sha256": "fb26f7e6306ad67ad9f960b9d33207ac9aefc2d4c916d1a65976304512453eb1"
+  },
+  "docs/04-user-manual/role-detail.md": {
+   "bytes": 8847,
+   "sha256": "2bb2f61a820625c4d050c61bf08366aa270c90ad185e0c4fdc40acb613586423"
+  },
+  "docs/04-user-manual/role-mining.md": {
+   "bytes": 17076,
+   "sha256": "b90ac8521edfbeadc02b9b730ad7c08ac62ce064fd362226ade2424ad9b0a907"
+  },
+  "docs/04-user-manual/segregation-of-duties.md": {
+   "bytes": 6837,
+   "sha256": "ab0785fb91f17439fd64702af1e42c00a5a4ffdc2b9676b85e3e93e18d2d5168"
+  },
+  "docs/04-user-manual/technical-roles.md": {
+   "bytes": 6883,
+   "sha256": "80e6992f215c34869eac71f7be5d757c711d49e7c92808d4443c0f832980dcab"
+  },
+  "docs/05-integration-guide/account-correlation.md": {
+   "bytes": 3735,
+   "sha256": "cefe71675694677a9f72495296e6403c57483080da9c9d8b24922d69658b052d"
+  },
+  "docs/05-integration-guide/hr-extracts.md": {
+   "bytes": 5255,
+   "sha256": "f0529b1bbffd1e7cee61bf330bec8f53d20f904240ec02efc8fe3f008d857847"
+  },
+  "docs/05-integration-guide/iga-package.md": {
+   "bytes": 4107,
+   "sha256": "17f9321a28584356ff5ba257acf2588867d50aaba87a7cb1502cdb696092d237"
+  },
+  "docs/05-integration-guide/import-file-formats.md": {
+   "bytes": 6989,
+   "sha256": "ed042909583d7a404903f84d8ee54307881eb4d4a1cc2627037f774f499871dc"
+  },
+  "docs/05-integration-guide/macos-data-preparation.md": {
+   "bytes": 9282,
+   "sha256": "54e013ebc6f0263c0802ac8d0ab796151d09d6b7719ef0e6e74a2f173c467453"
+  },
+  "docs/05-integration-guide/macos-import-field-reference.md": {
+   "bytes": 18613,
+   "sha256": "0c29fa21931f0ecdc0e1a4cad6bc8f9cd22fa57ba7b8d599dc915e7fdab63824"
+  },
+  "docs/05-integration-guide/sap-role-extracts.md": {
+   "bytes": 4044,
+   "sha256": "cc1baa3b6a0bc0367df86ed36508183a3f02169fe5b9355664e9c94019f1e008"
+  },
+  "docs/06-administration/access-roles.md": {
+   "bytes": 5200,
+   "sha256": "d4c6a28b3874f5e80cd5d8ac85459c78a787a7efdfacc77869b8c85fc407c177"
+  },
+  "docs/06-administration/macos-data-folder-and-backup.md": {
+   "bytes": 6551,
+   "sha256": "63d75d628ced0b5d6d9fd25200aa76d643687245453a913f012dcc1e7ace9c2d"
+  },
+  "docs/07-security-and-privacy/data-handling.md": {
+   "bytes": 4469,
+   "sha256": "480d2469a902973408c6d60f13d572ae729729542f2ebe0810b3101948431162"
+  },
+  "docs/07-security-and-privacy/macos-control-mapping.md": {
+   "bytes": 18520,
+   "sha256": "f9084bf25cf9417f168b30760484e5eb68e0d8da6584c57e2db70edba3a27f5a"
+  },
+  "docs/07-security-and-privacy/macos-security-and-privacy.md": {
+   "bytes": 5491,
+   "sha256": "0cb93bbf8977205d5c4dc7ae60352ca9deef53b249f91538ef5e9853e44cb41b"
+  },
+  "docs/08-operations-and-troubleshooting/common-errors.md": {
+   "bytes": 7023,
+   "sha256": "7051db84e8914c8c46b2648ce676b05fb5285d56f49b385fe21b4c241f5ef96b"
+  },
+  "docs/08-operations-and-troubleshooting/macos-log-file.md": {
+   "bytes": 2546,
+   "sha256": "65ff56ceb2523df94c02e20fe4bf2a3f7e89888a3b28c672fa9f313f26414503"
+  },
+  "docs/08-operations-and-troubleshooting/macos-start-up-messages.md": {
+   "bytes": 5644,
+   "sha256": "61ddc5725c5011475200c0681d2a65834299e31364ad051533efb5963b65a012"
+  },
+  "docs/08-operations-and-troubleshooting/performance.md": {
+   "bytes": 2614,
+   "sha256": "076c0129a51554cd3abbee8fdf365ed7b5abc6c8eb37206463b32eb078b8d5c5"
+  },
+  "docs/09-technical-reference/algorithms-and-limitations.md": {
+   "bytes": 4312,
+   "sha256": "b61e371791e6fe341d1e28cf2c1fe18f3a493b5f08a06ea3f94f18710f06cfa5"
+  },
+  "docs/09-technical-reference/data-model.md": {
+   "bytes": 4751,
+   "sha256": "b021a8632de6c2e85f50894d6ba26f5f29c61dda74204f34e2dbc987975aca34"
+  },
+  "docs/09-technical-reference/design-workbook-sheets.md": {
+   "bytes": 11445,
+   "sha256": "8149c01eae1bd8fd4ad0d3f73f58008a946511561da78997f0fa4c390811fc2f"
+  },
+  "docs/09-technical-reference/macos-menus-and-shortcuts.md": {
+   "bytes": 5543,
+   "sha256": "e32ec2d9b98a31af97979fbe2ae3524388c986b0a02edfd20f21c1b3de83c2f6"
+  },
+  "docs/09-technical-reference/navigation-map.md": {
+   "bytes": 4329,
+   "sha256": "25ce5fde68ba8194e876134cbce6ec24984e00c3630cf9b83de4e7afcce9bc72"
+  },
+  "docs/09-technical-reference/workspace-configuration.md": {
+   "bytes": 3101,
+   "sha256": "ab73540fef1b9efdd0f952d86c7bac50363a30fbacc0a775193cf0bd47109460"
+  },
+  "docs/10-release-documentation/compatibility.md": {
+   "bytes": 1393,
+   "sha256": "5a2ce7ce257f7edcd4d657a59f6cbe41d553546041e1d9ca3a8d9b77d2739824"
+  },
+  "docs/10-release-documentation/known-limitations.md": {
+   "bytes": 5951,
+   "sha256": "889e69f26d9d30730bfdd833a37514f5e35f04172faa0fcdda91fdc7d93915f6"
+  },
+  "docs/10-release-documentation/macos-1-4-0-release-notes.md": {
+   "bytes": 7317,
+   "sha256": "a93303ad85ddedcf6aca94c20eedc2f1168309641db71ce8444ee770368a8531"
+  },
+  "docs/10-release-documentation/upgrade-guidance.md": {
+   "bytes": 1359,
+   "sha256": "9b5c19cfe2da9839d185e24637cd8a0682922cde678928dfc3c856aaf7c080fe"
+  },
+  "docs/contents-macos.md": {
+   "bytes": 16319,
+   "sha256": "467ea74f937362c25499f2cb32f0b735ad982be7d828a9a8a1014528a38a754d"
+  },
+  "docs/images/macos/access-findings-overview-annotated.png": {
+   "bytes": 401361,
+   "sha256": "1e0ae152ea9421dfefea1312fe28af6d37eac75f8a1558bd7be56d223809c24c"
+  },
+  "docs/images/macos/access-findings-overview.png": {
+   "bytes": 409238,
+   "sha256": "97fb95de9c170d2b7e8470737418a6ce3c06cf130223c3d819b4baa42210be52"
+  },
+  "docs/images/macos/access-profiles-list-annotated.png": {
+   "bytes": 352580,
+   "sha256": "25ca9d99783ab8ea2c720496cd7a64e7468973e74e6bd9dcf0abbbf51129f305"
+  },
+  "docs/images/macos/access-profiles-list.png": {
+   "bytes": 361522,
+   "sha256": "5edb170bfadecea62da3320217a050258faa1e857ea0537267fac092d93a461c"
+  },
+  "docs/images/macos/account-menu-local-operator-annotated.png": {
+   "bytes": 185367,
+   "sha256": "a36ba69dfa9aca16f778cf8d51244cd3401d41df9284195bb64cb56dc94efd8e"
+  },
+  "docs/images/macos/account-menu-local-operator.png": {
+   "bytes": 187286,
+   "sha256": "95828b5d7a931fe11b9bd6267abaea370fc6b1b27641d91bda49ddf0417feb67"
+  },
+  "docs/images/macos/audit-trail-chain-status-and-filters-annotated.png": {
+   "bytes": 101381,
+   "sha256": "750635eb82a0c293e05b282190754e9645baee38daa115dbb68d72cb30c5e916"
+  },
+  "docs/images/macos/audit-trail-chain-status-and-filters.png": {
+   "bytes": 102440,
+   "sha256": "f55c5eff625de460bedc888a979e83c35799fdb6ab968af6e8804c28ee4cb4f2"
+  },
+  "docs/images/macos/business-roles-catalogue.png": {
+   "bytes": 398152,
+   "sha256": "f3e0e0cf111b2df672ff5fee920e7c3fc7f317c75ef391ad345101a02cb736ba"
+  },
+  "docs/images/macos/business-roles-side-panel-annotated.png": {
+   "bytes": 489952,
+   "sha256": "9ca1f2d5166d284579b8757c4cc5dd2d2a169fceda78b18a6ad9212df22d2443"
+  },
+  "docs/images/macos/business-roles-side-panel.png": {
+   "bytes": 501507,
+   "sha256": "947410e84e75a2df81efde8370b42ceef4f797b716b3e04b9b2c49035ad7ee7c"
+  },
+  "docs/images/macos/dashboard-demonstration-data-loaded-annotated.png": {
+   "bytes": 450305,
+   "sha256": "f4e3f24da9f5b9a2c31d57cd2e4e71a49d4b3acc89e7a6e94aeea669f8c7f698"
+  },
+  "docs/images/macos/dashboard-demonstration-data-loaded.png": {
+   "bytes": 459094,
+   "sha256": "95c9badad0ece18118f92bb3ff202329dcca7ff7abac5c0d2d8bc9ec1a6662f4"
+  },
+  "docs/images/macos/dashboard-empty-project.png": {
+   "bytes": 207063,
+   "sha256": "1a155f837911ce510b8628ffd869a257efe9faf40de03b93cdaeb391b21c961d"
+  },
+  "docs/images/macos/eligibility-matrix-overview-annotated.png": {
+   "bytes": 255390,
+   "sha256": "d16aa3c37a45aac9fc1b8476edb923faae3ade91e76a8f4af9be6209aad5989e"
+  },
+  "docs/images/macos/eligibility-matrix-overview.png": {
+   "bytes": 259834,
+   "sha256": "3ccb54f9878d224d86d4e0a685344e352f4342f1b588553f2a5a1d2e22787b8a"
+  },
+  "docs/images/macos/getting-started-guide-review-and-stop-annotated.png": {
+   "bytes": 460567,
+   "sha256": "ce7948dd1229b844a82f41cfffc7c1f8333efe3d9e981f4a294d89711e42beec"
+  },
+  "docs/images/macos/getting-started-guide-review-and-stop.png": {
+   "bytes": 469067,
+   "sha256": "ab060b0c8e958e8374c7e02602d792ecd7bf2404d964b6db0ff214d53d383d04"
+  },
+  "docs/images/macos/lifecycle-simulation-sample-scenarios-annotated.png": {
+   "bytes": 287012,
+   "sha256": "3b4093cb4e45a6c1f93d02fc7ae41c3059fe5808c2d5a62902c57310f63718b3"
+  },
+  "docs/images/macos/lifecycle-simulation-sample-scenarios.png": {
+   "bytes": 291682,
+   "sha256": "f2d431e650d977db272dda50f51aa5697bc767916e4d77468e4eb69cfc4c69a8"
+  },
+  "docs/images/macos/my-access-permissions-table-annotated.png": {
+   "bytes": 111395,
+   "sha256": "f3d05680db84171155a833af3d29cf84fe30633470062e7643e67b63ac9b38ce"
+  },
+  "docs/images/macos/my-access-permissions-table.png": {
+   "bytes": 113649,
+   "sha256": "b416aecdedb3b2dde135fc12613c69a38b5db415b7a7e8694bdde61167e02d1f"
+  },
+  "docs/images/macos/my-work-overview-annotated.png": {
+   "bytes": 409920,
+   "sha256": "867fa4bb3236fb31689c4c066df7c2b2c6411aa21f0f2d0779e31dbf2b1e7d15"
+  },
+  "docs/images/macos/my-work-overview.png": {
+   "bytes": 416026,
+   "sha256": "f95a0d8053efc5d8f284c6a438ca35f5977512ae1f46956c59d195666144c930"
+  },
+  "docs/images/macos/notifications-up-to-date-annotated.png": {
+   "bytes": 149863,
+   "sha256": "9b6c897956eb854dccb60171f3e12136a916cfca25bb56028ffd65743cfe8035"
+  },
+  "docs/images/macos/notifications-up-to-date.png": {
+   "bytes": 151272,
+   "sha256": "4bebda548c03eb42259e973f5e699ea2a8806b591d4e4129723be90e48d92a6d"
+  },
+  "docs/images/macos/reports-and-publishing-annotated.png": {
+   "bytes": 271688,
+   "sha256": "a3dfdbd9d49d6d5d43737009667f4a778b6d106b08c4cb18f55ff472befb621b"
+  },
+  "docs/images/macos/reports-and-publishing.png": {
+   "bytes": 274890,
+   "sha256": "699a95a2cb140dcab2012dc64fd6ba03351795a1b1c9dfc9eb0ffd092c9b72ba"
+  },
+  "docs/images/macos/reports-for-you-empty-annotated.png": {
+   "bytes": 142879,
+   "sha256": "75b52c41de9e42ed20ffcbe96869311b48a85cb75a3bd064d2ab13fcf778e490"
+  },
+  "docs/images/macos/reports-for-you-empty.png": {
+   "bytes": 143388,
+   "sha256": "e8c2c9a0bb21489d92ede879fab861ef84419358212ff033025b05f5d6d8f503"
+  },
+  "docs/images/macos/responsibilities-governance-mapping-annotated.png": {
+   "bytes": 327862,
+   "sha256": "e1f02733cdcc7351c793152f37af1b4df88b25f58eb7b79e1314c02889defc36"
+  },
+  "docs/images/macos/responsibilities-governance-mapping.png": {
+   "bytes": 333025,
+   "sha256": "f26ced9f764491a3edd548b06c741f01c8bae0378589ffd3561d650bdafc94df"
+  },
+  "docs/images/macos/role-detail-approval-path-annotated.png": {
+   "bytes": 484299,
+   "sha256": "7cbd8b7ff38aa0b61a4c6063e8ab1b77d35338f78a9d10819b4943aa7c759a4d"
+  },
+  "docs/images/macos/role-detail-approval-path.png": {
+   "bytes": 491583,
+   "sha256": "5e09ff5fce61bc1d456b95f5ec6b5824b50eb7d4bef6cb6465b88efe18795435"
+  },
+  "docs/images/macos/role-mining-candidate-panel-annotated.png": {
+   "bytes": 494996,
+   "sha256": "2a54131fbbbbea31585b42c170a667599e5766813dd17b7fff150ae6e396a68a"
+  },
+  "docs/images/macos/role-mining-candidate-panel.png": {
+   "bytes": 505270,
+   "sha256": "4aaec1b79624726ec7843ca389e21d1b7f6cd0aea21d99c6af1f8b83c4e80bd1"
+  },
+  "docs/images/macos/role-mining-candidates.png": {
+   "bytes": 426819,
+   "sha256": "bb776c8cf33b872e7f5d33363f14a255b48e994acc1caa9c7f6839e9142e2ff2"
+  },
+  "docs/images/macos/role-mining-limitations-tab.png": {
+   "bytes": 242182,
+   "sha256": "479b20a0fefa5d05a363161497be9e9ede072c36481570cc6af620070f42f167"
+  },
+  "docs/images/macos/segregation-of-duties-findings-annotated.png": {
+   "bytes": 333258,
+   "sha256": "2b04a4aabe2d6f6c243fd2d86eee2f1fe215e7b6df4d1bbea56464d659782ae0"
+  },
+  "docs/images/macos/segregation-of-duties-findings.png": {
+   "bytes": 338114,
+   "sha256": "bec0e1793d974ab9d6f85d20be44d60409f9278e7994aaafa93eb787b356fa2c"
+  },
+  "docs/images/macos/technical-roles-catalogue-annotated.png": {
+   "bytes": 375692,
+   "sha256": "9bb76005fd5921756c9b26902cee90491822deadf5039fcef8d2debdfd98e71c"
+  },
+  "docs/images/macos/technical-roles-catalogue.png": {
+   "bytes": 385620,
+   "sha256": "54c99f7c23dc6e16c645271e0661906fcc2949863d8155b5e0325f0c2c453e27"
+  },
+  "docs/index.md": {
+   "bytes": 1890,
+   "sha256": "435949f450ce68d591f12c59ee25617d882af127d9f29cdb2947e9e5c9a509a7"
+  },
+  "docs/macos.md": {
+   "bytes": 3828,
+   "sha256": "24a0157cf00082928874c6048700097ddd6e51d13670736bb693fe527c3a2c0f"
+  },
+  "docs/start-here-macos.md": {
+   "bytes": 5722,
+   "sha256": "c8c06a033589417590df96dfc60cd36f662cb3580be9f543e06570794646c932"
+  },
+  "llms-full.txt": {
+   "bytes": 494837,
+   "sha256": "d7cde5f021c778977244f9b96fbb2ea9169072a8ef64c592622669cc65da2887"
+  },
+  "llms-full/01-product-overview.txt": {
+   "bytes": 72978,
+   "sha256": "53e6c3b869836fca60a1818bde5db25d800baa768bcf5a571c3b0f128a67e6d1"
+  },
+  "llms-full/02-installation-and-deployment.txt": {
+   "bytes": 7300,
+   "sha256": "6b644157fead2b32d06bd21e868b4118c0f09c574aa4e8a448e131621cc7d1d8"
+  },
+  "llms-full/03-getting-started.txt": {
+   "bytes": 39718,
+   "sha256": "dd896b25133cd611d355e1913880d03d8b2c1a27fbb30cdd398b671a60096f5a"
+  },
+  "llms-full/04-user-manual-1.txt": {
+   "bytes": 100070,
+   "sha256": "8b30f96bd76ba0e006896f2ff816ea2c2e47f06f86a09940f40faa121cb4eca8"
+  },
+  "llms-full/04-user-manual-2.txt": {
+   "bytes": 95368,
+   "sha256": "505e7197f20f3cd0a4cc43c0f6b5009720f6b2ce630bc10bb448f6f370534fff"
+  },
+  "llms-full/05-integration-guide.txt": {
+   "bytes": 49458,
+   "sha256": "1bb6ca36ab5d005fbfc8f208682f9c37d26f4a6ec1f83128b4e8f1fe502a3a3c"
+  },
+  "llms-full/06-administration.txt": {
+   "bytes": 11594,
+   "sha256": "4a76a2e07406a04f09281997a51dcbadf0e123089af5f88def66ca54f8823e15"
+  },
+  "llms-full/07-security-and-privacy.txt": {
+   "bytes": 28089,
+   "sha256": "2e9035a2749335301e4cea98996ad1cffb6bcb052d1899cbcc2106c48f5aa22c"
+  },
+  "llms-full/08-operations-and-troubleshooting.txt": {
+   "bytes": 17686,
+   "sha256": "6d562e4abfb0b5dec7997f25e836e31be1b822cd29b4644eb7d28722d3706e8f"
+  },
+  "llms-full/09-technical-reference.txt": {
+   "bytes": 32449,
+   "sha256": "df0e2d3841b0c9c187f5bf14d95cd3b201809542eead53e9f746937ace746d36"
+  },
+  "llms-full/10-release-documentation.txt": {
+   "bytes": 15930,
+   "sha256": "fa0360859ece14101bc046ec518f1c929bb9a2c146314d6b1a170fb5eaf77171"
+  },
+  "llms-full/start-here.txt": {
+   "bytes": 25762,
+   "sha256": "ade882d631bd6f0f485b2f213240aa4d97ba39dac66646d7db25ceb25ae9e20a"
+  },
+  "llms.txt": {
+   "bytes": 23028,
+   "sha256": "f110eb02f85ab873ad088890f28fd19498b256fd0bb1b3cf3cfe7f57ff608e3b"
+  },
+  "sitemap.xml": {
+   "bytes": 9567,
+   "sha256": "de933e9c5655c3a122fbdb45284bc115f1d11813cae517bb77c7170e7c8c4c8d"
+  },
+  "txt/rs.01.architecture.txt": {
+   "bytes": 2308,
+   "sha256": "a0bfe8c16d35a0877bacc4de57a451bbfc58bbee5c511ad9b973fb204ee4588c"
+  },
+  "txt/rs.01.audiences-and-edition-choice.txt": {
+   "bytes": 6601,
+   "sha256": "4f965d5418c6354cd285c06d39ccd29082506b6e739fc563689110cf3d66cd9a"
+  },
+  "txt/rs.01.consultant-use-cases.txt": {
+   "bytes": 7686,
+   "sha256": "565967fd12cf617f9c762cccce83acc74779d37f6bf4f00c64cfbe5294079e97"
+  },
+  "txt/rs.01.glossary.txt": {
+   "bytes": 6519,
+   "sha256": "c9b6b1dd08738cd744c158b4c9a6425ff2ff981a1715fc0af67e13b3a2c91354"
+  },
+  "txt/rs.01.macos-capabilities.txt": {
+   "bytes": 33509,
+   "sha256": "9b36c93fd74f0d5e154008cfd8f4926862998ec2f578823b0d38647491c76ebd"
+  },
+  "txt/rs.01.macos-deliverables.txt": {
+   "bytes": 6505,
+   "sha256": "76089ab17adbf43ec2c3f2d16af025c0cc1881b20d7d32c7036443786b276453"
+  },
+  "txt/rs.01.purpose-value-and-lifecycle.txt": {
+   "bytes": 5025,
+   "sha256": "5ebc838c287822fc299302b052645069571cdb5b8a43f5ec903562c911a67d6b"
+  },
+  "txt/rs.01.what-is-role-studio.txt": {
+   "bytes": 4096,
+   "sha256": "9986d5b81643f8ba2e8cd4bbcb41cd2d1d61ee7b72ee023d586fd36218ba8985"
+  },
+  "txt/rs.02.macos-installation.txt": {
+   "bytes": 4188,
+   "sha256": "d681035b9a53844d4900c46da6d4a42c193243ce2db3eeb7e7beebb4d42f46b7"
+  },
+  "txt/rs.02.macos-upgrade.txt": {
+   "bytes": 2828,
+   "sha256": "991b30aa81eb6d9ec5bc0bd3585ed471a62a90177fa0957aa4c31df4cd4cb6ac"
+  },
+  "txt/rs.03.create-a-project.txt": {
+   "bytes": 3891,
+   "sha256": "eba57563fdbbf21ac41ae07f5cf47fc6a92e1980fca9820ca851639fddc5ab16"
+  },
+  "txt/rs.03.demonstration-data.txt": {
+   "bytes": 3571,
+   "sha256": "827b1caca6434aff296e105c13455ff6470978f851e49f05ffa1c7a7c1232574"
+  },
+  "txt/rs.03.first-role-analysis.txt": {
+   "bytes": 4999,
+   "sha256": "d916c79370e654b463a44e5f807e7d633c6085502bcbfb7c453d843bb1981486"
+  },
+  "txt/rs.03.first-start-macos.txt": {
+   "bytes": 6322,
+   "sha256": "ae8a41423ca952e58af7159d34a6d975b7b67d523edc9c3102a32b4a982f09ff"
+  },
+  "txt/rs.03.import-your-first-data.txt": {
+   "bytes": 7155,
+   "sha256": "901d351541fe576c8c2c82a2981996c891327f99189aef0d8305ac60463737fe"
+  },
+  "txt/rs.03.macos-pilot-guide.txt": {
+   "bytes": 8477,
+   "sha256": "c8b4fb402067a2ccefbdcac4e37789074229321ab0bbfdee534a2c488980a095"
+  },
+  "txt/rs.03.understanding-the-dashboard.txt": {
+   "bytes": 4651,
+   "sha256": "935ac4a79afa4bf3fb53dcdfe3379331d7b5adf04e266fe378bfb0c31648e2f9"
+  },
+  "txt/rs.04.access-findings.txt": {
+   "bytes": 6281,
+   "sha256": "2afe97626efc24c60b22a1fdb229086e533d4ea42c9f0976e07b1239f3986cdc"
+  },
+  "txt/rs.04.access-profiles.txt": {
+   "bytes": 4733,
+   "sha256": "1329f4cbfe384404b4ac36be52d3cd0d4ee6ce0ffebcd609e49ea425e7e5d483"
+  },
+  "txt/rs.04.approvals-and-publication.txt": {
+   "bytes": 6340,
+   "sha256": "206243f1aea86daf83e2015015799e35722048c80de0305b697d45d333a00b97"
+  },
+  "txt/rs.04.audit-trail.txt": {
+   "bytes": 5779,
+   "sha256": "1c2b4f26e0e802a6c52d003e1ae74889a6f6f0fb59520327dc995d58154ec4d4"
+  },
+  "txt/rs.04.birthright-access.txt": {
+   "bytes": 4744,
+   "sha256": "402b65d56a5fdefa76c4b6cfc79334389b2bd421cfc5254259706b8614f619fd"
+  },
+  "txt/rs.04.business-roles.txt": {
+   "bytes": 8476,
+   "sha256": "b04ed97925bf2e69f79a532b34378b878f325f5244678f56a5be77f27cb59d53"
+  },
+  "txt/rs.04.dashboard.txt": {
+   "bytes": 5969,
+   "sha256": "707b8209e9db911f98a7359ec4d5df3015050d66d4490d700136061f2e5326a2"
+  },
+  "txt/rs.04.data-quality.txt": {
+   "bytes": 11691,
+   "sha256": "ce3fd192cc04be5b0156704d55424278e0c03ec85cebb984a2acf2a4130ca12f"
+  },
+  "txt/rs.04.design-workbook.txt": {
+   "bytes": 4939,
+   "sha256": "887c1b4e1187bef366d37d71a6647edfd96b11cf460bd975af069a352a2770b9"
+  },
+  "txt/rs.04.eligibility.txt": {
+   "bytes": 6252,
+   "sha256": "81a246b815492c7bb975b31f61d26475abf5f817e194fac7a5ca930453ac3c04"
+  },
+  "txt/rs.04.example-joiner-and-mover.txt": {
+   "bytes": 7938,
+   "sha256": "a7a5663f2e3fa19e19876483e9632d8b119620c38058118dce3b55208db0ca55"
+  },
+  "txt/rs.04.imports.txt": {
+   "bytes": 17002,
+   "sha256": "fe34eccf3d3a281c089857428995e39d61d4735f2f33cc2f0ce7306822079ea8"
+  },
+  "txt/rs.04.lifecycle-simulation.txt": {
+   "bytes": 7821,
+   "sha256": "b280711f05eb82c8a30072f14a7a53e5af7b1a49dcb46423023f599af2c26577"
+  },
+  "txt/rs.04.my-access.txt": {
+   "bytes": 3983,
+   "sha256": "2ef9e9352973d7abf30f00424e890ca63ba8de9d3be209957f1316d077ee89dc"
+  },
+  "txt/rs.04.my-work.txt": {
+   "bytes": 7602,
+   "sha256": "dad1d111f4cd057428c9dc9ccdb3c29c3681b37ec3b373e5e126ed5e7e0dd818"
+  },
+  "txt/rs.04.notifications.txt": {
+   "bytes": 4139,
+   "sha256": "fb434263feb0317b44746aab71452c29c7fbdf25ec6f795e3bbfe5a96981e06f"
+  },
+  "txt/rs.04.project-and-members.txt": {
+   "bytes": 6804,
+   "sha256": "127ce109f3934c622ee414afba2ed694071930b3b04c2a47dfb902452060aba2"
+  },
+  "txt/rs.04.promote-a-candidate.txt": {
+   "bytes": 7100,
+   "sha256": "6b77161b03ee9fc5a717469a968990881a89e64185db0407ea10af0d4f90c831"
+  },
+  "txt/rs.04.rbac-mapping.txt": {
+   "bytes": 3938,
+   "sha256": "e804fdd8920da0fc3d9d43cf976fbb964dd53264dc0f2aeeff88d48849ee4c9a"
+  },
+  "txt/rs.04.reports-and-publishing.txt": {
+   "bytes": 9252,
+   "sha256": "e67e40c9b35c16479a20da8726bf2e9b237d563455cc52f2fb3e15e774ff5263"
+  },
+  "txt/rs.04.reports-for-you.txt": {
+   "bytes": 4280,
+   "sha256": "f26384d17b92e1bf3538fe533a83e1e1d4b95457f9820630054cd0b8e7299d5e"
+  },
+  "txt/rs.04.responsibilities.txt": {
+   "bytes": 8170,
+   "sha256": "8bdb719589561842a6792d441b6ad73469821778763f801467f64614e415cda6"
+  },
+  "txt/rs.04.role-detail.txt": {
+   "bytes": 8953,
+   "sha256": "8c60496aa255883ba3c2cd5d0671a45b850b6f5a88eac5cd99062545a03afb8f"
+  },
+  "txt/rs.04.role-mining.txt": {
+   "bytes": 17201,
+   "sha256": "0c3857badb8962c08da4ba6d67654ad3ce6298f4b16ad2d582fd94d47b142e64"
+  },
+  "txt/rs.04.segregation-of-duties.txt": {
+   "bytes": 6937,
+   "sha256": "45208a6a61a413edd4f3e81e1398e7c27e2bc7c2dcc397c56fbfc79330daafa0"
+  },
+  "txt/rs.04.technical-roles.txt": {
+   "bytes": 6888,
+   "sha256": "bdf407e4b5375c199e2de6eb8ffe98d371b448e149f239af86144369bd8beacb"
+  },
+  "txt/rs.05.account-correlation.txt": {
+   "bytes": 3629,
+   "sha256": "6d815feffeaf8a4209a93763381efb160b3834067dc7c0e728852fa3a748f1c2"
+  },
+  "txt/rs.05.hr-extracts.txt": {
+   "bytes": 4902,
+   "sha256": "6c29a8aabf1a7aed0506c3c2f3d50b528d995ef9d91ec5c8670b17e6a21a7253"
+  },
+  "txt/rs.05.iga-package.txt": {
+   "bytes": 3923,
+   "sha256": "370dc5d7e65886506a2b35cfd4dec6a1bbe05af797dfe1424f7481ef0da4c1b7"
+  },
+  "txt/rs.05.import-file-formats.txt": {
+   "bytes": 6597,
+   "sha256": "b9c6e45a9f30a287d5432383cf8abac91d758841134e35caac04bf87a67501b1"
+  },
+  "txt/rs.05.macos-data-preparation.txt": {
+   "bytes": 8818,
+   "sha256": "c6697879e2d15e386352b9227dba6bd4942fdb775ccf8152ec5c7f0c8093f67b"
+  },
+  "txt/rs.05.macos-import-field-reference.txt": {
+   "bytes": 17144,
+   "sha256": "bcb2a1e3d403567254af0008181ad9a6efba3a2632480460fef70e1c0cf13e18"
+  },
+  "txt/rs.05.sap-role-extracts.txt": {
+   "bytes": 3791,
+   "sha256": "4c39a65919c0ff28d85c9c234099900facd6d1c35b2f9c755eb6d337cb776003"
+  },
+  "txt/rs.06.access-roles.txt": {
+   "bytes": 5034,
+   "sha256": "854363b61ad6dd1dba879d333e3412b53c1430187b1e0cf51052cf4103f48e8b"
+  },
+  "txt/rs.06.macos-data-folder-and-backup.txt": {
+   "bytes": 6289,
+   "sha256": "b801a67bf1c371ebcb5fbc5b02eb6da222aa4d00bc76d599011d0dd7822d81c3"
+  },
+  "txt/rs.07.data-handling.txt": {
+   "bytes": 4296,
+   "sha256": "8b51952ccbbb895f8548b049a1ac0d8932b9870670986cf2dbbe866b41a6907e"
+  },
+  "txt/rs.07.macos-control-mapping.txt": {
+   "bytes": 18124,
+   "sha256": "c0520ddce8cd886cd029a253cebad51adc09216ba7a94bd314a1f8b64019cbd1"
+  },
+  "txt/rs.07.macos-security-and-privacy.txt": {
+   "bytes": 5316,
+   "sha256": "1c5729ea6c0793a7efcac528f0d1797839bc21138c09d06527a1bff6b948521c"
+  },
+  "txt/rs.08.common-errors.txt": {
+   "bytes": 6821,
+   "sha256": "58218774a75f0bb4d41b22c12d779aec9be6bea7c073d4cfcd081c22377695e9"
+  },
+  "txt/rs.08.macos-log-file.txt": {
+   "bytes": 2480,
+   "sha256": "1155425213d73e8d5dbadda28de942528b5b394a89b3830c3efc7175f877d208"
+  },
+  "txt/rs.08.macos-start-up-messages.txt": {
+   "bytes": 5479,
+   "sha256": "126d85c533fc4c0c2f37d218e9619fba4b43b5f489673b002749a9fb3e004f3f"
+  },
+  "txt/rs.08.performance.txt": {
+   "bytes": 2467,
+   "sha256": "683de16feed065c0a0b247660a1425a3057072dd0b151c41d6cb6e21d2ca5d76"
+  },
+  "txt/rs.09.algorithms-and-limitations.txt": {
+   "bytes": 4176,
+   "sha256": "854a10a0572179cdd8dbcd8cfd1d84e729a09ee98c4af5702b51664a77e87569"
+  },
+  "txt/rs.09.data-model.txt": {
+   "bytes": 4512,
+   "sha256": "d3d528e90fe8499a150a19d71d9cdcf39c8730a03b270025ef6eb6e8df98e27f"
+  },
+  "txt/rs.09.design-workbook-sheets.txt": {
+   "bytes": 10655,
+   "sha256": "10cb4a81556b7b7ae9f661a50bfc4e13f630d38388ae4b2e23d864a891f3d6b2"
+  },
+  "txt/rs.09.macos-menus-and-shortcuts.txt": {
+   "bytes": 5383,
+   "sha256": "dcf63a0030ceb10ac45ac02ceb477900e217084000805bcbfe5853d99053acee"
+  },
+  "txt/rs.09.navigation-map.txt": {
+   "bytes": 4242,
+   "sha256": "c7793e1e4e58d3f127afe800ba4e0a8f461e0add57063cb2ae39f2b5bb0cf324"
+  },
+  "txt/rs.09.workspace-configuration.txt": {
+   "bytes": 2901,
+   "sha256": "2a429383413ab97629773e22aeab32191a33734096b44fd670304f1020b1f092"
+  },
+  "txt/rs.10.compatibility.txt": {
+   "bytes": 1313,
+   "sha256": "ed5e9227b1c5a0705d8dbc052002ec1db4ab713b2876f645cd00a6d39bcbeac7"
+  },
+  "txt/rs.10.known-limitations.txt": {
+   "bytes": 5761,
+   "sha256": "b5521cbdd4a3635de1ace817fd7831db86290ac0d50730a8929701b0829ec6bb"
+  },
+  "txt/rs.10.macos-1-4-0-release-notes.txt": {
+   "bytes": 7165,
+   "sha256": "c400110468ccd581995420ab94bff82b2bcf503e35c52e58640d26f82f6db9bb"
+  },
+  "txt/rs.10.upgrade-guidance.txt": {
+   "bytes": 1261,
+   "sha256": "fd00b5000a90a3dc49bba5db8c94ec80bf19d462662e884792f754511dc05d2a"
+  },
+  "txt/rs.contents-macos.txt": {
+   "bytes": 15271,
+   "sha256": "8f5f4f7ccf95a5107ea5f9e41b6fc7f6958973dfc374a04b23de9f1e5989bd5e"
+  },
+  "txt/rs.index.txt": {
+   "bytes": 1778,
+   "sha256": "b99bf03f73a320cc748a87b411ca635ead5e0b490500d1082149ecb5ced7e52f"
+  },
+  "txt/rs.macos.txt": {
+   "bytes": 3471,
+   "sha256": "a3f822256b9e6edac8821c61adf333201c9b9378fcf24edfefbf371ebdeae705"
+  },
+  "txt/rs.start-here.txt": {
+   "bytes": 4823,
+   "sha256": "98c6638d369c167e37482a7121eec22fe4742340c6a482a3d8be08cf4cb1524c"
+  }
+ },
+ "layout": {
+  "docs-index.json": "generator output; review record ids replaced by reviewed flag and date; URLs point to files of this repository",
+  "docs/": "generator output md/, byte for byte",
+  "llms.txt, llms-full, sitemap.xml": "generator output; URLs point to files of this repository (page URL -> docs/<page>.md, md/ -> docs/)",
+  "txt/": "generator output txt/, with GitHub file URLs"
+ },
+ "pages": 73,
+ "preview": false,
+ "publishable": true,
+ "schema": "rs-public-docs-manifest/1",
+ "watermark": null
+}

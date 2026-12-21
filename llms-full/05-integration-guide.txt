@@ -1,0 +1,570 @@
+IntentGate Role Studio documentation, plain text: Integration guide
+Section of llms-full.txt; the entry point is llms.txt.
+
+------------------------------------------------------------------------
+
+Import file formats
+===================
+Page id: rs.05.import-file-formats
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/05-integration-guide/import-file-formats.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+Role Studio reads extracts as CSV, TXT, XLSX or XLSM files. A workbook may contain several sheets, and each sheet is detected on its own, so one SAP export workbook with a sheet per table can be imported in a single step. This page lists the categories of extract Role Studio recognises and the fields each one needs. The same list, with example column names, is shown at the bottom of the Imports page under Supported source schemas.
+
+Role Studio macOS recognises 27 categories.
+
+Detection works from the column headers. For every category Role Studio knows the canonical field names and the column names commonly used by the source systems, such as personIdExternal or PERNR for a person's key. A sheet is assigned to the category whose required fields it covers best. When two categories fit almost equally well, Role Studio does not guess: it asks you to choose the category. When your extract uses a column name Role Studio does not know, you tell it which column holds the field on the Imports page, and Role Studio remembers that choice for later imports in the project. Import your first HR and access data [page rs.03.import-your-first-data] shows the procedure.
+
+Only the fields you map are used. A column that does not map to any field is ignored and reported, never guessed at, and nothing in an HR extract is assumed to be authoritative unless it is mapped.
+
+To see how Role Studio reads a file before anything is stored, choose the file on the Imports page and choose Read worksheets. For each worksheet, confirm what it contains and which column holds each item, and choose Check all rows. Nothing is imported until you choose Import this worksheet.
+
+Every category merges by its natural key, so a corrected or newer extract updates the earlier import instead of duplicating it. On a Mac each file, and each worksheet of a workbook, is one source: importing it again replaces only what that source delivered before, and records that other files delivered for the same category are kept. A record that another file already delivered with different values is not imported and is listed on Data quality. To make one worksheet the complete content of its category, choose Replace on the worksheet screen and confirm it; Imports [page rs.04.imports#merge-or-replace] explains both modes. SAP categories are kept per SAP system, which is why every SAP extract needs the SAP system id when you import it.
+
+HR AND ORGANISATION
+
+| Category | What it contains | Required fields |
+| hr_job_functions | The job-function catalogue. HR owns job functions. | job_function_id, name |
+| hr_job_codes | Job classifications (job codes) mapped to job functions. In Role Studio macOS a job function name column can stand in for job_function_id; a code beginning DERIVED-JF- is then made from the name. | job_code_id, name, job_function_id |
+| hr_positions | Positions. Used only as an eligibility attribute; HR owns job functions, not positions. | position_id |
+| hr_org_units | Organizational hierarchy. In Role Studio macOS the level may be left out; each unit's depth is then reported instead. | org_unit_id, name, level |
+| hr_org_hierarchy | Role Studio macOS only: the organisation hierarchy with one column per level (business unit, division, department, team); units, levels and parents are derived row by row. | level_1_name |
+| hr_legal_entities | Legal entities (companies). | legal_entity_id, name |
+| hr_locations | Locations. | location_id, name |
+| hr_workers | Workers / employments (one row per person). | person_key, start_date |
+| hr_assignments | Effective-dated workforce assignments (SuccessFactors EmpJob style). In Role Studio macOS, when a position column is chosen, a row with a position may leave org_unit_id and job_code_id empty: the position supplies them. | person_key, valid_from, legal_entity_id, org_unit_id, location_id, job_code_id, status |
+
+APPLICATIONS, DIRECTORIES AND IGA PLATFORMS
+
+| Category | What it contains | Required fields |
+| access_applications | Applications and directories. | app_id, name, owner_ref |
+| access_entitlements | Entitlement catalogue (groups, app roles, licences, ...). | app_id, entitlement_key, name, entitlement_type, privileged |
+| access_entitlement_hierarchy | Nested groups / composite entitlements. | app_id, parent_key, child_key |
+| access_permissions | Granular permissions (level 5). | app_id, permission_key, resource, action |
+| access_entitlement_permissions | Entitlement-to-permission mapping. | app_id, entitlement_key, permission_key |
+| access_accounts | Application / directory accounts. | app_id, account_key, account_type, status, match_value |
+| access_account_entitlements | Account entitlement assignments / group memberships. | app_id, account_key, entitlement_key |
+| access_match_overrides | Manual account-to-person match table (Application Owner). | app_id, account_key, person_key |
+| access_technical_roles | Existing technical roles from an IGA or application. | tech_role_key, name |
+| access_technical_role_entitlements | Technical role content. | tech_role_key, app_id, entitlement_key |
+| access_role_assignments | Observed role assignments (evidence of approved requests). | match_value, role_key, valid_from |
+
+SAP
+
+| Category | What it contains | Required fields |
+| sap_roles | SAP role catalogue (AGR_DEFINE / AGR_TEXTS style). | role_key |
+| sap_composite_roles | SAP composite-to-single role links (AGR_AGRS style). | composite_key, child_key |
+| sap_user_roles | SAP user-to-role assignments (AGR_USERS style). | role_key, user_key |
+| sap_role_auths | SAP role authorization values (AGR_1251 style). | role_key, auth_object, field |
+| sap_role_tcodes | SAP role transactions (AGR_TCODES style). | role_key, tcode |
+| sap_role_orglevels | SAP role organizational restrictions (AGR_1252 style). | role_key, org_field |
+| sap_users | SAP user master (USR02 / USR21 style). | user_key |
+
+The fields of the HR categories are described in more detail in HR extracts [page rs.05.hr-extracts], and the SAP categories in SAP role extracts [page rs.05.sap-role-extracts]. For the correlation of application accounts with people, the HR worker extract can also carry directory identifiers (e-mail address, user principal name and Windows account name with its domain); see Matching accounts to people [page rs.05.account-correlation].
+
+
+------------------------------------------------------------------------
+
+SAP role extracts
+=================
+Page id: rs.05.sap-role-extracts
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/05-integration-guide/sap-role-extracts.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+SAP authorisation data is often the largest and least structured part of an organisation's access, which is why Role Studio reads it directly from the standard SAP tables. You export the tables with the tools your SAP basis team already uses, for example as one Excel workbook with a sheet per table, and import the files on the Imports page. Role Studio recognises the tables by their SAP column names.
+
+SAP roles are imported as observed technical roles. They never become business roles by themselves: a business role is designed in Role Studio and links access profiles, and you map SAP roles to those profiles, either on the Technical roles page or in the Design Workbook. This keeps the business design independent of how SAP happens to be configured today.
+
+THE TABLES ROLE STUDIO READS
+
+| Category | SAP source | Required fields |
+| sap_roles | Role catalogue: AGR_DEFINE, with descriptions from AGR_TEXTS | role_key |
+| sap_composite_roles | Composite-to-single role links: AGR_AGRS | composite_key, child_key |
+| sap_user_roles | User-to-role assignments: AGR_USERS | role_key, user_key |
+| sap_role_auths | Authorisation values: AGR_1251 | role_key, auth_object, field |
+| sap_role_tcodes | Transactions: AGR_TCODES | role_key, tcode |
+| sap_role_orglevels | Organisational levels: AGR_1252 | role_key, org_field |
+| sap_users | User master: USR02 or USR21 | user_key |
+
+You need the role catalogue and the user assignments for role mining and reconciliation. The composite links let Role Studio see which single roles a user receives through a composite role. Authorisation values, transactions and organisational levels add detail to the technical role pages and to segregation-of-duties analysis.
+
+To match SAP users to people in the HR data, the user master needs a column with the personnel number or employee id. Add it to the USR02 export if your system holds it elsewhere.
+
+IMPORT WITH THE SYSTEM ID
+
+SAP extracts do not say which SAP system they come from, and the same role name can exist in several systems. Every SAP import therefore needs the SAP system id, such as SAP-PRD for production or SAP-S4P for an S/4HANA system. Enter it in the SAP system id field before you inspect and import (on a Mac: in the SAP system field, before Check all rows and Import this worksheet). Without it, Role Studio refuses the import with "SAP extracts do not carry the system id: specify the system (e.g. SAP-PRD)".
+
+Use the same system id every time you import from the same system. A re-import of a corrected or newer export then updates the earlier one for that system, and the data of other SAP systems is untouched.
+
+On a Mac this holds for the same file and worksheet: changed rows are updated and rows no longer in it are removed. An export under a new file name is a second source for that system; choose Replace on the worksheet screen to make it the complete content of its data type for that system.
+
+COLUMN NAMES
+
+Role Studio recognises the SAP column names and a few common alternatives. For example, for user assignments:
+
+| Field | Required | Column names recognised |
+| role_key | yes | AGR_NAME, ROLE, Role |
+| user_key | yes | UNAME, USER, BNAME, User |
+| valid_from | no | FROM_DAT, VALID_FROM, From |
+| valid_to | no | TO_DAT, VALID_TO, To |
+| indirect | no | COL_FLAG, INDIRECT |
+
+If your export tool renames columns, check the file first and tell Role Studio which column holds each field it reports as missing. The complete list of categories is in Import file formats [page rs.05.import-file-formats].
+
+
+------------------------------------------------------------------------
+
+HR extracts
+===========
+Page id: rs.05.hr-extracts
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/05-integration-guide/hr-extracts.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+HR data gives Role Studio the structure that business roles and eligibility rules are written against: who works where, in which job and for which legal entity. Role Studio expects the shape that SAP SuccessFactors uses, with separate extracts for the foundation objects and an effective-dated job history, but any HR system that can export the same information in CSV or Excel works. The column names below are the ones Role Studio recognises without help; for any other name, you tell Role Studio once which column holds the field when you import it.
+
+THE EXTRACTS AND HOW THEY FIT TOGETHER
+
+The foundation objects come first. hr_job_functions is the catalogue of job functions, which is the attribute most eligibility rules use, and hr_job_codes lists the job classifications, each mapped to a job function. hr_org_units holds the organisation hierarchy with each unit's level, and hr_legal_entities and hr_locations list the companies and sites. hr_positions is optional and is used only as an eligibility attribute: HR owns job functions, and Role Studio does not treat a position as a job.
+
+hr_workers has one row per person, with the person's key and start date. hr_assignments is the effective-dated job history, the equivalent of SuccessFactors EmpJob: one row per change, each saying from which date a person held which job code in which organisation unit, location and legal entity, and with which employment status. Role Studio evaluates eligibility on the project's evaluation date, using the assignment in effect on that date, so a complete history lets you advance the evaluation date later without importing again.
+
+When you import a newer or corrected HR extract, Role Studio matches each record to the earlier import by its key, such as the person key in hr_workers. Changed records are updated and nothing is duplicated.
+
+On a Mac a re-import replaces only what the same file and worksheet delivered before: people and assignments missing from the new file are removed, and records from other files are kept. Use the same file name for a corrected extract, or Replace to make one worksheet the complete content of its data type; Imports [page rs.04.imports#merge-or-replace] explains both.
+
+In a manufacturing company with several plants, for example, a buyer who moved from the purchasing department in one plant to quality assurance in another has two assignment rows: the old job code and organisation unit until the day before the move, and the new ones from the day of the move. Role Studio sees the move, and lifecycle simulation can show which roles the person would lose and gain.
+
+WORKERS
+
+| Field | Required | Column names recognised |
+| person_key | yes | userId, personIdExternal, employeeId, PERNR |
+| worker_type | no | workerType, isContingentWorker, employeeType |
+| identity_type | no | identityType |
+| start_date | yes | startDate, hireDate, originalStartDate |
+| end_date | no | endDate, terminationDate |
+| alias_keys | no | aliases, alternateIds, loginNames |
+| email | no | mail, emailAddress, workEmail, businessEmail |
+| upn | no | userPrincipalName, user_principal_name |
+| sam_account_name | no | sAMAccountName, samAccount, domainAccount |
+| sam_domain | no | netbiosDomain, adDomain, samDomain, domainNetBIOS |
+
+The four directory identifiers (email, upn, sam_account_name and sam_domain) are optional. They are stored exactly as delivered and are used to match application accounts to people only for the applications where matching on them is configured; see Matching accounts to people [page rs.05.account-correlation]. Several values in one cell can be separated with a semicolon.
+
+WORKFORCE ASSIGNMENTS
+
+| Field | Required | Column names recognised |
+| person_key | yes | userId, personIdExternal, employeeId, PERNR |
+| employment_id | no | employmentId, assignmentId |
+| valid_from | yes | startDate, effectiveStartDate |
+| valid_to | no | endDate, effectiveEndDate |
+| seq_no | no | seqNumber, sequence |
+| legal_entity_id | yes | company, companyCode |
+| org_unit_id | yes | department, orgUnit, division, businessUnit |
+| location_id | yes | location |
+| job_code_id | yes | jobCode |
+| position_id | no | position |
+| manager_key | no | managerId |
+| employment_class | no | employeeClass, employmentType |
+| status | yes | emplStatus, employmentStatus |
+| is_primary | no | isPrimary, primaryEmployment |
+| event | no | event, eventReason |
+
+The required fields of the other HR categories are listed in Import file formats [page rs.05.import-file-formats]. Rows that miss a required value are quarantined and listed on Data quality with the original row; fix them in the HR system and import the extract again.
+
+
+------------------------------------------------------------------------
+
+Matching accounts to people
+===========================
+Page id: rs.05.account-correlation
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/05-integration-guide/account-correlation.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+Role Studio has to know which person each application account belongs to. Without that link, access cannot be compared with roles, role mining cannot see who holds what, and access findings cannot name a person. This page explains how Role Studio makes the link, what it reports when it cannot, and how you improve the result.
+
+HOW ACCOUNTS ARE MATCHED
+
+Every account in an access extract carries a match value, the identifier the application uses for the person. Role Studio compares it with the people in the HR data in this order:
+
+1. A match override. If a recorded override names the person for this application and account, it wins. Overrides are imported in the access_match_overrides category and are the way to settle cases that the data cannot settle, such as an account created under an old personnel number.
+2. The person key. If the match value equals a person's person_key, the account belongs to that person.
+3. An alias. If the match value equals one of the person's alias_keys (several values separated by semicolons or commas, compared without regard to case), the account belongs to that person, provided only one person has that alias.
+
+Each account then has one of three statuses. Matched means exactly one person was found, and the account shows which rule matched it. Ambiguous means the value points to more than one person, and the account is left unresolved rather than guessed. Unmatched means no person was found. Ambiguous and unmatched accounts are reported on Data quality [page rs.04.data-quality] as DQ-AC-003 and DQ-AC-002, and an alias delivered for several people as DQ-HR-021. Nothing is merged silently.
+
+In Role Studio macOS 1.4.0 these are the matching rules for every application. Matching on email address, user principal name or a domain-qualified sAMAccountName for selected applications is not configurable in the application on a Mac. If an application identifies people by email address or user name, deliver that value as an alias of the person in the HR extract, or record overrides.
+
+IMPROVE THE MATCH RATE
+
+1. After importing HR data and access extracts, open Data quality and filter on the MATCH category.
+2. For unmatched accounts, check the match value against the HR data. Often the application uses a different identifier from HR, for example a login name. Add it to alias_keys in the HR extract and import the complete HR extract again.
+3. For ambiguous accounts, find out why two people share a value. Correct the HR data, or record an override for the account.
+4. Accounts that belong to no person, such as service and technical accounts, stay unmatched. Their type comes from the application's user master when you import it.
+
+Role mining reports how many accounts it excluded because they could not be matched to one person, so you can see whether the remaining unmatched accounts matter for the analysis.
+
+As an example, the Northwind Appliances CRM extract identifies users by a login name, such as crm-u0412. HR adds that login name to the person's alias_keys. After the next HR import the CRM accounts match by alias, and the access findings for CRM show the people instead of unresolved accounts.
+
+Related pages: Import file formats [page rs.05.import-file-formats], HR extracts [page rs.05.hr-extracts], Data quality [page rs.04.data-quality], Role mining [page rs.04.role-mining].
+
+
+------------------------------------------------------------------------
+
+Vendor-neutral IGA package
+==========================
+Page id: rs.05.iga-package
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/05-integration-guide/iga-package.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+The IGA package is how a role model designed in Role Studio reaches the identity governance platform that will run it, such as SailPoint, Saviynt or Omada. It is a vendor-neutral JSON document: it describes the business roles, their eligibility rules, access profiles, entitlements and segregation of duties rules in one structure, without assuming any particular platform. The implementation team maps it to the platform's own objects. Role Studio does not connect to the platform itself.
+
+This page is for the people who implement the roles. How to create a package is described in Reports and publishing [page rs.04.reports-and-publishing].
+
+WHAT THE PACKAGE CONTAINS
+
+The package is a single package.json file. Its manifest identifies the package and the data it was built from:
+
+| Manifest field | Meaning |
+| package_id | The package's id, PKG- followed by twelve characters derived from its content. The same content always gives the same id |
+| package_status | production or draft |
+| note | Why the package has its status. A draft says that at least one included role failed a readiness check |
+| contract_version | The version of the package format, currently 1.2.0 |
+| org_code, as_of_date | The project's organisation code and evaluation date |
+| roles | The number of roles in the package |
+| inputs | The SHA-256 checksum of every active import the package was built from |
+
+The body holds five sections:
+
+| Section | Content per item |
+| roles | Role id and version, name, business domain, tier, assignment method (automatic or on demand), business purpose, job functions, eligibility rules, access profiles, time limits and just-in-time flag, risk level, review frequency, owners by governance role, status, the recorded approvals, the approval basis, the evidence state, and whether the role is production-ready |
+| access_profiles | The profiles the roles use, with their application and entitlements |
+| entitlements | Each entitlement with its application, its key in the source system, its type, whether it is privileged, and its fine-grained permissions |
+| sod_rules | Each segregation of duties rule with the functions it compares and their members |
+| governance | The current governance register, and a note on what counts as production approval |
+
+Eligibility rules are written as groups: a person is eligible when all conditions of at least one group hold. Each condition has an attribute, an operator and a value. For the operators IN and NOT_IN the value is a list.
+
+The package contains no person-level data: no people, accounts or individual assignments.
+
+Next to package.json, Role Studio writes a roles.csv summary with one line per role (role id, version, tier, assignment method, status, approval basis and production readiness) in the project's data folder. The download on Reports and publishing gives you package.json.
+
+DRAFT AND PRODUCTION PACKAGES
+
+A package is production only when every role in it passes all readiness checks, including verified approval evidence. In this release no approved evidence system is integrated, so packages are drafts. A draft is suitable for designing and testing the implementation in a test environment. It must not be used to configure production access.
+
+Packages are never changed after they are written. Exporting the same content again gives the same package id. Changed content gives a new package with a new id, and the Packages table on Reports and publishing lists every package with its checksum.
+
+Related pages: Reports and publishing [page rs.04.reports-and-publishing], Approvals and publication [page rs.04.approvals-and-publication], Data model [page rs.09.data-model].
+
+
+------------------------------------------------------------------------
+
+Prepare HR and access data for a Mac project
+============================================
+Page id: rs.05.macos-data-preparation
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/05-integration-guide/macos-data-preparation.md
+Edition: Role Studio macOS
+Product version: 1.4.0
+Status: Accepted
+
+Role Studio needs two kinds of data, joined by one key. HR data says who people are in organisational terms: their job, organisation unit, legal entity and location. Access data says what they hold: their accounts and entitlements in each application. This page describes the smallest set of extracts that supports role mining, role design and reconciliation, and what to ask of the people who produce them. Use it when you agree the data delivery with an organisation's HR team and application owners, before the first import.
+
+The exact column names that Role Studio recognises are in Import field reference [page rs.05.macos-import-field-reference] and HR extracts [page rs.05.hr-extracts]. Before an organisation's real data is imported, the conditions in Security and privacy on a Mac [page rs.07.macos-security-and-privacy] must be in place.
+
+THE MINIMUM DATA SET
+
+| Purpose | Category | Required columns |
+| Who exists | hr_workers | person_key, start_date |
+| Which job, where, from when | hr_assignments | person_key, valid_from, legal_entity_id, org_unit_id, location_id, job_code_id, status |
+| Job catalogue | hr_job_codes | job_code_id, name, job_function_id |
+| Job functions | hr_job_functions | job_function_id, name |
+| Organisation | hr_org_units | org_unit_id, name, level |
+| Companies and sites | hr_legal_entities, hr_locations | the id and name |
+| Applications | access_applications | app_id, name, owner_ref |
+| Entitlement catalogue | access_entitlements | app_id, entitlement_key, name, entitlement_type, privileged |
+| Accounts | access_accounts | app_id, account_key, account_type, status, match_value |
+| Who holds what | access_account_entitlements | app_id, account_key, entitlement_key |
+
+Some optional data adds a lot. parent_org_unit_id in the organisation extract builds the hierarchy that eligibility rules with the operator UNDER use. access_entitlement_hierarchy describes nested groups. access_technical_roles with its content brings in existing roles from an identity governance platform or an application, and access_match_overrides records accounts that an application owner has matched to a person by hand. For SAP, the role, composite, assignment, authorisation value and transaction tables are described in SAP role extracts [page rs.05.sap-role-extracts]. Without the authorisation values and transactions of an SAP system, segregation of duties at permission level and the comparison of role content cannot be evaluated for that system, and role mining lists that as a limitation.
+
+LEAVE OUT WHAT THE WORK DOES NOT NEED
+
+No HR category has a field for a person's name. People are identified by person_key, so names, addresses, salaries, performance data and free-text HR notes do not belong in the extracts. Optional columns such as email, upn, manager_key and the descriptions can stay out unless the analysis needs them, and descriptions should not contain personal data. Role Studio macOS does not pseudonymise data when it imports it. If the organisation requires pseudonyms, replace person_key, and the same value wherever it appears in match_value and alias_keys, with a stable pseudonym before the extracts leave the organisation's systems, and let the organisation keep the table that links the two.
+
+THE LINKING KEY
+
+Each account is matched to a person, in this order. A row in access_match_overrides for the application and account names the person. Otherwise the account's match_value equal to a worker's person_key matches that worker. Otherwise a match_value equal to one of a worker's alias_keys, ignoring letter case, matches that worker; several aliases in one cell are separated by a semicolon or a comma. If the value matches more than one person, the account is ambiguous.
+
+The practical rule is therefore to make every account extract carry the HR person key in its match_value, or to list the application's user id among the worker's alias_keys. For example, a worker whose SAP user is JDOE01 and whose directory account is jdoe gets alias_keys jdoe;JDOE01. Matching on e-mail address, user principal name or Windows account name cannot be configured on a Mac; Account correlation [page rs.05.account-correlation] explains the matching in full.
+
+Accounts of type Service or Shared are not personal and are not matched. An unmatched account (DQ-AC-002) or an ambiguous one (DQ-AC-003, DQ-AC-020) is left out of role mining, and the role mining page reports how many accounts it left out. An active account of a person who is not active on the evaluation date is reported as DQ-AC-004. Account statuses INACTIVE, DISABLED, LOCKED, DELETED, EXPIRED and SUSPENDED count as inactive.
+
+VALUES ROLE STUDIO INTERPRETS
+
+| Field | Accepted values | Otherwise |
+| status in hr_assignments | Active: A, ACTIVE, 1, TRUE, Y, EMPLOYED. Inactive: T, TERMINATED, INACTIVE, RETIRED, 0, FALSE, N, DISCARDED | DQ-HR-012, unrecognised employment status (Major) |
+| identity_type in hr_workers | Human, NonHuman, AIAgent; empty counts as Human | DQ-HR-013 (Major). Business roles are for human identities only |
+| worker_type in hr_workers | Free text, such as Employee or Contractor | Missing for a human: DQ-HR-014 (Minor) |
+| valid_from, valid_to | One row per change; an open end is empty or a date beginning with 9999 | Overlaps DQ-HR-004, gaps DQ-HR-005, an end before its start DQ-HR-009 |
+| References to the catalogues | org_unit_id, legal_entity_id, location_id and job_code_id must exist in their catalogues | DQ-HR-003 and DQ-HR-002 |
+| privileged in access_entitlements | Y or N, agreed with the application owner | A value that is not yes or no quarantines the row (DQ-IMP-004) |
+
+The project's evaluation date decides who counts as active and which assignment is in effect. Set it to the date of the extracts when you create the project. It can later be moved forward, never back; Role Studio refuses an earlier date with "the evaluation date can only move forward".
+
+CHECKLIST FOR THE PEOPLE WHO PRODUCE THE EXTRACTS
+
+1. Deliver one file per category, or one workbook with one category per sheet. File or sheet names that contain words such as workers, jobinfo, jobcode, org, entitlement, account or membership help Role Studio recognise the category.
+2. Put the column names in the first row, once each, and no values outside named columns.
+3. Write dates as YYYY-MM-DD. A date such as 03/04/2025 is read day first, as 3 April, without a warning, and a month-first date that cannot be read day first, such as 12/31/2025, quarantines the row.
+4. Write yes and no columns as Y and N.
+5. Use the same person key in every HR file, and carry it into every account file through match_value or alias_keys.
+6. Take all extracts on the same date, and record that date as the evaluation date.
+7. Save text files as CSV UTF-8.
+8. Include only the columns listed for the categories you deliver: no names, no salary, no free-text notes.
+9. Mark every entitlement as privileged or not. The flag drives the sensitive-access view of role mining.
+
+IMPORT ORDER AND RE-IMPORTS
+
+Role Studio accepts the files in any order and checks references again after each import. The cleanest first picture on Data quality comes from importing the HR catalogues first (job functions, job codes, organisation units, legal entities, locations), then workers and assignments, then applications, entitlements and the hierarchy, then accounts and account entitlements, then match overrides, and finally technical roles and SAP tables.
+
+Role Studio treats each file name, together with its worksheet, as one source. Importing the same file and worksheet again updates what that source delivered before and removes the records it no longer contains; records from other files are kept. So give a corrected extract the same file name as the one it corrects. A corrected extract under a new file name is a second source: records it delivers with different values are set aside on Data quality (DQ-IMP-013), and the records of the old file stay. To make one worksheet the complete content of its data type, choose Replace on the worksheet screen and confirm it. Use a separate project for trials with a few rows. Imports [page rs.04.imports] explains the import itself and the import history.
+
+Related pages: Import field reference [page rs.05.macos-import-field-reference], HR extracts [page rs.05.hr-extracts], Account correlation [page rs.05.account-correlation], Data quality [page rs.04.data-quality], Import your first HR and access data [page rs.03.import-your-first-data].
+
+
+------------------------------------------------------------------------
+
+Import field reference
+======================
+Page id: rs.05.macos-import-field-reference
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/05-integration-guide/macos-import-field-reference.md
+Edition: Role Studio macOS
+Product version: 1.4.0
+Status: Accepted
+
+This reference gives the rules that every extract must meet, the checks applied to each row, and the fields of the HR catalogue and access categories, field by field. The tables come from the definitions in the release itself. The fields of workers and assignments are in HR extracts [page rs.05.hr-extracts], and those of the SAP tables in SAP role extracts [page rs.05.sap-role-extracts]. Prepare HR and access data for a Mac project [page rs.05.macos-data-preparation] says which categories a project needs.
+
+FILES ROLE STUDIO READS
+
+| Item | Rule |
+| File types | Excel workbooks (.xlsx, .xlsm) and delimited text (.csv, .txt, .tsv). Any other type is refused with "unsupported file type" and the extension. |
+| Excel | Every worksheet is read as its own table, so one workbook can hold several categories. |
+| Delimiter | Taken from the first line of a text file: the most frequent of comma, semicolon, tab and vertical bar, or a comma when none occurs. |
+| Quotes | Double quotes enclose a value, two double quotes stand for one, and a quoted value may contain line breaks. A quoted value that is never closed refuses the file. |
+| Encoding | UTF-8, with or without a byte-order mark, or UTF-16 with a byte-order mark (Excel's Unicode Text). A file without valid UTF-8 is read as Windows-1252. A file that mixes UTF-8 with invalid bytes is refused: save it again as CSV UTF-8. |
+| Column names | Each name may appear once, whatever its letter case. A value in a column without a name, or beyond the last named column, refuses the file, so nothing is dropped without notice. |
+| Size | At most 3,000,000 data rows per sheet or file. Excel workbooks are also limited in the memory they need when opened; Known limitations [page rs.10.known-limitations] gives the figures. The message names the limit that was reached: split the extract or deliver it as CSV. |
+| Dates | YYYY-MM-DD, also with a time after a T, which is ignored; DD.MM.YYYY, YYYYMMDD, DD/MM/YYYY, or a date cell in Excel. Empty, 00000000 and 0000-00-00 mean no date, and a date beginning with 9999 means open-ended. Any other value quarantines the row. Month-first dates are read day first. |
+| Yes and no | Y, YES, TRUE, 1 and X mean yes; N, NO, FALSE and 0 mean no; empty means no value. Any other value quarantines the row. |
+| Whole numbers | Decimals are cut to the whole number, and text quarantines the row. |
+
+CHECKS ON EVERY ROW
+
+Rows that fail a check are quarantined: they are set aside with the reason and are not in the project's data. Role Studio never corrects a value. Correct it at the source and import the complete extract again. Quarantined rows are listed on Data quality [page rs.04.data-quality].
+
+| Rule | Severity | Meaning |
+| DQ-IMP-001 | Blocker | A required field is empty in the row |
+| DQ-IMP-002 | Blocker | The same key appears twice with different values |
+| DQ-IMP-003 | Blocker | A date cannot be read |
+| DQ-IMP-004 | Blocker | A value is not a number, or not a yes or no value, where one is required |
+| DQ-IMP-005 | Minor | An exact duplicate row, collapsed to one |
+| DQ-IMP-006 | Blocker or Minor | A mapped cell holds an Excel error, a formula without a saved result or an unreadable value. In a required field the row is set aside; in an optional field it is imported without that value |
+| DQ-IMP-007 | Blocker or Minor | A date-formatted cell in a text field. For an identifier the row is set aside (format the column as Text and import again); otherwise the date is imported as text |
+| DQ-IMP-008 | Minor | A job-code worksheet gives one job function code different names (that function is not taken from the worksheet), or uses one name for different codes (each code is taken as delivered) |
+| DQ-IMP-009 | Blocker | Organisation hierarchy (one column per level): a gap between levels, or a level with a name but no code or a code but no name |
+| DQ-IMP-010 | Minor | A record that Role Studio derived from this worksheet (a job function or an organisation unit) is already imported from another source with different values; that record is kept |
+| DQ-IMP-011 | Minor | A job function code was derived from its name (DERIVED-JF-...), or could not be derived because of a conflict |
+| DQ-IMP-012 | Minor | Merge: another file delivered the same record identically; it is kept once |
+| DQ-IMP-013 | Blocker | Merge: another file delivered the same record with different values; the existing record is kept and this row is not imported |
+| DQ-IMP-014 | Minor | Merge: a source no longer delivers a record that another source of the same data type may still deliver |
+
+WHEN A FILE IS NOT IMPORTED
+
+| Message | What to do |
+| "unsupported file type ... (CSV or XLSX expected)" | Save the extract as .xlsx or CSV |
+| "... looks like a title, not column names" | Remove the title row or rows above the column names, so that the column names are the first row with values |
+| "No worksheet with data could be read in this file ..." | Save the file again in Excel as .xlsx, or export each worksheet as CSV |
+| "several schemas fit; choose the category explicitly" | On a Mac this message appears only for a file imported from the OneDrive-synchronised folder, where the data type is detected automatically. The worksheet screen does not show it. Import the file with Import a workbook instead, and choose the data type under What does the worksheet contain? |
+| "no supported schema matched; map the columns (Source Mappings) or choose the category explicitly" | On a Mac this message appears only for a file imported from the OneDrive-synchronised folder, where the data type is detected automatically. The worksheet screen does not show it, and Source Mappings is not a panel on the Mac. Import the file with Import a workbook instead, choose the data type under What does the worksheet contain?, and choose the column for each item |
+| "required fields not mapped:" followed by the fields | On a Mac this message appears only for a file imported from the OneDrive-synchronised folder. Rename the columns to a recognised name, or import the file with Import a workbook instead and choose the column for each listed item. On the worksheet screen, Check all rows names each missing item instead, as "Choose the column that holds the" followed by the item |
+| "SAP extracts do not carry the system id: specify the system (e.g. SAP-PRD)" | Enter the SAP system id and import again |
+| "column '...' appears twice" | Rename one of the two columns |
+| "... row(s) have more values than there are named columns" | The delimiter or the quotes are wrong; export the file again as CSV UTF-8 |
+| "a quoted value that starts on line ... is never closed" | Correct the quotes on that line |
+| "the file mixes UTF-8 text with invalid bytes" | Save the file again as CSV UTF-8 |
+
+Each category below lists its fields. Required fields must be present and filled in every row. Key fields together identify a record, and a re-import updates the record with the same key. The column names are the ones Role Studio recognises without help, whatever their letter case; for any other name, choose the column for the item on the worksheet screen on Imports [page rs.04.imports].
+
+HR CATALOGUE CATEGORIES
+
+hr_job_functions. The job-function catalogue. HR owns job functions, and most eligibility rules are written against them.
+
+| Field | Required | Key | Column names recognised |
+| job_function_id | yes | yes | externalCode, jobFunction, JobFunctionCode, JOB_FUNCTION |
+| name | yes | no | externalName, name_en_US, jobFunctionName, description |
+| business_function | no | no | jobFunctionType, businessFunction |
+| business_capability | no | no | capability |
+
+hr_job_codes. Job classifications, each mapped to a job function. When the extract names the job function but has no job function code, choose the job function name column: the job function code is then not required, and Role Studio makes a code beginning DERIVED-JF- from the exact name and reports it on Data quality (DQ-IMP-011). A row that has a code keeps it, and a code the source delivers later replaces the derived one.
+
+| Field | Required | Key | Column names recognised |
+| job_code_id | yes | yes | externalCode, jobCode, JOB_CODE, jobKey, jobClassification, functiecode, STELL, stelle |
+| name | yes | no | externalName, name_en_US, jobTitle, description |
+| job_function_id | yes | no | jobFunction, cust_jobFunction, JOB_FUNCTION |
+| job_function_name | no | no | functionName, jobFunctionDescription, jobFunctionText |
+| grade_band | no | no | grade, payGrade, jobLevel |
+
+hr_positions. Positions. Used only as an eligibility attribute; Role Studio does not treat a position as a job.
+
+| Field | Required | Key | Column names recognised |
+| position_id | yes | yes | code, position, positionCode, positionNumber, positionNo, positionNr, positie, positienummer, planstelle, PLANS |
+| job_code_id | no | no | jobCode, jobKey, jobClassification, functiecode, STELL, stelle |
+| org_unit_id | no | no | orgUnit, organisationUnitId, organizationUnitId, organisationalUnitId, organizationalUnitId, organisationUnit, organizationUnit, organisationalUnit, organizationalUnit, orgUnitCode, ORGEH, organisationseinheit, organisatieEenheid, department, afdeling, dept, departmentId, costCenter, costCentre, kostenplaats, kostenstelle, KOSTL |
+| position_type | no | no | positionType, type |
+
+hr_org_units. The organisation hierarchy. The parent column builds the hierarchy that the operator UNDER uses. You may leave the level out: Role Studio then reports each unit's depth in the hierarchy on Data quality (DQ-HR-019) instead.
+
+| Field | Required | Key | Column names recognised |
+| org_unit_id | yes | yes | orgUnit, organisationUnitId, organizationUnitId, organisationalUnitId, organizationalUnitId, organisationUnit, organizationUnit, organisationalUnit, organizationalUnit, orgUnitCode, ORGEH, organisationseinheit, organisatieEenheid, externalCode, department, afdeling, dept, departmentId, code, costCenter, costCentre, kostenplaats, kostenstelle, KOSTL |
+| name | yes | no | externalName, name_en_US, description, orgUnitName, organisationUnitName, organizationUnitName, orgUnitDescription, departmentName, afdelingsnaam |
+| level | yes | no | orgLevel, type, hierarchyLevel, niveau |
+| parent_org_unit_id | no | no | parent, parentDepartment, parent_externalCode, parentCode, parentOrgUnit, parentId, parentOrganisationUnit, parentOrganizationUnit, parentOrgUnitCode, bovenliggendeEenheid |
+| valid_from | no | no | startDate, effectiveStartDate |
+| valid_to | no | no | endDate, effectiveEndDate |
+
+hr_org_hierarchy. An organisation hierarchy delivered with one column per level, for example business unit, division, department and team. Every filled level of a row becomes an organisation unit: its level is the name of the column it comes from and its parent is the unit one level up. When a code column is chosen for a level, the code identifies the unit; otherwise the unit is identified by the path of names, for example Sales / North / Inside sales, and a name that contains  /  is refused for that reason. A row with an empty level above a filled one, a name without a code (when a code column is chosen) or a code without a name gives no units and is set aside (DQ-IMP-009). Use this data type instead of hr_org_units when the HR extract has no parent column.
+
+| Field | Required | Key | Column names recognised |
+| level_1_name | yes | no | businessUnit, businessUnitName, bu, buName |
+| level_1_code | no | no | businessUnitCode, businessUnitId, buCode, buId |
+| level_2_name | no | no | division, divisionName, divisie |
+| level_2_code | no | no | divisionCode, divisionId |
+| level_3_name | no | no | department, departmentName, afdeling, afdelingsnaam |
+| level_3_code | no | no | departmentCode, departmentId, afdelingscode |
+| level_4_name | no | no | team, teamName, section, sectionName |
+| level_4_code | no | no | teamCode, teamId, sectionCode |
+
+hr_legal_entities. Legal entities (companies).
+
+| Field | Required | Key | Column names recognised |
+| legal_entity_id | yes | yes | externalCode, company, companyCode |
+| name | yes | no | externalName, name_en_US, description |
+| country | no | no | country, countryCode |
+
+hr_locations. Locations (sites).
+
+| Field | Required | Key | Column names recognised |
+| location_id | yes | yes | externalCode, location, locationCode |
+| name | yes | no | externalName, name_en_US, description |
+| country | no | no | country, countryCode |
+
+ACCESS CATEGORIES
+
+access_applications. Applications and directories, each with its owner.
+
+| Field | Required | Key | Column names recognised |
+| app_id | yes | yes | application, applicationId, system |
+| name | yes | no | applicationName, description |
+| owner_ref | yes | no | owner, applicationOwner, appOwner |
+| criticality | no | no | criticality, tier |
+| in_scope | no | no | inScope |
+
+access_entitlements. The entitlement catalogue: groups, application roles, licences and similar.
+
+| Field | Required | Key | Column names recognised |
+| app_id | yes | yes | application, system |
+| entitlement_key | yes | yes | entitlement, groupId, objectGUID, roleName |
+| name | yes | no | displayName, entitlementName, groupName |
+| entitlement_type | yes | no | type, entitlementType |
+| privileged | yes | no | isPrivileged, privilegedFlag |
+| sensitivity | no | no | sensitivityLevel |
+| description | no | no | desc |
+| owner_ref | no | no | owner, entitlementOwner |
+
+access_entitlement_hierarchy. Nested groups and composite entitlements.
+
+| Field | Required | Key | Column names recognised |
+| app_id | yes | yes | application, system |
+| parent_key | yes | yes | parent, parentGroup |
+| child_key | yes | yes | child, memberGroup |
+| relation | no | no | relationType |
+
+access_permissions. Fine-grained permissions inside an application.
+
+| Field | Required | Key | Column names recognised |
+| app_id | yes | yes | application, system |
+| permission_key | yes | yes | permission |
+| resource | yes | no | object |
+| action | yes | no | operation |
+| description | no | no | desc |
+
+access_entitlement_permissions. Which permissions each entitlement grants.
+
+| Field | Required | Key | Column names recognised |
+| app_id | yes | yes | application, system |
+| entitlement_key | yes | yes | entitlement |
+| permission_key | yes | yes | permission |
+
+access_accounts. Application and directory accounts.
+
+| Field | Required | Key | Column names recognised |
+| app_id | yes | yes | application, system |
+| account_key | yes | yes | account, samAccountName, userName, login |
+| account_type | yes | no | type, accountType |
+| status | yes | no | accountStatus, enabled |
+| match_value | yes | no | employeeId, employeeID, personKey, matchValue |
+| last_activity | no | no | lastLogon, lastLogin, lastActivity |
+
+access_account_entitlements. Which account holds which entitlement (group memberships, role assignments).
+
+| Field | Required | Key | Column names recognised |
+| app_id | yes | yes | application, system |
+| account_key | yes | yes | account, member, userName |
+| entitlement_key | yes | yes | entitlement, group, groupId |
+| valid_from | no | no | assignedDate, assigned_date, startDate |
+| valid_to | no | no | endDate |
+| assignment_source | no | no | source, assignmentSource |
+| via_key | no | no | via |
+
+access_match_overrides. Accounts that an application owner has matched to a person by hand.
+
+| Field | Required | Key | Column names recognised |
+| app_id | yes | yes | application, system |
+| account_key | yes | yes | account |
+| person_key | yes | no | userId, employeeId |
+
+access_technical_roles. Existing technical roles from an identity governance platform or an application.
+
+| Field | Required | Key | Column names recognised |
+| tech_role_key | yes | yes | roleKey, technicalRole, role |
+| name | yes | no | roleName, description |
+| source_system | no | no | system |
+
+access_technical_role_entitlements. The content of those technical roles.
+
+| Field | Required | Key | Column names recognised |
+| tech_role_key | yes | yes | roleKey, technicalRole, role |
+| app_id | yes | yes | application, system |
+| entitlement_key | yes | yes | entitlement |
+
+access_role_assignments. Observed role assignments, as evidence of approved requests.
+
+| Field | Required | Key | Column names recognised |
+| match_value | yes | yes | employeeId, personKey, userId |
+| role_key | yes | yes | role, roleId |
+| valid_from | yes | yes | startDate, assignedDate |
+| valid_to | no | no | endDate |
+| request_ref | no | no | requestId, ticket |
+| approver_ref | no | no | approver, approvedBy |
+
+Related pages: Prepare HR and access data for a Mac project [page rs.05.macos-data-preparation], Import file formats [page rs.05.import-file-formats], Imports [page rs.04.imports], Data quality [page rs.04.data-quality], Common errors in the application [page rs.08.common-errors].

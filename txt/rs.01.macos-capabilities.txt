@@ -1,0 +1,217 @@
+What Role Studio macOS can do
+=============================
+Page id: rs.01.macos-capabilities
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/01-product-overview/macos-capabilities.md
+Edition: Role Studio macOS
+Product version: 1.4.0
+Status: Accepted
+
+This page lists every function of Role Studio macOS 1.4.0, grouped by area. For each function it says what you can do, whether the server edition offers it too, and which page gives the steps or the details. Use it to check whether a task is supported before you plan an engagement.
+
+The list describes Role Studio macOS 1.4.0, build 1400020. Functions marked "New in build 1400020" were added in that build. A function with a note in its description has a limit, and a function marked "Not on a Mac" is described here only so that you know the Mac edition does not offer it.
+
+Read the list together with Known limitations [page rs.10.known-limitations], which says what the application does not do or does only within limits, and what to do instead.
+
+STARTING, NAVIGATING AND ACCESSIBILITY
+
+| Function | What you can do | Editions | Described in |
+| Start on My Work | Open the application and start on My Work, signed in automatically as the local operator of the Mac. | Mac only | Install Role Studio on a Mac [page rs.02.macos-installation], First start on a Mac [page rs.03.first-start-macos] |
+| Sidebar navigation by area | Find each page in the sidebar, grouped as Home, Roles, Discovery, Assurance, Data and Outputs. | Mac only | First start on a Mac [page rs.03.first-start-macos], Navigation map [page rs.09.navigation-map] |
+| Every function reachable | Reach every page of the application from the sidebar or the menus. | Both editions | Navigation map [page rs.09.navigation-map] |
+| Go menu with shortcuts | Open the main pages from the Go menu with Command-1 to Command-7. | Mac only | Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts] |
+| Settings for project and members | Open Project & members with Settings (Command-comma). | Mac only | Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts], Project and members [page rs.04.project-and-members] |
+| Project switching from the menu | Change to another project with Switch Project (Shift-Command-P). | Mac only | Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts], Create a project [page rs.03.create-a-project] |
+| Hide sidebar | Hide or show the sidebar with Control-Command-S. | Mac only | Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts], First start on a Mac [page rs.03.first-start-macos] |
+| Find on page | Search the current page with Find (Command-F); matches are highlighted. | Mac only | Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts], Role Studio macOS 1.4.0 release notes [page rs.10.macos-1-4-0-release-notes] |
+| Back and forward navigation | Go back and forward between the pages you opened. | Mac only | Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts] |
+| Product name in the app menu and About panel | See the product name in the application menu and in the About panel. | Mac only | Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts], Upgrade Role Studio on a Mac [page rs.02.macos-upgrade] |
+| File menu | Import files, open exports and reports, and open the data and reports folders from the File menu. | Mac only | Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts], Data folder and backup on a Mac [page rs.06.macos-data-folder-and-backup] |
+| Built-in help | Open Getting Started and the log file from the Help menu. | Mac only | Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts], First start on a Mac [page rs.03.first-start-macos] |
+| Page title in the toolbar | See the title of the current page in the toolbar. | Mac only | First start on a Mac [page rs.03.first-start-macos] |
+| Project switcher in the toolbar | Change project with the project switcher in the toolbar. | Mac only | First start on a Mac [page rs.03.first-start-macos], Create a project [page rs.03.create-a-project] |
+| Adaptive window layout | Make the window as small as 1024 by 640 pixels; below a width of 1280 pixels the side panel opens over the page. | Mac only | First start on a Mac [page rs.03.first-start-macos] |
+| Mac-relevant options only | See only the pages that apply to the Mac; there is no OneDrive page. | Mac only | Role Studio macOS [page rs.macos] |
+| Keyboard operation | Operate tables and commands with the keyboard. | Both editions | Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts] |
+| Visible focus indicator | See a visible focus ring on the control that has the keyboard focus. | Both editions | Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts] |
+| Colour-independent status indicators | Read every status from a symbol and a word, not from colour alone. | Both editions | Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts] |
+| Plain language | Read plain language instead of specification codes in ordinary text. | Both editions | Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts], Role Studio macOS 1.4.0 release notes [page rs.10.macos-1-4-0-release-notes] |
+| Accessibility support | Use VoiceOver, Increase Contrast, Reduce Motion and larger text sizes. | Both editions | Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts], Known limitations [page rs.10.known-limitations] |
+
+IMPORTING DATA
+
+| Function | What you can do | Editions | Described in |
+| Native file selection on the Mac | Choose import files in the standard Mac Open panel. | Mac only | Imports [page rs.04.imports], Import your first HR and access data [page rs.03.import-your-first-data] |
+| File inspection before import | Check a file before importing it; checking stores nothing (on a Mac: Read worksheets and Check all rows). | Both editions | Imports [page rs.04.imports], Import your first HR and access data [page rs.03.import-your-first-data] |
+| HR data import with quarantine | Import HR data; rows that cannot be trusted are quarantined instead of corrected. | Both editions | Imports [page rs.04.imports], Import your first HR and access data [page rs.03.import-your-first-data] |
+| Duplicate-free re-import | Import a corrected extract again without creating duplicates. | Both editions | Imports [page rs.04.imports], Import your first HR and access data [page rs.03.import-your-first-data] |
+| Access data import | Import accounts and entitlements from your applications. | Both editions | Imports [page rs.04.imports], Import your first HR and access data [page rs.03.import-your-first-data] |
+| SAP multi-sheet workbook import | Import a SAP role export with several sheets as one Excel workbook, for a named system. | Both editions | Imports [page rs.04.imports], Import your first HR and access data [page rs.03.import-your-first-data] |
+| Unrecognised file handling | Get a clear refusal when a file matches no supported format; nothing is imported. | Both editions | Imports [page rs.04.imports], Import your first HR and access data [page rs.03.import-your-first-data] |
+| Import provenance | See each imported file in the import history with its checksum. | Both editions | Imports [page rs.04.imports], Import your first HR and access data [page rs.03.import-your-first-data] |
+| Quarantine review | Review quarantined rows with the original row and the reason. | Both editions | Data quality [page rs.04.data-quality] |
+| Saved column mappings | Save a column mapping when your extract uses other column names. | Both editions | Imports [page rs.04.imports], Import your first HR and access data [page rs.03.import-your-first-data] |
+| Design Workbook download | Download the Design Workbook, an Excel copy of the role design. | Both editions | Design Workbook (offline review and bulk edit) [page rs.04.design-workbook] |
+| Offline Design Workbook editing | Edit the Design Workbook offline and apply the changes. | Both editions | Design Workbook (offline review and bulk edit) [page rs.04.design-workbook] |
+| Lost-update protection for workbooks | Be protected against overwriting changes made in Role Studio after the workbook was downloaded. | Both editions | Design Workbook (offline review and bulk edit) [page rs.04.design-workbook], Common errors in the application [page rs.08.common-errors] |
+| Third-party workbook compatibility | Apply a Design Workbook saved by another spreadsheet application in the Excel format. | Both editions | Design Workbook (offline review and bulk edit) [page rs.04.design-workbook] |
+| Merge or replace on import | Import a file again without losing what other files delivered; make one worksheet the complete content of its data type only by choosing Replace and confirming it. New in build 1400020. | Mac only | Imports [page rs.04.imports], Import file formats [page rs.05.import-file-formats] |
+| Organisation hierarchy with one column per level | Import an organisation hierarchy delivered as business unit, division, department and team columns; units, levels and parents are derived row by row. New in build 1400020. | Mac only | Import field reference [page rs.05.macos-import-field-reference], Import file formats [page rs.05.import-file-formats] |
+| Job function codes derived from names | Import a job-code worksheet that names job functions without codes; Role Studio makes a code beginning DERIVED-JF- and reports it. New in build 1400020. | Mac only | Import field reference [page rs.05.macos-import-field-reference], Data quality [page rs.04.data-quality] |
+| Job code and organisation unit from the position | Import assignments that carry a position but no job code or organisation unit; the position supplies them and Data quality reports it. New in build 1400020. | Mac only | Import file formats [page rs.05.import-file-formats], Data quality [page rs.04.data-quality] |
+| Plain reporting of unreadable cells and file layout problems | See Excel error cells, formulas without a saved result, date-formatted identifiers, a title row above the column names and a file without a readable worksheet reported in plain words. New in build 1400020. | Mac only | Imports [page rs.04.imports], Import field reference [page rs.05.macos-import-field-reference] |
+
+DATA QUALITY
+
+| Function | What you can do | Editions | Described in |
+| Data quality findings | Review data quality findings with severity, rule, affected record and owner. | Both editions | Data quality [page rs.04.data-quality] |
+| Data quality severity filter | Filter data quality findings by severity. | Both editions | Data quality [page rs.04.data-quality] |
+| Data quality summary on the dashboard | See the state of the data on the Dashboard. | Both editions | Understand the dashboard [page rs.03.understanding-the-dashboard] |
+| Source or derived origin of records | See on Data quality, the Eligibility matrix and the Excel reports whether a record came from an imported file or was derived by Role Studio. New in build 1400020. | Mac only | Data quality [page rs.04.data-quality], Eligibility [page rs.04.eligibility] |
+
+ROLE ENGINEERING
+
+| Function | What you can do | Editions | Described in |
+| Business role catalogue | Work through the business role catalogue in a sortable table. | Both editions | Business roles [page rs.04.business-roles] |
+| Draft business role creation | Create a draft business role. | Both editions | Business roles [page rs.04.business-roles] |
+| Role detail panel with keyboard navigation | Open a role in the side panel and move through the table with the keyboard. | Both editions | Business roles [page rs.04.business-roles], Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts] |
+| Sortable role lists | Sort role lists by any column. | Both editions | Business roles [page rs.04.business-roles] |
+| Configurable columns | Choose which columns a table shows. | Both editions | Business roles [page rs.04.business-roles] |
+| Role search and filter | Search and filter the role lists. | Both editions | Business roles [page rs.04.business-roles] |
+| Access profiles | Create access profiles; each profile belongs to one application. | Both editions | Access profiles [page rs.04.access-profiles], Common errors in the application [page rs.08.common-errors] |
+| Access profile assignment to roles | Link access profiles to a business role. | Both editions | Access profiles [page rs.04.access-profiles], Role page: definition, versions and gate decisions [page rs.04.role-detail] |
+| Eligibility rules and matrix | Define eligibility rules and review the eligibility matrix. | Both editions | Eligibility [page rs.04.eligibility], Role page: definition, versions and gate decisions [page rs.04.role-detail] |
+| Joiner, mover, leaver and rehire simulation | Simulate joiner, mover, leaver and rehire events against the role model. | Both editions | Lifecycle simulation (joiner, mover, leaver) [page rs.04.lifecycle-simulation], Worked example: a joiner and a mover in a manufacturing company [page rs.04.example-joiner-and-mover] |
+| Role versioning | Edit a role definition and save it as a new version. Recording the approval of a version needs a second person and is done in the server edition. | Both editions | Role page: definition, versions and gate decisions [page rs.04.role-detail], Common errors in the application [page rs.08.common-errors] |
+| Eligibility rule removal | Remove an eligibility rule from a role. | Both editions | Role page: definition, versions and gate decisions [page rs.04.role-detail], Eligibility [page rs.04.eligibility] |
+| Role-based access mapping view | Review which roles give which access on the RBAC mapping page. | Both editions | RBAC mapping [page rs.04.rbac-mapping] |
+
+ROLE DISCOVERY AND MINING
+
+| Function | What you can do | Editions | Described in |
+| Role mining overview | See the results of role mining at a glance. | Both editions | Role mining [page rs.04.role-mining], Run your first role analysis [page rs.03.first-role-analysis] |
+| Plain-language access patterns | Read access patterns in plain words, with the method kept on the candidate page and in the report. | Both editions | Role mining [page rs.04.role-mining], Run your first role analysis [page rs.03.first-role-analysis] |
+| Explained role candidates | Open a role candidate with each measure explained; a candidate is a recommendation, not a role. | Both editions | Role mining [page rs.04.role-mining], Run your first role analysis [page rs.03.first-role-analysis] |
+| Outlier and sensitive access review | Review outliers, sensitive access and the limitations of the analysis on their own tabs. | Both editions | Role mining [page rs.04.role-mining], Run your first role analysis [page rs.03.first-role-analysis] |
+| Role candidate filter | Filter the role candidates. | Both editions | Role mining [page rs.04.role-mining] |
+| Role candidate detail view | Open a role candidate on its own page. | Both editions | Role mining [page rs.04.role-mining], Promote a mining candidate to a draft role [page rs.04.promote-a-candidate] |
+| Promotion permission check | See at the button when turning a candidate into a role is refused, and why. | Both editions | Role mining [page rs.04.role-mining], Promote a mining candidate to a draft role [page rs.04.promote-a-candidate] |
+| Controlled candidate promotion | Turn a candidate into a draft role for further design; this is not an approval. | Both editions | Promote a mining candidate to a draft role [page rs.04.promote-a-candidate] |
+| Technical role catalogue | Browse, search and open the technical roles from your systems. | Both editions | Technical roles [page rs.04.technical-roles], SAP role extracts [page rs.05.sap-role-extracts] |
+| Technical role to access profile mapping | Map a technical role to an access profile; a duplicate mapping is refused. | Both editions | Technical roles [page rs.04.technical-roles] |
+| Candidate and outlier decisions | Recording decisions on candidates and outliers is not part of the Mac edition, and advanced role mining is not part of this release (see Known limitations). | Not on a Mac | Promote a mining candidate to a draft role [page rs.04.promote-a-candidate], Known limitations [page rs.10.known-limitations] |
+| HR-driven role mining | Choose the mining method and get eligibility proposals from HR structure alone, per job function, job-code cluster and organisation subtree, for people or positions. New in build 1400020. | Mac only | Role mining [page rs.04.role-mining], Run your first role analysis [page rs.03.first-role-analysis] |
+| Safeguards for roles promoted from HR-driven candidates | Promote an HR-driven candidate to a draft role with its eligibility rule; the role stays blocked from production, assignments and export until validated access is designed. New in build 1400020. | Mac only | Promote a mining candidate to a draft role [page rs.04.promote-a-candidate], Role mining [page rs.04.role-mining] |
+
+ACCESS ASSURANCE
+
+| Function | What you can do | Editions | Described in |
+| Access reconciliation | Compare the access people should have with the access they have. | Both editions | Access findings (reconciliation) [page rs.04.access-findings] |
+| Segregation of duties analysis | Find conflicting access with the segregation of duties analysis. | Both editions | Segregation of duties [page rs.04.segregation-of-duties] |
+| Governance parties | Add the parties that take part in governance. | Both editions | Responsibilities (governance register) [page rs.04.responsibilities] |
+| Responsibility assignment | Link a person or group to a governance party. | Both editions | Responsibilities (governance register) [page rs.04.responsibilities] |
+| Self-assignment prevention | Be stopped from mapping yourself to a party that would approve your own work. | Both editions | Responsibilities (governance register) [page rs.04.responsibilities], Common errors in the application [page rs.08.common-errors] |
+| Refusal reasons at the point of action | See the reason for a refusal where you took the action. | Both editions | Responsibilities (governance register) [page rs.04.responsibilities], Common errors in the application [page rs.08.common-errors] |
+| Governance assignment management | Save governance assignments and deactivate a party. | Both editions | Responsibilities (governance register) [page rs.04.responsibilities] |
+
+APPROVALS AND PUBLICATION CONTROL
+
+| Function | What you can do | Editions | Described in |
+| Six-step role approval | Follow each role through its six-step approval path; publication stays blocked until the path is complete. | Both editions | Approvals and publication readiness [page rs.04.approvals-and-publication], Role page: definition, versions and gate decisions [page rs.04.role-detail] |
+| Segregation-of-duties enforcement in approvals | See an approval refused with the segregation of duties reason; nothing is recorded. | Both editions | Approvals and publication readiness [page rs.04.approvals-and-publication], Role page: definition, versions and gate decisions [page rs.04.role-detail] |
+| Approval integrity for imported decisions | Rely on approvals: imported or typed decisions never count as approval. | Both editions | Approvals and publication readiness [page rs.04.approvals-and-publication], Role page: definition, versions and gate decisions [page rs.04.role-detail] |
+| Publication readiness checklist | Check a role against its readiness checklist and see why publication is closed. | Both editions | Approvals and publication readiness [page rs.04.approvals-and-publication], Role page: definition, versions and gate decisions [page rs.04.role-detail] |
+| Decision log integrity status | See whether the decision log is intact. | Both editions | Approvals and publication readiness [page rs.04.approvals-and-publication], Audit trail [page rs.04.audit-trail] |
+| Recorded approval decisions | Recording a permitted approval decision needs a second person and is available in the server edition only. On a Mac, decisions are not recorded. | Not on a Mac | Approvals and publication readiness [page rs.04.approvals-and-publication], Role page: definition, versions and gate decisions [page rs.04.role-detail] |
+| Evidence verification | Verify the evidence of a generated package. | Both editions | Reports and publishing [page rs.04.reports-and-publishing] |
+
+WORK MANAGEMENT AND THE DASHBOARD
+
+| Function | What you can do | Editions | Described in |
+| My Work for users without assignments | See a useful My Work page even before you are assigned any work. | Both editions | My Work [page rs.04.my-work], First start on a Mac [page rs.03.first-start-macos] |
+| Role engineer work assignment | See the work assigned to you as role engineer. | Both editions | My Work [page rs.04.my-work] |
+| Notifications | Follow changes in the project through the notifications bell. | Both editions | Notifications [page rs.04.notifications] |
+| Guided start with demonstration data | Start from an empty project, or load fictional demonstration data to learn the product. | Both editions | Try Role Studio with demonstration data [page rs.03.demonstration-data], Dashboard [page rs.04.dashboard] |
+| Production readiness dashboard | See the four capabilities and what blocks production use on the Dashboard, in plain words. | Both editions | Understand the dashboard [page rs.03.understanding-the-dashboard], Dashboard [page rs.04.dashboard] |
+| Fail-safe production publication | Rely on publication to production being refused, with a notice, while its conditions are not met. | Both editions | Understand the dashboard [page rs.03.understanding-the-dashboard], Approvals and publication readiness [page rs.04.approvals-and-publication] |
+
+DELIVERABLES, REPORTS AND PUBLICATION
+
+| Function | What you can do | Editions | Described in |
+| Excel deliverables | Generate the Excel deliverables of the project. | Both editions | Reports and publishing [page rs.04.reports-and-publishing] |
+| IGA package draft | Write a draft IGA package for your identity governance system. | Both editions | Reports and publishing [page rs.04.reports-and-publishing], Vendor-neutral IGA package [page rs.05.iga-package] |
+| Collision-safe downloads | Download a file without replacing an existing file of the same name. | Both editions | Reports and publishing [page rs.04.reports-and-publishing], Reports for you [page rs.04.reports-for-you] |
+| Original file names kept | Keep the original file name when no file of that name exists. | Both editions | Reports and publishing [page rs.04.reports-and-publishing] |
+| Show downloads in Finder | Show a downloaded file in the Finder from the notice. | Mac only | Reports and publishing [page rs.04.reports-and-publishing] |
+| Clean downloads | Download without leaving temporary files behind. | Both editions | Reports and publishing [page rs.04.reports-and-publishing], Role Studio macOS 1.4.0 release notes [page rs.10.macos-1-4-0-release-notes] |
+| Audited downloads | Have every download recorded in the audit trail. | Both editions | Reports for you [page rs.04.reports-for-you], Audit trail [page rs.04.audit-trail] |
+| Reports for you | Find the reports meant for you on Reports for you. | Both editions | Reports for you [page rs.04.reports-for-you] |
+| Document store publication | Publish deliverables to a folder on the Mac. | Both editions | Reports and publishing [page rs.04.reports-and-publishing] |
+| Safe download interruption | Cancel a download, or recover from an interrupted or failed one, without a partial file under the final name. | Both editions | Reports and publishing [page rs.04.reports-and-publishing], Common errors in the application [page rs.08.common-errors] |
+
+AUDIT TRAIL
+
+| Function | What you can do | Editions | Described in |
+| Tamper-evident audit trail | Rely on a tamper-evident audit trail per project and see its integrity status. | Both editions | Audit trail [page rs.04.audit-trail] |
+| Recording of sign-ins, refusals and changes | Find every sign-in, refusal and change in the audit trail. | Both editions | Audit trail [page rs.04.audit-trail] |
+| Audit trail filters | Filter the audit trail. | Both editions | Audit trail [page rs.04.audit-trail] |
+
+PROJECTS
+
+| Function | What you can do | Editions | Described in |
+| Project creation | Create a project; required fields are checked and a duplicate project id is refused. | Both editions | Create a project [page rs.03.create-a-project], Project and members [page rs.04.project-and-members] |
+| Project switching | Open a project and switch between projects. | Both editions | Project and members [page rs.04.project-and-members], Create a project [page rs.03.create-a-project] |
+| Project data isolation | Keep the data of each project separate from every other project. | Both editions | Create a project [page rs.03.create-a-project], Project and members [page rs.04.project-and-members] |
+| Project membership and lifecycle | Manage project members, archive a project and set its evaluation date. | Both editions | Project and members [page rs.04.project-and-members], Create a project [page rs.03.create-a-project] |
+| Self-parent organisational root setting | Recognise an organisation unit that names itself as its parent as the valid root of the organisation, with a reason that is kept and audited. New in build 1400020. | Mac only | Project and members [page rs.04.project-and-members], Data quality [page rs.04.data-quality] |
+
+ACCESS SECURITY AND SESSIONS
+
+| Function | What you can do | Editions | Described in |
+| Secure local sign-in on the Mac | Be signed in automatically and securely as the local operator; there are no passwords. | Mac only | Security and privacy on a Mac [page rs.07.macos-security-and-privacy], First start on a Mac [page rs.03.first-start-macos] |
+| Session reset after restart | Keep your saved work when the local service restarts, with a message at start-up. How the related sign-in protection is described publicly is being reviewed. | Mac only | First start on a Mac [page rs.03.first-start-macos], Start-up and service messages on a Mac [page rs.08.macos-start-up-messages] |
+| Protection against cross-site requests | Only the Role Studio window can use its local connection. How this protection is described publicly is being reviewed. | Both editions | Security and privacy on a Mac [page rs.07.macos-security-and-privacy], First start on a Mac [page rs.03.first-start-macos] |
+| Local-only service on the Mac | Rely on the local service being reachable from this Mac only, with its data in private folders. | Mac only | Security and privacy on a Mac [page rs.07.macos-security-and-privacy], Architecture and supported environments [page rs.01.architecture] |
+| Single running instance | Run one copy at a time; opening Role Studio again brings the running window to the front. | Mac only | Start-up and service messages on a Mac [page rs.08.macos-start-up-messages], Security and privacy on a Mac [page rs.07.macos-security-and-privacy] |
+| Protection against port hijacking | See a clear message at start-up when no free local port is available. How the related protection is described publicly is being reviewed. | Mac only | Start-up and service messages on a Mac [page rs.08.macos-start-up-messages] |
+| My access overview | See your own permissions on My access. | Both editions | My access [page rs.04.my-access], Access roles and permissions [page rs.06.access-roles] |
+| Automatic session expiry | Be signed out after 30 minutes without activity or after 8 hours, and sign in again by reopening the application. | Both editions | Security and privacy on a Mac [page rs.07.macos-security-and-privacy], Configuration reference [page rs.09.workspace-configuration] |
+| Hardened runtime protection on the Mac | Run an application whose code is protected by the macOS hardened runtime and notarised by Apple. | Mac only | Install Role Studio on a Mac [page rs.02.macos-installation], Security and privacy on a Mac [page rs.07.macos-security-and-privacy] |
+
+RELIABILITY AND DATA INTEGRITY
+
+| Function | What you can do | Editions | Described in |
+| Clean quit | Quit from the application menu; the application and its local service stop. | Mac only | First start on a Mac [page rs.03.first-start-macos], Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts] |
+| Work kept after restart | Open the application again and find all your work as you left it. | Both editions | First start on a Mac [page rs.03.first-start-macos], Upgrade Role Studio on a Mac [page rs.02.macos-upgrade] |
+| Recovery after a service failure | Continue after the local service stopped unexpectedly; saved work is kept. | Mac only | First start on a Mac [page rs.03.first-start-macos], Start-up and service messages on a Mac [page rs.08.macos-start-up-messages] |
+| Rollback to the previous version | Return to the previous version with the backup of the data folder; ask support before you roll back. | Mac only | Version compatibility [page rs.10.compatibility], Upgrade Role Studio on a Mac [page rs.02.macos-upgrade] |
+| Database integrity checks | Rely on each change being saved as a whole; restore the backup if the data folder was damaged. | Both editions | Data folder and backup on a Mac [page rs.06.macos-data-folder-and-backup], Configuration reference [page rs.09.workspace-configuration] |
+| Reproducible, explainable results | Get the same results from the same data, with an explanation for each result. | Both editions | Role mining methods and their limits [page rs.09.algorithms-and-limitations], Role mining [page rs.04.role-mining] |
+| Existing files never modified | Rely on Role Studio never changing your existing files. | Both editions | Reports for you [page rs.04.reports-for-you], Reports and publishing [page rs.04.reports-and-publishing] |
+
+THE MAC APPLICATION
+
+| Function | What you can do | Editions | Described in |
+| Signed and notarised Mac application | Install an application that is signed and notarised, so macOS confirms where it comes from. | Mac only | Install Role Studio on a Mac [page rs.02.macos-installation], Security and privacy on a Mac [page rs.07.macos-security-and-privacy] |
+| Product name in Finder, Spotlight and the menu bar | Find the application as IG Role Studio in the Finder, in Spotlight and in the menu bar. | Mac only | Install Role Studio on a Mac [page rs.02.macos-installation], Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts] |
+| Light appearance | Work in the Light appearance. | Mac only | First start on a Mac [page rs.03.first-start-macos], Role Studio macOS 1.4.0 release notes [page rs.10.macos-1-4-0-release-notes] |
+| Live Light and Dark mode | Switch between Light and Dark while the application is open; it follows the Mac setting. | Mac only | First start on a Mac [page rs.03.first-start-macos], Role Studio macOS 1.4.0 release notes [page rs.10.macos-1-4-0-release-notes] |
+| Native Mac window design | Use a Mac window with the window buttons over the sidebar. | Mac only | First start on a Mac [page rs.03.first-start-macos] |
+| Direct downloads with notice | Save downloads straight to the Downloads folder without a Save panel, with a notice. | Mac only | Reports and publishing [page rs.04.reports-and-publishing], Role Studio macOS 1.4.0 release notes [page rs.10.macos-1-4-0-release-notes] |
+
+FURTHER FUNCTIONS DESCRIBED IN THIS DOCUMENTATION
+
+The pages also describe the following functions. They are parts of the functions above, except the OneDrive folder, which is a function of its own.
+
+| What you can do | Described in |
+| Import from, and publish to, a OneDrive-synchronised folder on the Mac when OneDrive is installed. | Imports [page rs.04.imports], Reports and publishing [page rs.04.reports-and-publishing] |
+| Set a review frequency for a role and see the periodic reviews that are due on My Work. | Role page: definition, versions and gate decisions [page rs.04.role-detail], My Work [page rs.04.my-work] |
+| Review the governance register: activity coverage, outstanding decisions, register integrity, actors and responsibility spaces. | Responsibilities (governance register) [page rs.04.responsibilities] |
+| See the design change history and compare versions of a role field by field. | Role page: definition, versions and gate decisions [page rs.04.role-detail], Audit trail [page rs.04.audit-trail] |
+| Set the data folder, the log level and the session limits as an administrator. | Configuration reference [page rs.09.workspace-configuration] |
+| Back up and restore the data folder, and remove the data at the end of an engagement. | Data folder and backup on a Mac [page rs.06.macos-data-folder-and-backup], Data handling and synthetic data [page rs.07.data-handling] |
+
+NOT PART OF THIS RELEASE
+
+Moving a workspace from a Mac into a server installation with an encrypted migration package is still being built and is not part of Role Studio macOS 1.4.0. Advanced role mining is not part of this release either.
+
+Related pages: What Role Studio is [page rs.01.what-is-role-studio], Practical use cases for IAM consultants [page rs.01.consultant-use-cases], Known limitations [page rs.10.known-limitations], Navigation map [page rs.09.navigation-map].

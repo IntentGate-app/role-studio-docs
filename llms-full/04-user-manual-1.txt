@@ -1,0 +1,974 @@
+IntentGate Role Studio documentation, plain text: User manual (1 of 2)
+Section of llms-full.txt; the entry point is llms.txt.
+
+------------------------------------------------------------------------
+
+My Work
+=======
+Page id: rs.04.my-work
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/my-work.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+My Work is the inbox of Role Studio. It lists the decisions, validations and responsibilities that are yours in the current project, together with the role versions you have been assigned to work on. It never records a decision itself: each item opens the role, finding or register entry where the decision is made, and where Role Studio checks your authority before it records anything. The list is worked out again from the project's records every time you open the page, so it cannot fall out of date.
+
+Open it from the sidebar under Home or with Command-1. On a Mac, Role Studio opens on My Work when it starts. Everyone who can sign in to a project sees the page, but each person sees only their own items.
+
+[image: My Work page of the local operator in the fictional demonstration project: the note that the sign-in is not mapped to a governance party, tiles with 0 decisions due, 0 validations, 9 responsibility items and 0 assigned, and the list of register items such as vacancies to fill and ownerships to confirm (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/my-work-overview.png)]
+
+Figure: My Work: what is waiting for you in the open project.
+
+[image: Annotated screenshot of the My Work page, with 4 numbered callouts that the list below the figure explains (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/my-work-overview-annotated.png)]
+
+Figure: My Work, annotated.
+
+1. Whose items: the note at the top says whose items you are looking at.
+2. Sign-in not mapped: on a Mac the local operator is not mapped to a governance party, so no decisions are listed; this is expected and needs no action.
+3. Tiles: count your items by kind; choose a tile to show only that kind.
+4. Open: each item opens the place where the decision is made.
+
+BEFORE YOU START
+
+Decision items come from the approval gates of business roles and from the governance register, and validations from the access findings, so the page fills only once the project has roles, register entries or imported access to compare. Decisions and validations are listed only when your sign-in is mapped to a governance party, as explained below.
+
+WHOSE WORK IS SHOWN
+
+The note at the top of the page says whose items you are looking at: your governance party, and the business domains and applications that the governance register gives you. Gate decisions, validations and register items belong to a governance party, not to a sign-in, so they appear only when your sign-in is mapped to a party.
+
+If your sign-in is not mapped, the page says "Your sign-in is not mapped to a governance party" and lists no decisions for you. The IAM Product Owner or an operator maps sign-ins to parties on Responsibilities. You cannot map your own sign-in; that would let you grant yourself decision rights. On a Mac the local operator is not mapped to a party, which is why the decision part of My Work stays empty there. The message also says to ask the IAM Product Owner to map your sign-in. On a Mac that advice does not apply: the local operator is the only sign-in, and the app does not let anyone map their own sign-in, so in the app the message is expected and you do not need to do anything about it. The desktop edition is for designing roles, and the formal decisions are taken by the accountable people, as described in Role page: definition, versions and gate decisions [page rs.04.role-detail].
+
+THE FOUR KINDS OF ITEM
+
+The tiles at the top count your items by kind. Choose a tile to show only that kind, and choose it again, or Show all, to see everything. The filter only narrows your own list; it can never show someone else's work.
+
+Decisions due are approval gates that your party is accountable for on a business role, sorted in gate order. Each item says what is needed, why it is yours (the accountable governance role, the domain and the register entry that resolves to you) and the role's current status. If you designed the role, the item says that you may not decide that gate: validation and approval must come from someone other than the designer.
+
+Validations are access findings that you are the responsible validator for, grouped by application and kind of difference, such as "4 observed but not justified access differences". The item opens Access findings, where you record a resolution with a rationale.
+
+Responsibility items are entries in the governance register that name your party, or that you maintain, and that still need action: a vacant responsibility needs an accountable party, a disputed one needs the dispute resolved, and a proposed one needs to be confirmed with evidence or disputed.
+
+Assigned to you lists the role versions a Role Engineer assignment gives you. These are working notes about who is engineering a role. They grant no approval, governance or production authority. For an operator, the item names the readiness checks the role still fails, so you know what to work on next.
+
+PERIODIC REVIEWS DUE
+
+When the role versions in force are due or overdue for their periodic review, a separate list shows them with the date the review was due and how that date was derived: from the last completed approval, publication or review of the governed version and the review frequency approved with it. Due dates are evaluated on today's date, not on the project's evaluation date. The list is shown to the party accountable for the review and, for the whole project, to operators and the IAM Product Owner. The review itself is recorded on the role page by the accountable party.
+
+ROLE ENGINEER ASSIGNMENTS
+
+Operators and the IAM Product Owner see a table of every current role version with the engineer assigned to it. To assign or change the engineer:
+
+1. Find the role in the Role Engineer assignments table.
+2. Choose the engineer's governance party in the Engineer list.
+3. Choose Assign. To remove the assignment, choose Clear.
+
+The change is written to the audit trail. An assignment never adds or removes a decision item: the register alone decides who may decide a gate.
+
+WHAT YOU SHOULD SEE
+
+The note at the top starts with "Showing items for:" and names your governance party, or "your sign-in (not mapped to a governance party)", followed by your domains and applications. The four tiles give the counts, and the list below them is headed All your work with the number of items. When nothing is waiting, it reads "Nothing is waiting for you in" followed by the project name.
+
+CHECK IT WORKED
+
+After Assign in Role Engineer assignments, the page confirms "Engineer assigned to" with the role id and version, and the count in the table heading, for example "3 of 38 assigned", goes up by one. Clear confirms "Assignment cleared for" the role version, and an Assign that changes nothing reads "No change".
+
+IF IT FAILS
+
+An Assign that reports "choose a role version" did not receive a valid role version; reload the page and assign again. When decisions you expect are missing, read the note at the top: an unmapped sign-in lists none, as explained under Whose work is shown. Other messages are explained in Common errors [page rs.08.common-errors].
+
+Related pages: Dashboard [page rs.04.dashboard], Responsibilities (governance register) [page rs.04.responsibilities], Approvals and publication readiness [page rs.04.approvals-and-publication], Access findings (reconciliation) [page rs.04.access-findings].
+
+
+------------------------------------------------------------------------
+
+Dashboard
+=========
+Page id: rs.04.dashboard
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/dashboard.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+The Dashboard is the project's status page. Open it from the sidebar under Home, with Command-2, or with File › Home (Shift-Command-H). Every access role can see it, but not everyone sees the same page: people who run the programme see the whole project, and people who only decide on their own roles see their own scope.
+
+[image: Enterprise dashboard of the fictional Northwind Appliances demonstration project after the demonstration data was loaded: nine items waiting for a decision, the role lifecycle with 0 of 38 roles production-ready, the warning that production publication fails closed, and the bars of What blocks production (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/dashboard-demonstration-data-loaded.png)]
+
+Figure: The dashboard of the demonstration project.
+
+[image: Annotated screenshot of the Dashboard, with 6 numbered callouts that the list below the figure explains (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/dashboard-demonstration-data-loaded-annotated.png)]
+
+Figure: The Dashboard, annotated.
+
+1. Enterprise dashboard: the page heading for operators, the IAM Product Owner, HR and management viewers.
+2. Reports & publishing: the button operators get in the page heading.
+3. Waiting for a decision: the decisions waiting in the project.
+4. Role lifecycle: where the business roles stand in their lifecycle.
+5. Publication fails closed: no role can become production-ready while no approved evidence system is connected.
+6. What blocks production: the readiness checks and how many roles fail each one.
+
+BEFORE YOU START
+
+Nothing needs to be prepared. The Dashboard works on whatever the open project holds and fills in as data is imported, roles are designed and responsibilities are mapped. In a new project it shows the first steps instead, as described under An empty project.
+
+THE ENTERPRISE VIEW
+
+Workbench operators, the IAM Product Owner, HR and management viewers see the page headed Enterprise dashboard. It shows, for the whole project, where the business roles stand in their lifecycle, the readiness checks that block production and how many roles fail each one, one panel for each of the four capabilities (role engineering, role mining, reconciliation and governance), a data strip with the size and confidence of the imported data, and the decisions waiting in the project. Operators also get a Reports & publishing button in the page heading. Understand the dashboard [page rs.03.understanding-the-dashboard] explains every figure on this view and how to read it.
+
+THE BUSINESS VIEW
+
+People whose only access roles are Business Role Owner, Application Owner or Governance approver see a page headed with the number of decisions waiting for them, such as "3 decisions are waiting for you", or "Nothing is waiting for your decision". The note under the heading names the business domains their view is scoped to through the governance register. The page then shows:
+
+- Your decisions, the same items as the decisions on My Work, with a link to View all in My Work. Each item opens the role or finding where you decide.
+- Roles in your scope, with each role's status, its next step and who it is with. "You" marks the roles where the next step is yours.
+- Three tiles: how many roles are governance-ready, how many segregation-of-duties findings are in your scope (for those who can see segregation of duties), and how many reports you may download.
+- Enterprise summary (aggregates), folded away, with the lifecycle, the four capability panels and the data strip for the whole project. It contains totals only, never person-level data.
+
+On both views, when no approved evidence system is connected, the page states that no role can become production-ready yet because publication fails closed until verified approval evidence is possible.
+
+AN EMPTY PROJECT
+
+In a project without imported data and without roles, the Dashboard shows the project name with "is empty" and the first steps instead: Import extracts, which needs the Workbench operator role, and Map responsibilities, which works without any HR or access data.
+
+On a Mac, an operator also sees Load demonstration data; see Try Role Studio with demonstration data [page rs.03.demonstration-data].
+
+If the Dashboard reports that the project is empty although you imported data, check the project switcher: each project keeps its own data, and an import goes into the project that was open at the time.
+
+Nothing on the Dashboard changes the project. Its links open the pages where work is done.
+
+WHAT YOU SHOULD SEE
+
+Until their data exists, the capability panels show a short note instead of figures: "No role design loaded yet." for role engineering, "No observed access imported yet." for role mining and "Needs intended and observed access." for reconciliation. The Data strip shows the number of identities, entitlements and account assignments, the data-quality blockers out of all data-quality findings, and the rows quarantined.
+
+CHECK IT WORKED
+
+Use the Data strip as a quick check after each import. The number of identities changes after an HR extract, and the entitlements and account assignments after an application extract. A blocker count above zero means that Data quality has Blocker issues, which the Data quality link in the strip opens.
+
+IF IT FAILS
+
+If the Dashboard still reports that the project is empty after an import, see An empty project above. The Data quality link in the strip is shown only to people who may view HR data. Other messages are explained in Common errors [page rs.08.common-errors].
+
+Related pages: My Work [page rs.04.my-work], Business roles [page rs.04.business-roles], Reports and publishing [page rs.04.reports-and-publishing].
+
+
+------------------------------------------------------------------------
+
+Business roles
+==============
+Page id: rs.04.business-roles
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/business-roles.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+Business roles is the catalogue of the roles you are designing: what each role is for, who should hold it, how it is granted and where it stands on its way to approval. It is the page role engineers spend most of their time on, and the page business owners use to see the roles in their domain. Open it from the sidebar under Roles or with Command-3. Every access role can see it.
+
+A business role in Role Studio is defined in business terms and grants access only through the access profiles linked to it. Each role belongs to one business domain, such as finance or manufacturing, because the accountable owners are resolved per domain in the governance register. Each role also has a tier and an assignment method, which together say how people receive it:
+
+| Tier | Meaning | Assignment |
+| T1 General Birthright | Access everyone in scope receives, such as e-mail and the intranet | Automatic only |
+| T2 Organizational Birthright | Access derived from where a person works: organisation unit, legal entity, location or country | Automatic only |
+| T3 Functional Business Role | Access tied to a job, usually through the job function | Automatic, with a written justification, or on demand |
+| T4 Specialist Role | Specialist or sensitive access | On demand only, with a time limit (TTL) or just-in-time (JIT) |
+
+Tiers classify roles; they do not decide which access wins when a person holds several roles. Birthright access [page rs.04.birthright-access] explains how T1 and T2 roles are granted, and Eligibility [page rs.04.eligibility] how eligibility rules decide who holds a role.
+
+[image: Business role catalogue of the fictional demonstration project, with search, tier and domain filters and 38 roles listed with tier, domain, assignment, risk, holders and the status Requested (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/business-roles-catalogue.png)]
+
+Figure: The business roles catalogue.
+
+[image: Business role catalogue with the fictional Accounts Payable Clerk role selected; the side panel shows its tier, domain, assignment, holders, review frequency, two access profiles and its gate history (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/business-roles-side-panel.png)]
+
+Figure: A selected role opens a summary panel on the right.
+
+[image: Annotated screenshot of the Business roles page with a role selected, with 9 numbered callouts that the list below the figure explains (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/business-roles-side-panel-annotated.png)]
+
+Figure: Business roles with a role selected, annotated.
+
+1. Search: finds roles by role id, name or job function.
+2. Tier and Domain: narrow the list.
+3. Filter: applies Tier and Domain.
+4. RBAC mapping: follows every role through its profiles and applications to the entitlements.
+5. Columns: the column chooser adds more columns to the table.
+6. Selected row: opens the side panel.
+7. Side panel: the role's name, purpose, status, profiles and gate history.
+8. Open full details: opens the role's own page.
+9. New business role: expand it to create a draft role.
+
+FIND A ROLE
+
+The search field finds roles by role id, name or job function. Tier and Domain narrow the list; choose Filter to apply them. The table shows, for each role, its role id, name, tier, domain, assignment method, risk, the number of intended holders and its status. The column chooser adds the lifecycle stage, whether the role is governance-ready, who may request it, its profiles, the number of entitlements, what is blocking it, its periodic review and its implementation evidence. Columns can be sorted by choosing their heading.
+
+A role is governance-ready when the governance register resolves a confirmed owner for each of the three accountabilities it requires, for the role's business domain or the role itself on today's date: Business Role Owner, Business Authority Owner and Risk & Compliance. If any of them is proposed, disputed, vacant, missing or in conflict, the role is not governance-ready and the Blocking column names which. Governance-ready is about ownership only; it is not approval and not production readiness. The Dashboard and Responsibilities [page rs.04.responsibilities] count how many roles are governance-ready.
+
+Select a row to open the side panel: the role's name and business purpose, its status and whether it is governance-ready, its tier, domain, assignment, holders, risk and review frequency, the access profiles it links and its gate history. Open full details opens the role's own page, described in Role page: definition, versions and gate decisions [page rs.04.role-detail]. The table can be used from the keyboard: the arrow keys move the selection, Return opens the side panel, Command-Down Arrow opens the role page and Escape closes the panel.
+
+Status is never typed in. Role Studio derives it from the authenticated gate decisions recorded for the role version: Requested, Draft, In Design, Submitted, Validated, Approved, Published or Under Review, and Rejected, Suspended or Retired when a role leaves that path. Holders are worked out too: for an automatic role, from its eligibility rules and the HR data on the project's evaluation date; for an on-demand role, from the imported evidence of approved assignments.
+
+People who may see the RBAC mapping get a link above the table to RBAC mapping, which follows every role through its profiles and applications to the entitlements. See RBAC mapping [page rs.04.rbac-mapping].
+
+CREATE A DRAFT ROLE
+
+Workbench operators can create roles in any domain, and business role owners in the domains the register gives them. Role engineering often starts from a mining candidate instead, which is described in Promote a mining candidate to a draft role [page rs.04.promote-a-candidate].
+
+1. Expand New business role (draft) below the table.
+2. Enter a role id that starts with ROLE-, such as ROLE-T3-PROD-PLANNER. Role Studio stores it in capitals; letters, digits and hyphens are allowed.
+3. Enter a name, such as "Production Planner".
+4. Choose the tier and the assignment method. The form refuses combinations the tier does not allow.
+5. Enter the business domain, such as MFG. Operators can type a new domain or pick one the project already knows; role owners choose from their own domains.
+6. Enter the business purpose in a sentence a business owner would recognise, such as "Plan production orders and capacity for one plant".
+7. For an automatic T3 role, enter the justification for granting it automatically. For a T4 role, enter a time limit in days, set JIT to yes, or both.
+8. Choose the risk (Low, Medium or High).
+9. Choose Create draft role.
+
+A new role starts in status Requested. The next step, Initiate, is decided by the Business Authority Owner of the domain. Until the role passes its gates it is a design, and nothing about it reaches any target system.
+
+If a field is wrong, nothing is saved and the message at the top of the page starts with "Refused:" and names each problem, for example "role id must look like ROLE-XXX (upper case, digits, dashes)", "T2 allows Automatic assignment only", "business domain is required (owners are resolved per domain)", "T4 roles need a TTL or JIT" or "automatic T3 assignment needs a justification".
+
+DESIGN ISSUES AND GOVERNANCE FINDINGS
+
+After every import, Role Studio checks the design against the new data. When the import history links to the design issues, the page lists them below the table: eligibility values or job functions that no longer exist in the HR reference data, entitlements missing from the catalogue or held in quarantine, and owners that no longer resolve in the register. Each issue links to the role or profile concerned.
+
+Governance findings on decisions lists recorded decisions that Role Studio did not count, with the reason, such as a decision taken out of order, by someone who is not the accountable party, or by the role's designer.
+
+Related pages: Role page: definition, versions and gate decisions [page rs.04.role-detail], Access profiles [page rs.04.access-profiles], Eligibility [page rs.04.eligibility], Approvals and publication readiness [page rs.04.approvals-and-publication].
+
+
+------------------------------------------------------------------------
+
+Role page: definition, versions and gate decisions
+==================================================
+Page id: rs.04.role-detail
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/role-detail.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+Each business role has its own page. It holds the role's definition, the eligibility rules and access profiles that make it up, the people who would hold it, its approval path and the full history of every change and decision. Open it from Business roles by choosing a role id, or with Open full details (Command-Down Arrow) in the side panel. The page always shows one version of the role; the version list at the top switches between versions.
+
+[image: Role page of the fictional Accounts Payable Clerk role in status Requested, with the approval path from Initiate to Publish, the Record a decision form with the message that the local operator cannot record decisions, the decision history and the production readiness checks (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/role-detail-approval-path.png)]
+
+Figure: The role page with its approval path.
+
+[image: Annotated screenshot of a role page, with 9 numbered callouts that the list below the figure explains (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/role-detail-approval-path-annotated.png)]
+
+Figure: The role page, annotated.
+
+1. Role name and id: the heading of the role page.
+2. Tier, assignment, domain and status: shown under the role's name.
+3. RBAC mapping of this role: a link for people who may see it.
+4. Approval path: the six steps with their state.
+5. Record a decision: the form is shown disabled to the local operator.
+6. Reason: why the local operator cannot record decisions.
+7. Decision history: every decision on this version and whether it counts.
+8. Production readiness: the eight readiness checks with Pass or Fail.
+9. Publish to production: stays disabled until every check passes.
+
+THE HEADING
+
+Under the role's name and id the page shows the business purpose, the tier with its label, the assignment method, the domain and the status, followed by the time limit and JIT setting for specialist roles. A role that was created from a mining candidate says so. A second line shows the lifecycle stage, when the periodic review of this version is due and on what basis, which version is in force if it is not this one, and the implementation evidence that has been recorded. Links lead to the access findings for this role and to its RBAC mapping, for people who may see them.
+
+APPROVAL PATH AND DECISIONS (MACOS)
+
+On a Mac the page shows the approval summary directly under the heading. The approval path lists the six steps a role takes, Initiate, Discover, Design, Validate, Approve and Publish, each with its state: Passed or Returned by the last decision that counts, History only when decisions exist but none of them count, Not started, or Blocked for Publish while a readiness check fails. The seventh step, Review, follows once the role is in use.
+
+Who decides each step is listed beside the path. In Role Studio's framework the Business Authority Owner decides Initiate, Approve and Review, the Role Owner decides Discover, Design and Publish, and the Risk and Compliance Owner decides Validate. Responsibilities links to the governance register, where those governance roles are bound to named people for each domain.
+
+The Record a decision form has a gate, an outcome (Pass, Fail, Approved, Rejected, ReturnForRevision or Opened), an evidence reference from an approved system, such as an ITSM change number, the evidence's SHA-256, a package id for Publish, and notes. Role Studio decides whether a decision counts when you submit it, not the form. It checks that you are mapped to the governance party the register makes accountable for that gate in this domain, that the gates are taken in order, and that the person who designed this version is not the one validating or approving it.
+
+The local operator of the macOS edition cannot record decisions. The form is shown disabled with the reason: on this computer you design and promote roles, but formal approval requires an authorized approver other than you. Until that approver decides, the role stays Requested and publishing stays closed. This is deliberate: a role model approved by its own designer would not be evidence of anything.
+
+Decision history lists every decision on this version, newest first, with the gate, the outcome, the governance role it was recorded for, the date and whether it counts towards approval. A decision that does not count says why: imported without a signed-in decision maker, segregation of duties, out of order, not the accountable role, not authorised in the register, or design checks failing. Decisions that arrived in an imported Design Workbook are kept as history only. The link beside the heading reports whether the decision log's hash chain is intact and opens the audit trail.
+
+Production readiness lists the eight readiness checks with Pass, Fail or Not applicable and the detail of each: approved through every gate, no blocking segregation-of-duties finding, reconciliation within tolerance, governance owners in place, validation and approval evidence verified, all entitlements in the catalogue, tier and assignment method consistent, and no blocking design issue. The Publish to production button stays disabled, with the number of failing checks, until every check passes. Approval is not production readiness.
+
+An evidence reference and hash are recorded as pending verification. A production approval needs the evidence to be verified by an approved evidence system that your organisation has connected to Role Studio.
+
+CHANGE THE DEFINITION
+
+A version can be edited while it is Requested, Draft, In Design or Rejected. Once a version has been submitted it is governed and immutable, and the page says so with a Create version button. To change a governed role:
+
+1. Choose Create version n, where n is the next version number. Role Studio copies the role, its job functions, eligibility rules and profile links into the new version, in status Requested, and the gates start again.
+2. Make your changes on the new version.
+
+People who may edit the role (operators, and business role owners in their domain) can expand Edit role definition and change the name, tier, assignment, business purpose, description, justification for automatic assignment, time limit, JIT, risk and the review frequency in months. Choose Save. If someone else saved the role after you opened the page, your save is refused with a message that starts "Conflict - nothing was saved" and nothing is overwritten. Reload the page, check the other change and make yours again.
+
+ELIGIBILITY RULES AND ACCESS PROFILES
+
+The eligibility table lists the rules of this version with their group, attribute, operator and value; Eligibility [page rs.04.eligibility] explains how they are evaluated. While the version is editable you can add a rule (group, attribute, operator, value, then Add rule) and remove one with remove.
+
+The access profiles list shows the profiles this version links. Link profile adds one from the profiles that exist, and unlink removes one. Above the lists, the five-level model shows how the role is built, from job functions through the role and its profiles to its entitlements and their fine-grained permissions, and the entitlement table lists each entitlement with the profile it comes from, whether it is mandatory and how many nested entitlements and permissions it expands to.
+
+ACCOUNTABILITY, FINDINGS AND HISTORY
+
+Accountable actors lists the people the governance register resolves for this role's responsibilities, including the application owners concerned, and any responsibility that blocks production. Below it the page lists the role's gate history, the segregation-of-duties findings that involve it, its design issues, and the authenticated decision log with the party, the governance role acted as, the signed-in person, the time, the evidence reference and the record hash.
+
+Version history shows every change to the role, its eligibility rules and job functions, its profile links and the profiles it uses, field by field, 50 changes to a page, with newer and older links. With more than one version, Compare versions shows the differences between any two versions, including the effective entitlements.
+
+Holders lists the people who would hold the role and on what basis. Person-level holders are visible only to the role's owners, HR, the IAM Product Owner and operators.
+
+Related pages: Business roles [page rs.04.business-roles], Approvals and publication readiness [page rs.04.approvals-and-publication], Eligibility [page rs.04.eligibility], Access profiles [page rs.04.access-profiles], Responsibilities (governance register) [page rs.04.responsibilities].
+
+
+------------------------------------------------------------------------
+
+Access profiles
+===============
+Page id: rs.04.access-profiles
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/access-profiles.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+An access profile bundles entitlements from exactly one application: for example the SAP roles a production planner needs in the SAP production system, or the Entra ID groups that give access to a plant's scheduling tool. Business roles never contain entitlements directly. They link access profiles, so the content of each application stays in the hands of the people who know that application. Application owners maintain the profiles of their applications; role owners decide which profiles a business role links.
+
+This split matters when applications change. If the SAP team replaces two composite roles with one, the application owner changes the SAP profile once, and every business role that links it follows. Nobody has to edit the business roles.
+
+Open the page from the sidebar under Roles. Every access role can see it. Workbench operators can create and change profiles for any application, and application owners for the applications the governance register gives them.
+
+[image: Access profiles page of the fictional demonstration project listing 47 profiles with their application, owner, number of entitlements and the roles that use them (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/access-profiles-list.png)]
+
+Figure: The Access profiles page.
+
+[image: Annotated screenshot of the Access profiles page, with 4 numbered callouts that the list below the figure explains (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/access-profiles-list-annotated.png)]
+
+Figure: Access profiles, annotated.
+
+1. Columns: the column chooser adds the version, the application owner and the origin.
+2. Profile list: each profile with its id, name, application, owner and entitlements.
+3. Used by: the business roles that use the profile.
+4. New access profile: expand it to create a profile.
+
+THE PROFILE LIST
+
+The table lists each profile in its latest version with its profile id, name, application, owner, number of entitlements and the business roles that use it. The column chooser adds the version, the application owner resolved from the governance register and the origin of the profile. Select a row to open the side panel, which lists the current business role versions that use the profile and its entitlements; Open full details shows the profile at the top of the page.
+
+The profile details show the profile owner and the application owner of its application, the business roles that use it with their version and status, and the entitlements with their names and owners. People who may see technical detail can follow an entitlement to its page under Technical roles.
+
+CREATE A PROFILE
+
+1. Expand New access profile below the table.
+2. Enter a profile id that starts with AP-, such as AP-SAP-PP-PLANNER. Role Studio stores it in capitals.
+3. Choose the application. Application owners see only their own applications.
+4. Enter a name, such as "SAP production planning, planner".
+5. Enter the owner party, the governance party that owns the profile. It is filled in with your own party if you have one.
+6. Enter the entitlements, one per line, using the entitlement keys of the chosen application. The field suggests the first few keys of that application.
+7. Choose Create profile. Role Studio confirms how many entitlements it saved.
+
+To change a profile, open its details, edit the name, owner party or entitlement list, and choose Save profile. The entitlements must all belong to the profile's application; a profile cannot mix applications. As with roles, if someone else saved the profile after you opened it, your save is refused as a conflict and nothing is overwritten.
+
+A change to a profile changes the effective access of every business role that links it. Check Used by business roles before you save, and look at the role pages afterwards: an entitlement that is missing from the catalogue or held in quarantine shows up as a design issue on the roles concerned.
+
+MAPPING EXISTING TECHNICAL ROLES
+
+When an application already has its own roles, such as SAP single and composite roles, you usually build profiles by mapping those technical roles rather than by typing entitlement keys. That is done on the Technical roles page; see Technical roles [page rs.04.technical-roles].
+
+Related pages: Business roles [page rs.04.business-roles], Role page: definition, versions and gate decisions [page rs.04.role-detail], Technical roles [page rs.04.technical-roles], RBAC mapping [page rs.04.rbac-mapping].
+
+
+------------------------------------------------------------------------
+
+Eligibility
+===========
+Page id: rs.04.eligibility
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/eligibility.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+Eligibility answers the question every role model must answer before it can be automated: who should hold this role? In Role Studio the answer is written as eligibility rules on each business role, using the HR attributes your workforce data carries. The Eligibility page then shows the result for the whole design at once, as a matrix of job functions against roles.
+
+[image: Eligibility matrix with fictional demonstration data: job functions such as Office Administrator, Accounts Payable Clerk and Buyer in rows, current roles in columns with the number of eligible people, and below it the non-human identities excluded from human business roles (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/eligibility-matrix-overview.png)]
+
+Figure: The eligibility matrix.
+
+[image: Annotated screenshot of the Eligibility page, with 4 numbered callouts that the list below the figure explains (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/eligibility-matrix-overview-annotated.png)]
+
+Figure: The eligibility matrix, annotated.
+
+1. Job function row: the job function's id, name and number of identities.
+2. Role columns: one column per current business role.
+3. Cell: the number of active people in that job function who hold the role.
+4. Non-human identities: the identities that the rules would have matched, excluded from human business roles.
+
+In Role Studio macOS the matrix also has an origin column after the job function name: source when the job function was delivered by an imported file, derived when Role Studio made it from a job-code worksheet that names the function without a code (its id begins DERIVED-JF-). The screenshots above were taken before this column was added. The same origin column is in the Eligibility_Matrix sheet of the role catalogue workbook.
+
+HOW ELIGIBILITY RULES WORK
+
+A rule is a condition on one attribute: an attribute, an operator and a value. The attributes you can use are the job function, job code, position type, organisation unit, legal entity, location, country, employment class, worker type and identity type. These are static attributes from HR. Context that changes from request to request, such as the time of day or the device, is not part of eligibility; that belongs to runtime authorisation in the target systems.
+
+The operators are:
+
+| Operator | The rule holds when |
+| EQ | the attribute equals the value |
+| NE | the attribute does not equal the value |
+| IN | the attribute is one of the values, separated by semicolons, such as NL01;DE01 |
+| NOT_IN | the attribute is none of the values |
+| UNDER | the organisation unit is the value or lies anywhere below it in the organisation hierarchy |
+
+Rules are combined in groups. All rules in one group must hold, and they must hold for the same employment: a person with two jobs does not become eligible by meeting one condition in each. A person is eligible when any one group holds. A production planner role in a manufacturing company might have group A with job function EQ PRODUCTION-PLANNING and organisation unit UNDER PLANT-EINDHOVEN, and group B with job function EQ PRODUCTION-PLANNING and location IN EHV;VLD. A planner in a department under the Eindhoven plant qualifies through group A; a planner at either site outside that hierarchy qualifies through group B.
+
+Rules are evaluated on the project's evaluation date against the HR assignment in effect on that date. Only active people count.
+
+What eligibility means depends on the role's assignment method. For an automatic role, every eligible person is an intended holder. For an on-demand role, eligibility only makes a person able to request the role; they become a holder when an approved assignment is imported as evidence. Someone who holds an on-demand role without being eligible is still listed, with that fact recorded, so it can be reviewed.
+
+Rules are written on the role page, under eligibility: choose the group (A by default), the attribute and the operator, enter the value and choose Add rule. See Role page: definition, versions and gate decisions [page rs.04.role-detail]. Rules can be changed only while the role version is editable.
+
+To delete a rule, choose remove in its row of the eligibility table on the role page. Role Studio confirms "Eligibility rule removed". If someone changed or removed the rule after you opened the page, the removal is refused and nothing is changed; reload the role page and check the rules again.
+
+THE ELIGIBILITY PAGE
+
+Open it from the sidebar under Roles. Every access role can see it. It needs both HR data and a role design; until both exist, the page says "Needs HR data and a design."
+
+The matrix has one row per job function, with the job function's id, name and the number of identities in it, and one column per current business role. Each cell gives the number of active people in that job function who hold the role through eligibility or an approved assignment. A cell such as "12 (+3 req)" means that twelve people hold the role and three more are eligible to request it. Up to 200 job functions are shown.
+
+Read the matrix along both axes. Along a row, a job function with many roles may need a broader functional role; one with no role at all is a gap in the design. Down a column, a role held in many unrelated job functions may be too broad, or may really be a birthright role. Empty columns are roles whose rules match nobody, which often points to a value that does not exist in the HR data; the design issues on Business roles list those.
+
+Below the matrix, Role Studio lists the non-human identities that the rules would have matched, such as service accounts or AI agents recorded in HR. Human business roles never apply to them, and the list makes the exclusion visible instead of silent.
+
+Related pages: Birthright access [page rs.04.birthright-access], Business roles [page rs.04.business-roles], Lifecycle simulation (joiner, mover, leaver) [page rs.04.lifecycle-simulation], HR extracts [page rs.05.hr-extracts].
+
+
+------------------------------------------------------------------------
+
+Birthright access
+=================
+Page id: rs.04.birthright-access
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/birthright-access.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+Birthright access is the access a person receives simply because they work for the organisation, or because of where they work, without asking for it. Getting it right removes most of the routine access requests on a person's first day and most of the routine revocations when they move or leave. In Role Studio birthright access is modelled as business roles in the two birthright tiers, granted automatically through eligibility rules.
+
+General birthright (tier 1) roles hold the access everyone in scope receives: e-mail, the intranet, the expense tool. Their eligibility rules are usually broad, such as worker type IN Employee;Contractor, or identity type EQ Human combined with a legal entity.
+
+Organisational birthright (tier 2) roles hold access that follows from where a person works: their organisation unit, legal entity, location or country. A plant's shift-planning tool, the shared drive of a division, or the payroll portal of one country are typical examples. Tier 2 rules use those organisational attributes, often with the operator UNDER, so that one rule on a division covers every department below it.
+
+Both tiers are automatic only. Role Studio refuses a tier 1 or tier 2 role with any other assignment method, so a birthright role can never turn into something people have to request. Access that depends on the job rather than the location belongs in a functional role (tier 3); access that is sensitive or needed only for a while belongs in a specialist role (tier 4).
+
+MODEL BIRTHRIGHT ROLES
+
+Birthright roles are business roles, so creating and changing them needs the same access role: Workbench operators can do it in any business domain, and business role owners in the domains the governance register gives them. On a Mac the local operator is a Workbench operator.
+
+A practical order of work in a company with several plants and countries:
+
+1. Import the HR reference data and the workforce data, so that organisation units, legal entities, locations and countries are known. See HR extracts [page rs.05.hr-extracts].
+2. Run role mining. Candidates anchored on an organisation unit or location with very high coverage are often birthright patterns; the candidate's tier hint points the same way. See Run your first role analysis [page rs.03.first-role-analysis].
+3. On Business roles, create one tier 1 role for the access everyone shares, and one tier 2 role for each organisational scope that has its own common access, such as "Eindhoven plant, base access". Choose the assignment method Automatic.
+4. On each role's page, add the eligibility rules that describe its population, and link the access profiles that hold the access.
+5. Open Eligibility and check the columns of the new roles: each should cover the population you intended and nobody else.
+6. Use Lifecycle simulation [page rs.04.lifecycle-simulation] to check a joiner at that plant receives the birthright roles, and that a mover to another country loses the old country's tier 2 role and gains the new one.
+
+CHECK THE RESULT
+
+Access findings shows how the birthright design compares with the access people hold today. Access that the design grants but nobody has yet appears as required but missing; access people hold that no role explains appears as observed but not justified. Both are worth reviewing before a birthright role is approved, because a birthright role is granted to many people at once.
+
+Segregation of duties applies to birthright roles like any other role. A birthright role that would give everyone in a legal entity a conflicting combination appears among the role's segregation-of-duties findings, and a blocking finding stops the role from becoming production-ready.
+
+If a birthright role shows a design issue on Business roles, check its eligibility rules first. A tier 2 role must use organisational attributes only (DS-009), and every value in a rule must exist in the imported HR data (DS-010); a missing organisation unit or location usually means the HR extract is incomplete.
+
+Role Studio designs and validates birthright roles; it does not grant them. Once a birthright role is approved and published, the IGA package carries it, with its eligibility rules, to the identity governance platform that provisions the access.
+
+Related pages: Eligibility [page rs.04.eligibility], Business roles [page rs.04.business-roles], Lifecycle simulation (joiner, mover, leaver) [page rs.04.lifecycle-simulation], Access findings (reconciliation) [page rs.04.access-findings].
+
+
+------------------------------------------------------------------------
+
+Lifecycle simulation (joiner, mover, leaver)
+============================================
+Page id: rs.04.lifecycle-simulation
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/lifecycle-simulation.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+Lifecycle simulation shows what the role design would do to a person's access when something happens to them: they join, move to another job, leave, come back, change legal entity, or when a role is retired or suspended. It replays the event against the current design and the HR data and lists every role and entitlement that would be granted, kept or revoked, together with the approvals that would be needed and any new segregation-of-duties conflict. Nothing is executed. The simulation is how you test a design before anyone implements it, and how you explain to HR and the business what a reorganisation will mean for access.
+
+Open the page from the sidebar under Roles. Workbench operators, HR and the IAM Product Owner can use it. It needs HR data and a role design; until both exist, the page says "Needs HR data and a design."
+
+[image: Lifecycle simulation page with the fictional sample scenarios: the event and person fields, a summary of seven scenarios (a joiner, two movers, a leaver, a rejoiner, a role retirement and a legal-entity change) with their grants and revocations, and the first Grant lines of the detail (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/lifecycle-simulation-sample-scenarios.png)]
+
+Figure: Lifecycle simulation with the sample scenarios of the demonstration data.
+
+[image: Annotated screenshot of the Lifecycle simulation page, with 9 numbered callouts that the list below the figure explains (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/lifecycle-simulation-sample-scenarios-annotated.png)]
+
+Figure: Lifecycle simulation, annotated.
+
+1. Event: choose the event, such as JOINER, MOVER or LEAVER.
+2. Person key: the person key from the HR data.
+3. What changes: new job code, organisation unit, legal entity and location.
+4. Role: for ROLE_RETIRE or ROLE_SUSPEND, the role id.
+5. Effective date: optional; without one the evaluation date is used.
+6. Simulate: runs the simulation.
+7. Summary: one line per scenario.
+8. Detail: one line per role or entitlement with the change.
+9. Change: Grant, Keep, Revoke and the other changes.
+
+BEFORE YOU START
+
+The project needs imported HR data and at least one business role; without both the page shows "Needs HR data and a design." Look up the person key in the HR data first. Enter the new job code, organisation unit, legal entity and location as the codes used in your HR extract, not as their names. For a role event, have the role id ready.
+
+RUN A SIMULATION
+
+1. Choose the event: JOINER, MOVER, LEAVER, REJOINER, LE_CHANGE (change of legal entity), ROLE_RETIRE or ROLE_SUSPEND.
+2. For an event about a person, enter the person key from the HR data. For a joiner, enter the key the new person will have.
+3. Enter what changes. For a joiner, mover or rejoiner, enter the new job code, organisation unit, legal entity and location as far as they change; anything you leave empty keeps the person's current value. For ROLE_RETIRE or ROLE_SUSPEND, enter the role id instead.
+4. Optionally enter the effective date. Without one, the project's evaluation date is used.
+5. Choose Simulate.
+
+If the page is opened without choosing an event, it runs the sample scenarios from the most recent demonstration data loaded into the data folder, in whichever project that was, also when you work in another project. If demonstration data has never been loaded into the data folder, it says that no sample scenarios are available and asks you to choose an event.
+
+READ THE RESULT
+
+The summary gives one line per scenario with the number of grants and revocations, the number of items that need review, the roles the person may request, the on-demand roles that are not restored, any new segregation-of-duties conflicts and the number of people affected.
+
+The detail gives one line per role or entitlement with the change:
+
+| Change | Meaning |
+| Grant | The person gains this entitlement through an automatic role |
+| Keep | The person keeps it, before and after the event |
+| Revoke | The person loses it. A note flags an entitlement that is privileged and no longer covered by any role. Where a transition period for movers is configured, the change reads Revoke after the number of days |
+| Keep (covered by another role) | For a retired or suspended role: the entitlement stays because another role still grants it |
+| Requestable | The person becomes eligible for an on-demand role. It is not granted automatically; an access approver decides, with a time limit or JIT for specialist roles |
+| ReviewRequired | A mover or legal-entity change keeps an on-demand role that was not granted through eligibility. It is flagged for review by an access approver instead of being revoked automatically |
+| NotRestored | A rejoiner held this on-demand role before. It is not restored; it must be requested again |
+| Error | The person key was not found in the HR data |
+
+The new SoD column names segregation-of-duties rules that the person would newly violate through the granted access.
+
+These rules follow a deliberate principle: on-demand access is never granted, restored or revoked silently. Only automatic roles change by themselves; everything a person had to request stays a decision for a person.
+
+AN EXAMPLE
+
+In a manufacturing company, a buyer in the purchasing department of the Eindhoven plant moves to quality assurance at the same plant. Simulate MOVER with the buyer's person key, the quality assurance job code and organisation unit, and the date of the move. The detail shows the purchasing roles' SAP entitlements as Revoke, the quality roles' entitlements as Grant, and the plant's birthright access as Keep. If the buyer also held an on-demand role for approving supplier invoices, it appears as ReviewRequired rather than being removed. If the new combination would let one person both create and approve a quality notification, the new SoD column names the rule.
+
+WHAT YOU SHOULD SEE
+
+Simulate shows two tables, Summary and Detail. An event you enter appears in the summary as scenario WEB-1, with the person key you entered, or the role id for a role event, and the detail lists its lines under the same scenario id. When the person key is not found, the summary has no line for WEB-1 and only the detail shows it, with the change Error. Without an event, both tables show the sample scenarios instead.
+
+CHECK IT WORKED
+
+Check that the summary shows the person key you meant and that the detail has no line with the change Error. The Effective date field shows the project's evaluation date as a hint. A simulation without a date runs on that date, so enter the date of the event when it is a different one. Simulating changes nothing in the project, so you can repeat a simulation with other values as often as you need.
+
+IF IT FAILS
+
+A line with the change Error and the note "person not found in HR data" means that the person key is not in the imported HR data of the open project. Check the key, or import the HR extract that contains the person. For a joiner the key does not have to exist yet. If the page says that no sample scenarios are available, choose an event as described under Run a simulation. Other messages are explained in Common errors [page rs.08.common-errors].
+
+Related pages: Eligibility [page rs.04.eligibility], Birthright access [page rs.04.birthright-access], Segregation of duties [page rs.04.segregation-of-duties], Worked example: a joiner and a mover in a manufacturing company [page rs.04.example-joiner-and-mover].
+
+
+------------------------------------------------------------------------
+
+Role mining
+===========
+Page id: rs.04.role-mining
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/role-mining.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+Role mining looks at the access people actually hold and finds patterns that could become business roles. It is the bottom-up half of role engineering: the design work on Business roles says what access people should have, and mining shows what they have today and which groups share it. Bottom-up mining needs only application accounts and their entitlements; HR-driven mining, described under Top-down: HR-driven mining, needs only HR data. Neither needs an approved role catalogue, although results are far easier to interpret when HR data is present, because every pattern is anchored on an HR attribute such as a job function or organisation unit.
+
+The results are deterministic and explainable: the same data gives the same candidates, and every candidate states what it is based on. A candidate is always a recommendation. It becomes a business role only as a draft that then passes the approval gates.
+
+Open the page from the sidebar under Discovery, with Command-4, or from Go › Role Mining. Workbench operators and the IAM Product Owner see the whole project; business role owners see the candidates for their own domains. If the project holds neither HR data nor access data yet, the page says "Import HR data or application accounts and entitlements first. Mining does not need an approved role catalogue." A first walk-through is in Run your first role analysis [page rs.03.first-role-analysis].
+
+[image: Role mining page of the fictional Northwind Appliances demonstration project: a population of 575, figures for 28 candidates and 947 outlier findings, a message that 10 accounts could not be matched to one person, and the Candidates tab with pattern, anchor, people, entitlements, coverage and review status (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/role-mining-candidates.png)]
+
+Figure: Role mining candidates.
+
+[image: Role mining page with fictional demonstration data and one job-function candidate selected; the side panel shows its suggested tier, how many people hold it, bars for coverage gain, purity, over-provisioning and stability, the role it overlaps and its entitlement (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/role-mining-candidate-panel.png)]
+
+Figure: A selected candidate with its measures.
+
+[image: Annotated screenshot of the Role mining page with a candidate selected, with 9 numbered callouts that the list below the figure explains (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/role-mining-candidate-panel-annotated.png)]
+
+Figure: Role mining with a candidate selected, annotated.
+
+1. Run details: the population the run covered.
+2. Figures: candidates, selected for review, outliers, sensitive entitlements and limitations.
+3. Limitation message: links to Data quality.
+4. Tabs: Candidates, Outliers, Sensitive access and Limitations.
+5. Columns: the column chooser adds the rank, tier hint and other measures.
+6. Side panel: the pattern and the suggested tier.
+7. Open full details: opens the candidate's own page.
+8. Measures: coverage gain, purity, over-provisioning and stability.
+9. Propose as role draft: for business role owners. Anyone else, including the local operator on a Mac, sees it greyed out, with the reason directly below it, just under the edge of this figure; the local operator promotes on the candidate's page.
+
+[image: Limitations tab of role mining in the fictional demonstration project, with one limitation about 10 accounts that could not be matched to one person and the peer groups by job function below it (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/role-mining-limitations-tab.png)]
+
+Figure: The Limitations tab.
+
+BEFORE YOU START
+
+For bottom-up mining, import the application accounts and the entitlements they hold. Bottom-up mining needs nothing else, but without HR data it groups accounts by their match value instead of by person, and the job-function peer groups, organisational birthright candidates and outlier peer analysis are not available. Before a run that you want to present, review the Account matching issues on Data quality [page rs.04.data-quality], because accounts that cannot be matched to one person are left out. An application whose roles or entitlements were imported without any user assignments cannot contribute patterns either.
+
+For HR-driven mining, import the HR structure: job codes with their job functions, and organisation units (as a list or as an organisation hierarchy with one column per level), plus either the people with their employments or, without named people, the positions. Choosing the mining method needs the Workbench operator or IAM Product Owner role; on a Mac the local operator has it.
+
+THE FIGURES AT THE TOP
+
+The page runs the analysis when you open it, on the project's current data. The figures give the number of candidates, how many are selected for review, the outlier findings, the sensitive entitlements and the number of limitations. Run details shows the population the run covered and where it came from. Any limitation is also shown as a message above the tabs; the most common one says how many accounts are excluded because they could not be matched to one person, with a link to Data quality where you can review them.
+
+CANDIDATES
+
+The Candidates tab lists the patterns found. The visible columns are the candidate id, the pattern (described in plain words), the anchor (the HR attribute and value the group shares), the number of people, the number of entitlements, the coverage and the review status. The column chooser adds the rank, the date of the last decision, the tier hint, purity, over-provisioning, stability, overlaps with existing roles, internal segregation-of-duties conflicts and the relative score. Choose a column heading to sort.
+
+The pattern names are plain words, such as "Job function" or "Often held together". The candidate's own page and the Role mining report generated on Reports & publishing keep the method code behind each name, so the evidence stays exact.
+
+To narrow the list, use the Filter candidates field above the table:
+
+1. Click in the field, or press Command-F.
+2. Type one or more words, for example a job function or an entitlement. The table keeps the candidates that contain every word somewhere in the columns shown, and the line below the table says how many are shown, for example "4 of 27 shown".
+3. To search a column that is hidden, add it with the column chooser first.
+4. To see all candidates again, clear the field.
+
+A selected candidate stays selected while you filter and sort.
+
+Select a row to open the side panel. Its heading names the pattern and the suggested tier, and the line under it says how many of the population hold the pattern, for example "38 of 412 people hold all 6 entitlements". The panel shows four measures, each with its meaning:
+
+| Measure | Meaning |
+| Coverage gain | Share of all observed access that the pattern's members hold through it |
+| Purity | Share of the members who belong to the anchoring group |
+| Over-provisioning | Share of the access the anchoring group would receive but does not hold today |
+| Stability | How much the pattern stays the same when the group is resampled (1.00 = unchanged; fixed at 1.00 for patterns that are not resampled) |
+
+The panel also lists the business role the candidate overlaps most, if any, and its entitlements. Its action, Propose as role draft, is available to business role owners for their domains; people without that permission see the button greyed out (it cannot be used) and, directly below it, the message "Your access does not include promoting candidates." with a link to Show my access. On a Mac the local operator sees the greyed-out button and that message in the panel, and the promotion to a local design role is offered on the candidate's own page instead. Open full details opens the candidate's own page, where the evidence is listed in full and where promotion and review decisions are recorded; see Promote a mining candidate to a draft role [page rs.04.promote-a-candidate].
+
+A useful way to read the list is to start with high coverage and high purity, then check over-provisioning: a candidate that would give its anchor group a lot of access they do not use today is a poor basis for an automatic role. Role Studio sets no value above which a measure counts as high: high means high compared with the other candidates of the same run. The rank and the relative score compare each candidate with the others in the run. With the default settings coverage gain weighs 30%, purity 25%, stability 15%, low over-provisioning 15% and low overlap with existing roles and other candidates 15%, and a candidate with fewer than 5 people is not ranked. Candidates that overlap an existing role tell you either that the role already covers the pattern or that it has drifted from how people work.
+
+OUTLIERS
+
+The Outliers tab lists people whose access differs from the people they are compared with. It shows only privileged or potentially excessive access at first, because those need attention first; Show all lists every outlier finding and Show priority only returns to the shorter list. Each finding names who should review it. People who may not see person-level data see only the number of findings.
+
+Outliers are findings for review, not errors and not decisions. Access that turns out to be justified often belongs in a specialist role or an approved exception; access that is not justified is reported to the application owner and removed in the application by your IAM operations team.
+
+TOP-DOWN: HR-DRIVEN MINING
+
+Screenshot pending update: there is no screenshot of the Mining method field or of an HR-driven run yet. The text in this section describes both.
+
+HR-driven mining proposes eligibility criteria from the HR structure alone: job functions, clusters of job codes within a job function, and organisation subtrees. It is the top-down counterpart of the access patterns described above and runs on its own; it does not combine HR structure with access patterns. It works with or without imported application access.
+
+Choose the method in the Mining method field at the top of the page and select Apply: automatic (bottom-up when access data exists, HR-driven when only HR data exists), bottom-up (access patterns) or top-down (HR-driven eligibility proposals). Workbench operators and the IAM Product Owner can change it; the choice applies to the whole project and is recorded in the audit log. Choosing top-down does not change the bottom-up results: switching back gives exactly the same candidates.
+
+Every HR-driven candidate carries the label "HR-only proposal: eligibility criteria only, not validated access". The label appears in the Pattern and Review columns, in the side panel, at the start of the explanation, on the dashboard's Role mining tile and in the title of the Role mining report. It means what it says: the candidate proposes who could be eligible, based on HR attributes, and says nothing about the access those people hold or need. It has no entitlements and is never selected for review automatically.
+
+The population is people when employee records with an employment in effect exist, and positions when only positions, job codes, job functions and organisation units were imported; the line under the heading says which. Each candidate shows its proposed eligibility rule (for example job_function_id IN a job function, or org_unit_id UNDER an organisation unit), the share of the population it covers, the HR records it is based on, and a consolidation recommendation when two candidates cover practically the same population (90% overlap or more). Source data problems, such as positions that reference an unknown job code or organisation unit, or an organisation tree that could not be imported, are listed on the Limitations tab with a count; they are reported, never corrected.
+
+An HR-driven candidate is promoted like any other candidate (see Promote a mining candidate to a draft role [page rs.04.promote-a-candidate]; on a Mac the local operator promotes on the candidate's own page, into a business domain the project already knows from its roles or governance register). The result is a draft business role in status Requested with the eligibility rule and no access profile. Until validated access is designed for it, such a role cannot pass the design gate, creates no intended assignments for reconciliation or provisioning, and is left out of every export; each export that leaves one out records this in the audit log, naming the role. The HR-only status cannot be removed by editing the role or the Design Workbook: Role Studio refuses such a workbook and names the role.
+
+SENSITIVE ACCESS AND LIMITATIONS
+
+Sensitive access lists privileged and sensitive entitlements with how each should be treated. They usually belong in specialist roles that are requested on demand rather than in automatic roles.
+
+Limitations lists what the run could not take into account, or "No limitations." The same tab shows the peer groups that people were compared with and the role explosion indicators with their status.
+
+RUN HISTORY
+
+Below the tabs, the run history lists earlier runs with their population, number of candidates, selections, outliers, sensitive entitlements and limitations, so you can see how the picture changes as new extracts are imported.
+
+WHAT YOU SHOULD SEE
+
+The line under the heading gives the population of the run and its source, for example 575 (HR-matched human identities). Without HR data the source reads "account owners grouped by match value (no HR loaded: no peer-group analysis)", and the Limitations tab says that no HR data was loaded. The figures, the four tabs with their counts and the run history follow, as described above.
+
+After an HR-driven run the heading reads "Role mining (top-down, HR-driven)", a message under it reads "HR-only proposal: eligibility criteria only, not validated access", and the line under the heading names the population unit: "HR people: active human identities with an employment in effect (population unit: people)" or "HR positions: ... (population unit: positions)". After a bottom-up run the heading reads "Role mining (bottom-up)". When you choose Apply, the message "Mining method:" followed by the method you chose confirms the change.
+
+CHECK IT WORKED
+
+Compare the population with what you imported. With HR data it counts the active human identities that hold matched access. If it is much lower than you expect, read the limitation about excluded accounts. Open the page a second time without importing anything: the same candidates come back under the same candidate ids, because a candidate's id is derived from its pattern, its anchor and its entitlements. After a new import, a candidate whose content changed gets a new id.
+
+For HR-driven mining, check three things. Each candidate's explanation begins with the HR-only proposal label and states its eligibility rule and how many people or positions match it. No HR-driven candidate has entitlements or is selected for review. Switch the method back to bottom-up and Apply: the bottom-up candidates are the same as before you switched. The method change is recorded in the audit trail.
+
+IF IT FAILS
+
+| What you see | What it means and what to do |
+| Only "Import HR data or application accounts and entitlements first. Mining does not need an approved role catalogue." | The open project has neither HR structure nor access data. Import data on Imports [page rs.04.imports], or check that the right project is open |
+| "Bottom-up mining is selected but no valid application access data is loaded" on the Limitations tab | The method is bottom-up and there is no access data to mine. Import accounts and entitlements, or select HR-driven mining |
+| "HR-only mining found no population" | An HR-driven run found neither people with an employment in effect nor positions. Import them |
+| "HR-only mining proposed no candidate" | Every HR structure is too small or covers the whole population. Nothing is wrong with the run |
+| A count of positions or people with a missing or unknown job code, job function or organisation unit on the Limitations tab | Those records are left out of the candidates. Correct them in the HR source and import again |
+| An application never appears in a candidate | The Limitations tab names an application whose catalogue was imported without user assignments. Import its assignments |
+| A candidate page says the candidate is not part of the current mining run | The candidate belongs to an earlier run. Open the list again |
+
+Other messages are explained in Common errors [page rs.08.common-errors].
+
+Related pages: Promote a mining candidate to a draft role [page rs.04.promote-a-candidate], Technical roles [page rs.04.technical-roles], Business roles [page rs.04.business-roles], Data quality [page rs.04.data-quality].
+
+
+------------------------------------------------------------------------
+
+Promote a mining candidate to a draft role
+==========================================
+Page id: rs.04.promote-a-candidate
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/promote-a-candidate.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+A mining candidate shows a group of people who already share the same access. When that group is a sensible business role, you promote the candidate: Role Studio creates a new business role version in status Requested, with the candidate's evidence recorded as its provenance. Promotion is role engineering, not approval. The new role passes the approval gates like any other role, starting with Initiate by the Business Authority Owner of its domain.
+
+BEFORE YOU START
+
+Open the candidate from the current run on Role mining [page rs.04.role-mining]. Have a role id ready that starts with ROLE- and is not yet used in the project, together with a name and a business purpose: the form does not accept a promotion without them. The business domain must be one the project already knows; Promote the candidate, below, explains how a new project gets its first domain.
+
+On a Mac the local operator promotes.
+
+THE CANDIDATE PAGE
+
+Open a candidate from Role mining with Open full details, or by its candidate id. The page shows the candidate's rank, number of members and entitlements, coverage gain, attribute purity and over-provisioning, and then explains why it is recommended: the mining method, the suggested tier, the anchor and the size of the anchor population, the number of members, coverage, purity, over-provisioning, stability, the highest overlap with an existing role and with another candidate, any internal segregation-of-duties conflict, any sensitive entitlements and the score. Below that it lists the entitlements with their application, name, type and sensitivity, and the members. Person-level member data is shown only to operators, HR and the IAM Product Owner; others see the number of members.
+
+Mining runs again whenever the data changes. If a candidate is no longer part of the current run, its page says so and points back to the list.
+
+PROMOTE THE CANDIDATE
+
+Who may promote depends on the edition.
+
+On a Mac, where there is one user, the local operator promotes candidates with the form Promote to a local design role (this computer), into one of the business domains the project already knows from its roles or its governance register. If the project knows no domain yet, the form is not offered, and the candidate page reads "Only the Business Role Owner of a domain can promote a candidate into that domain. Candidates remain recommendations until then." A new project knows no domain until it has a role or a register entry; a business unit in the HR data does not count here. To give the project its first domain, open Business roles, expand New business role (draft), type the domain under Business domain, for example MFG, fill in the other fields and choose Create draft role (see Create a draft role [page rs.04.business-roles#create-a-draft-role]). Then open the candidate again: the form offers that domain.
+
+1. On the candidate page, expand the promotion form.
+2. Enter a role id that starts with ROLE-, such as ROLE-T3-QA-INSPECTOR, and a name, such as "Quality Inspector".
+3. Choose the business domain.
+4. Enter the business purpose.
+5. Check the tier. It is preset to the tier the candidate suggests; change it if your design says otherwise.
+6. Choose the assignment method. It is preset to OnDemand. For an automatic tier 3 role, enter the justification.
+7. If the candidate overlaps an existing role and you have decided that a separate role is still right, set Acknowledge overlap to yes.
+8. Choose Create draft role, or Create local design role on a Mac.
+
+The new role starts in status Requested. Role Studio reuses an existing access profile when one already holds exactly the candidate's entitlements for an application, and otherwise creates the profiles the role needs. The role's page states that it came from the mined candidate.
+
+A candidate from HR-driven mining (see Role mining [page rs.04.role-mining#top-down-hr-driven-mining]) is different, because it proposes who could be eligible and says nothing about access. Promoting it creates a draft business role in status Requested with the proposed eligibility rule and no access profile, and its scope note begins with the label "HR-only proposal: eligibility criteria only, not validated access". Until validated access is designed for it, the role shows the design blocker DS-031, cannot reach production status, creates no intended assignments and is left out of every export.
+
+On a Mac the confirmation reads "Local design role … created from the candidate (status Requested). This is not an approval: formal approval is pending and needs an authorized approver other than you, starting with Initiate by the Business Authority Owner". If the role was created but its promotion records could not all be written, Role Studio says so and asks you to repeat the same promotion with the same candidate, role id and domain, which completes the records without creating a second role.
+
+WHAT YOU SHOULD SEE
+
+After Create local design role, or Create draft role, the candidate page opens again with the confirmation at the top. Under Review, the review status line now reads "promoted to draft role" followed by the role id, which links to the new role.
+
+CHECK IT WORKED
+
+Choose the role id. The role's page shows the new version in status Requested, and the role is listed on Business roles [page rs.04.business-roles]. On a Mac the promotion is also in the audit trail: on Audit trail [page rs.04.audit-trail], enter candidate.promote under Action starts with and choose Filter, and the newest event names the candidate. A second promotion of the same candidate is refused, with a message that names the role it was already promoted to.
+
+WHEN PROMOTION IS REFUSED
+
+Role Studio checks the promotion before it writes anything. The message starts with "Refused:" and names each problem. A promotion is refused when the role id or another field is invalid in the same way as on Business roles, when the role id already exists, when the candidate combines conflicting functions and so cannot become a role definition as mined, when the candidate was already promoted (the message names the role), when an existing role already grants exactly the same entitlements, when the candidate overlaps an existing role and the overlap has not been acknowledged, and when an entitlement of the candidate is not in the imported catalogue. Sensitive entitlements do not stop a promotion; they are reported as a note. Messages that begin with "Not authorized:" or "Conflict - nothing was saved:" are explained in Common errors [page rs.08.common-errors].
+
+Related pages: Role mining [page rs.04.role-mining], Business roles [page rs.04.business-roles], Role page: definition, versions and gate decisions [page rs.04.role-detail], Approvals and publication readiness [page rs.04.approvals-and-publication].
+
+
+------------------------------------------------------------------------
+
+Technical roles
+===============
+Page id: rs.04.technical-roles
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/technical-roles.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+Technical roles are the roles that already exist inside applications and identity governance platforms: SAP single and composite roles, application roles, the technical roles of an existing IGA system. Role Studio imports them as observed application objects. They never become business roles by themselves. Instead you map them into access profiles, which business roles then link, so the business design stays independent of how each application happens to be configured today.
+
+Open the page from the sidebar under Discovery. Workbench operators, the IAM Product Owner, governance approvers and business role owners see all technical roles; application owners see those of their own applications. Imports of SAP role extracts and of technical roles from an IGA platform fill the page; see SAP role extracts [page rs.05.sap-role-extracts] and Import file formats [page rs.05.import-file-formats].
+
+[image: Technical roles page of the fictional Northwind Appliances demonstration project, with figures for 3,396 technical roles, 304 composites and 2,415 unassigned roles, the search and filter fields, and a table of SAP and other application roles with their type, assignment and numbers of users (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/technical-roles-catalogue.png)]
+
+Figure: The technical roles catalogue (3,396 roles, 304 composites in the demonstration data).
+
+[image: Annotated screenshot of the Technical roles page, with 4 numbered callouts that the list below the figure explains (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/technical-roles-catalogue-annotated.png)]
+
+Figure: Technical roles, annotated.
+
+1. Search and filters: search by role id or description, filter, then choose Search.
+2. Columns: the column chooser adds child roles, duplicates, overlaps, sensitivity and mapped profiles.
+3. Table: each technical role with its application, type, assignment state and users.
+4. Technical role: select a role and open its page.
+
+BEFORE YOU START
+
+The page lists the technical roles from the open project's imports. To map a role you also need an access profile of the same application, because without one the Map button cannot be used. Mapping needs the Workbench operator access role, or the Application Owner role for that application; anyone else sees "Mapping is done by the application owner of" the application "or an operator."
+
+FIND A TECHNICAL ROLE
+
+The search field finds roles by role id or description. The filters narrow the list by Application, by Type (Single or Composite), by Assignment (Assigned, Unassigned or Assigned via composite only), by Mapped (mapped or not mapped to a profile) and by Flag (duplicates, overlaps or sensitive). The table shows the technical role, its application, description, type, assignment state and the numbers of direct and effective users. The column chooser adds the number of child roles and permissions, the role it duplicates, roles it overlaps, sensitivity and the profiles it is mapped to.
+
+These filters are where an SAP clean-up usually starts. Roles assigned to nobody and duplicates are candidates for retirement in SAP; roles assigned only through a composite tell you which composites really carry the access; roles that are not yet mapped show how much of the application the role design does not cover.
+
+THE TECHNICAL ROLE PAGE
+
+Select a role and open its page. The heading shows the role type, its assignment state and its direct and effective users. The page lists the profiles the role is mapped to, with the profile version and whether the mapping is mandatory, and the business roles that use those profiles, with version and status. For an SAP role it also lists the assigned users with their account, the person matched to the account, the match status and whether the assignment is direct or through a composite; the child roles of a composite; and the authorisation values and transactions. Person-level data is shown only to those who may see it.
+
+HR and management viewers who reach a technical role from the RBAC mapping get a read-only view for their own business domains: the business roles and access profiles that use the role, without assigned people, authorisations or technical details.
+
+If a technical role is used in the design but is not in the imported entitlement catalogue, the page says that it is mapped in the design but not in the imported entitlement catalogue. Import the missing extract, or correct the mapping.
+
+MAP A TECHNICAL ROLE TO AN ACCESS PROFILE
+
+Workbench operators, and application owners for their own applications, map technical roles into access profiles.
+
+1. Open the technical role's page.
+2. Under Map to governed access profile, choose a profile of the same application.
+3. Choose whether the role is mandatory in the profile (Y or N).
+4. Enter a rationale, such as "Core transaction set for production planners at all plants".
+5. Choose Map.
+
+The role then appears under Mapped to profiles, and every business role that links the profile includes it. A mapping that already exists is refused rather than duplicated. If the application has no access profile yet, create one first on Access profiles [page rs.04.access-profiles].
+
+WHAT YOU SHOULD SEE
+
+Figures at the top count the technical roles, the composites, the unassigned roles, the exact duplicates, the roles with overlaps, the roles mapped to profiles and the sensitive markers. Below the search, a line such as "3396 roles match. Page 1 of 17." says how many roles the filters keep. The table shows 200 roles per page, with previous and next links.
+
+CHECK IT WORKED
+
+After Map, the technical role's page confirms "Mapped to" with the profile id, and lists the profile under Mapped to profiles with its version and whether the role is mandatory in it. On the list, the figure Mapped to profiles now counts the role, and the Mapped filter set to mapped finds it.
+
+IF IT FAILS
+
+A mapping is refused, with a message that starts with "Refused:", when the role is already mapped to that profile, when the profile belongs to another application, or when the profile is used by role versions that are already governed, because a mapping into it would change approved access. In the last case create a new profile for a new role version, as Common errors [page rs.08.common-errors] explains. An application owner who opens a role of another application is told that it is outside their applications.
+
+Related pages: Access profiles [page rs.04.access-profiles], Role mining [page rs.04.role-mining], RBAC mapping [page rs.04.rbac-mapping], SAP role extracts [page rs.05.sap-role-extracts].
+
+
+------------------------------------------------------------------------
+
+Access findings (reconciliation)
+================================
+Page id: rs.04.access-findings
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/access-findings.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+Access findings compares the access people should have with the access they have. The intended side comes from the role design and the HR data: who is eligible for which automatic role, and who holds an approved on-demand role. The observed side comes from the account and entitlement extracts of the applications. Each combination of a person and an entitlement is classified once, so every difference has exactly one finding and one person responsible for resolving it.
+
+Nothing is revoked or provisioned from this page. Findings go to the responsible validator, who records how each one is resolved; the change in the application is then made by your IAM operations team outside Role Studio.
+
+Open the page from the sidebar under Assurance, with Command-5, or from Go › Access Findings. Workbench operators and the IAM Product Owner see all findings. Business role owners see those of the roles in their domains and application owners those of their applications; for them the page says that it shows their scope only and that the totals are enterprise-wide. The page needs both intended access (a design and HR data) and observed access (application extracts); until both exist it says so. Role mining is not required.
+
+[image: Access findings page with fictional demonstration data: figures for each class (4,780 expected and observed, 169 required but missing, 957 observed but not justified, 1 approved exception, 60 unresolved), 83.3% role model coverage and 99% data confidence, the filters and the findings table (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/access-findings-overview.png)]
+
+Figure: Reconciliation of intended and observed access.
+
+[image: Annotated screenshot of the Access findings page, with 7 numbered callouts that the list below the figure explains (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/access-findings-overview-annotated.png)]
+
+Figure: Access findings, annotated.
+
+1. Class figures: the number of findings in each class.
+2. Coverage and confidence: the role model coverage and the data confidence.
+3. Basis: Current design or Approved model.
+4. Filter: applies the class, application, role and text filters.
+5. Columns: the column chooser adds accounts, roles, profiles and more.
+6. Table: each finding with person, entitlement, class, reason, validator and resolution.
+7. Class: the class of the finding.
+
+CLASSES AND FIGURES
+
+The figures at the top count the findings in each class:
+
+| Class | Meaning |
+| Expected and observed | The design grants it and the person has it. No action is needed |
+| Required but missing | The design grants it but the person does not have it |
+| Observed but not justified | The person has it but no role, approved assignment or exception explains it |
+| Approved exception | The person has it under a recorded exception |
+| Unresolved | The finding cannot be classified reliably: for example the account is not matched to a person, the person's HR data needed for eligibility is missing, a person who is no longer active still holds the access, an exception has expired, or the assignment row was quarantined |
+
+The page also shows the role model coverage and the data confidence of the comparison.
+
+CHOOSE THE BASIS AND FILTER
+
+Basis decides which version of each role the comparison uses. Current design, the default, uses the latest version of each role that is not retired or rejected, including drafts. Approved model uses, for each role, the latest Approved, Published or Under Review version; roles without such a version are left out. Use the current design while you engineer roles and the approved model to see where the organisation stands against what has actually been approved. The reports on Reports and publishing let you choose the same basis.
+
+The filters narrow the list by class, application, role and free text across person, entitlement and reason. Choose Filter to apply them.
+
+The table lists, for each finding, the person, the entitlement, the class, the reason, the validator and the resolution. The column chooser adds the accounts, the roles with their version and status, the profiles, the validator role and whether the resolution is valid. Select a row to open the side panel, which links to the roles and profiles involved. By application, below the table, gives the totals per application, and the run history shows how the figures have changed between runs.
+
+RESOLVE THE FINDINGS THAT ARE YOURS
+
+If your governance party is the validator for findings, the page opens a section headed with the number of items where you are the validator. For each item:
+
+1. Read the class, the reason, the person, the entitlement and the roles concerned.
+2. Choose a resolution. The choices depend on the class:
+   - Required but missing: ConfirmRequired, RemoveFromRole or MappingError.
+   - Observed but not justified: AddToRole, RecordException, RemediateAccess or MappingError.
+   - Approved exception: Renew, Expire or ConvertToRole.
+   - Unresolved: FixSourceAndReimport or AcceptWithRationale.
+3. Enter the rationale, which is required, and optionally the ticket number of the change.
+4. Choose Record.
+
+The decision is recorded with your name and your party, and Role Studio checks that you are the validator the register resolves for that application or domain. The section shows up to 150 items; filter the list to reach the others. Your open validations also appear on My Work.
+
+As an example, the application owner of the SAP production system sees that a buyer who moved to quality assurance still holds a purchasing role. They choose RemediateAccess, write "Moved to QA on 1 December; purchasing access no longer needed" and enter the change number. IAM operations removes the role in SAP, and after the next import the finding disappears.
+
+Related pages: Segregation of duties [page rs.04.segregation-of-duties], My Work [page rs.04.my-work], Business roles [page rs.04.business-roles], Data quality [page rs.04.data-quality].
+
+
+------------------------------------------------------------------------
+
+Segregation of duties
+=====================
+Page id: rs.04.segregation-of-duties
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/segregation-of-duties.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+Segregation of duties (SoD) rules say which combinations of access one person must not hold, such as creating a supplier and approving payments to it, or maintaining a material master and posting goods receipts against it. Role Studio checks these rules on the role design and on the access people hold today, so a conflict is found while a role is still a draft rather than after it has been rolled out.
+
+Open the page from the sidebar under Assurance. Workbench operators, the IAM Product Owner and governance approvers see every finding; business role owners and application owners see the findings for the roles and applications in their scope, and the page says so.
+
+[image: Segregation of duties page with fictional demonstration data: the Scope filter, a findings table with rule, severity, scope, subjects, detail, mitigated and blocking, most of them people who can both create and release a purchase order, and an empty Rule-set checks table (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/segregation-of-duties-findings.png)]
+
+Figure: Segregation of duties findings.
+
+[image: Annotated screenshot of the Segregation of duties page, with 5 numbered callouts that the list below the figure explains (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/segregation-of-duties-findings-annotated.png)]
+
+Figure: Segregation of duties, annotated.
+
+1. Scope and Filter: scope filters the list.
+2. Table: each finding with rule, severity, scope, subjects and detail.
+3. Scope: what holds both sides of the rule.
+4. Blocking: whether the finding is blocking.
+5. Rule-set checks: problems in the rules themselves.
+
+BEFORE YOU START
+
+The page checks rules that you load with the Design Workbook, so apply a workbook with at least the SoD_Functions, SoD_Function_Members and SoD_Rules sheets first. Findings on the access people hold today also need the application accounts and their entitlements to be imported, and findings on roles need a role design.
+
+WHERE THE RULES COME FROM
+
+An SoD rule is defined on functions. A function is a set of entitlements or, where authorisation detail has been imported, of permissions; a rule names two functions that conflict. Functions, their members, the rules and the mitigations are maintained in the SoD sheets of the Design Workbook (SoD_Functions, SoD_Function_Members, SoD_Rules and SoD_Mitigations) and applied with Apply workbook on Imports; see Design Workbook (offline review and bulk edit) [page rs.04.design-workbook]. Without active rules the page has no findings.
+
+Checks are made on effective function sets. A business role is expanded to every entitlement it grants through its profiles, including nested groups and composite roles, and where permissions exist the check works at permission level.
+
+WHAT IS CHECKED
+
+Each finding has a scope that says what holds both sides of the rule:
+
+| Scope | What it means |
+| IntraRole | A single business role grants both sides |
+| RoleCombination-structural | Two roles together grant both sides, and people are intended to hold both today |
+| RoleCombination-potential | Two automatic roles together would grant both sides, but no one is eligible for both today |
+| RoleCombination-request-time | An on-demand combination; the access approver must check the rule when the second role is requested |
+| ObservedAccess | A person holds both sides today |
+| ObservedAccount | An account that is not attributed to a person holds both sides |
+
+Existing technical roles and composite roles are checked as well, so a conflict built into an SAP composite role is visible before you map it into a profile.
+
+The table gives, for each finding, the rule, its severity, the scope, the subjects (roles, people or accounts), the detail, whether a mitigation applies and whether the finding is blocking. Scope filters the list. Operators and the IAM Product Owner also see the rule-set checks, which report problems in the rules themselves.
+
+BLOCKING FINDINGS AND MITIGATIONS
+
+A blocking finding on a business role stops that role from becoming production-ready, and it appears among the readiness checks on the role's page. A mitigation, recorded in the SoD_Mitigations sheet, removes the blocking effect only when it has an active owner, an evidence reference and a finite end date that has not passed; an open-ended mitigation does not count. Mitigations apply to a single on-demand role and to the access of a person or account. A role that grants both sides automatically, which means any birthright role and any automatic functional role, cannot be mitigated, and neither can a structural role combination: there the design has to change.
+
+For a buyer and a quality inspector role in a manufacturing company that together let one person post a goods receipt and release the related quality inspection lot, the finding appears as RoleCombination-structural if anyone is eligible for both, and as RoleCombination-request-time if the inspector role is on demand. In the first case the design must change; in the second, the access approver checks the rule whenever someone requests the second role.
+
+WHAT YOU SHOULD SEE
+
+The table has one line per finding, with its rule, severity, scope, subjects, detail, whether it is mitigated and whether it is blocking. Operators, the IAM Product Owner and governance approvers also see the Rule-set checks table, which reads "No rows." when the rules themselves have no problem. People who see only their own scope get the note "Showing findings for roles in your scope only."
+
+CHECK IT WORKED
+
+For operators, the IAM Product Owner and governance approvers, who see every finding, the Scope list offers only the scopes that occur among the current findings. It shows at a glance which kinds of conflict exist: when ObservedAccess is missing from the list, no person holds both sides of an active rule today. After you change rules or mitigations in a workbook and apply it, open the page again and check that the finding and its Blocking value changed as you intended.
+
+IF IT FAILS
+
+An empty table usually means that no rule is active: only rules with the status Active are checked, and a rule whose status is left blank counts as Active. Check the status column of the SoD_Rules sheet, apply the workbook again and open the page. When the workbook itself is refused, the Design Workbook messages in Common errors [page rs.08.common-errors] explain why.
+
+Related pages: Access findings (reconciliation) [page rs.04.access-findings], Role page: definition, versions and gate decisions [page rs.04.role-detail], Lifecycle simulation (joiner, mover, leaver) [page rs.04.lifecycle-simulation].

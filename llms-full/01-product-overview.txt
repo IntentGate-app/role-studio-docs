@@ -1,0 +1,548 @@
+IntentGate Role Studio documentation, plain text: Product overview
+Section of llms-full.txt; the entry point is llms.txt.
+
+------------------------------------------------------------------------
+
+What Role Studio is
+===================
+Page id: rs.01.what-is-role-studio
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/01-product-overview/what-is-role-studio.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+Most organisations that start a role-based access control (RBAC) programme already have plenty of access and very little structure. People accumulate entitlements as they move between jobs, SAP roles are copied rather than designed, and nobody can say with confidence who approved a given role or why a given person holds it. Role Studio exists to turn that situation into a role model that the business owns and that an identity governance platform can enforce.
+
+It does this with four capabilities that work independently. You can start with whichever one your data allows, and the dashboard fills in as more of the picture becomes available.
+
+Role engineering is where you design business roles, bundle the entitlements of each application into access profiles, link profiles to roles and write eligibility rules that say which people should hold a role. Role Studio classifies business roles in four tiers: general birthright roles that everyone receives, organisational birthright roles derived from where a person works, functional business roles tied to a job, and specialist roles that are requested on demand. Lifecycle simulation shows what the design would do when someone joins, moves, leaves or returns, before anything is implemented.
+
+Role mining looks at the access people actually hold and suggests patterns that could become roles, together with outliers whose access does not fit their peers and sensitive or privileged access that needs attention. A mining result is always a recommendation. It becomes a role only when someone with the right authority turns it into a draft and that draft passes the approval gates.
+
+Reconciliation compares intended access, which follows from the role design and HR data, with observed access imported from the applications. Each person and entitlement pair is classified once: expected and present, present but not justified, or required but missing. Segregation-of-duties conflicts are reported alongside. Role Studio never revokes or provisions anything itself; findings go to the responsible owner, and the change is executed in the target systems by your IAM operations team.
+
+Governance responsibility mapping records who is accountable for each business domain, application and role, as named parties in a governance register. Confirmed assignments count. Decisions by a party whose assignment is proposed or disputed count only provisionally, and a role with provisional decisions cannot become production-ready. Vacant, missing, conflicting and retired assignments do not count at all. Every responsibility that is not confirmed is reported as a gap. This part works even before any HR or access data has been imported.
+
+The work comes together in an approval path of seven gates, from the initial request for a role through design, validation, business approval and publication to periodic review. The person who designed a role cannot approve it, and an approval counts only when it is recorded by the accountable party with evidence that can be verified. An "approved" column in a spreadsheet is kept as history but never counts as an approval. When roles are ready, Role Studio produces Excel reports for each audience and a vendor-neutral package that an IGA platform can import.
+
+Throughout, Role Studio keeps provenance. Every imported file is preserved read-only with its SHA-256 checksum, rows that cannot be trusted are quarantined rather than silently corrected, and every sign-in, change, decision and refusal is written to a hash-chained audit trail per project.
+
+To learn the product, load the fictional demonstration company first: see Try Role Studio with demonstration data [page rs.03.demonstration-data].
+
+Every function of the Mac edition, with the page that describes it, is listed in What Role Studio macOS can do [page rs.01.macos-capabilities].
+
+
+------------------------------------------------------------------------
+
+Architecture and supported environments
+=======================================
+Page id: rs.01.architecture
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/01-product-overview/architecture.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+This page describes how each edition of Role Studio is built and where it runs, at the level an architect or a security officer needs to approve it. It does not describe internal implementation.
+
+ROLE STUDIO MACOS
+
+Role Studio macOS is a desktop application for one person on one Mac. Everything runs on that Mac:
+
+- The application window shows Role Studio and nothing else. It is the user interface.
+- A local service, started by the application when it opens and stopped when it quits, holds the analysis engine and the data. It listens only on the Mac's loopback address, so it cannot be reached from the network, and the window reaches it over an encrypted local connection reserved for that window.
+- The data folder in the user's Library holds the projects in a local database, together with read-only copies of every imported file and the generated reports. It must be private to the user and must not be in a synchronised folder. Role Studio refuses to start when the folder's path contains the name of a known sync service, but it does not detect every synchronised folder, so keep it outside iCloud Drive, Google Drive and any other synchronisation service.
+
+The user is signed in automatically as the local operator of the Mac. There is no server to install, no account to administer and no connection to the internet or to source systems. Data enters through files the user imports and leaves through reports and packages the user downloads or publishes.
+
+| Requirement | Role Studio macOS 1.4.0 |
+| Hardware | A Mac with Apple silicon |
+| Operating system | macOS 11 Big Sur or later |
+| Distribution | A disk image signed with an Apple Developer ID and notarised by Apple |
+| Network | None required |
+| Storage | The user's Library on the Mac's own storage, with room for the imported extracts and the reports |
+
+Related pages: Security and privacy on a Mac [page rs.07.macos-security-and-privacy], Install Role Studio on a Mac [page rs.02.macos-installation], Compatibility [page rs.10.compatibility].
+
+
+------------------------------------------------------------------------
+
+Glossary
+========
+Page id: rs.01.glossary
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/01-product-overview/glossary.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+This glossary is the single place where Role Studio terms are defined. Other pages use these words in exactly this sense and link here rather than repeating a definition.
+
+| Term | Meaning in Role Studio |
+| Access finding | The result of comparing intended access with observed access for one person and one entitlement: expected and present, present but not justified, or required but missing. Shown on the Access findings page. |
+| Access profile | A bundle of entitlements from exactly one application. Application owners maintain the profiles of their applications; role owners link profiles to business roles. |
+| Access role | What a signed-in person may do in Role Studio, such as Workbench operator, HR, IAM Product Owner, Business Role Owner, Application Owner, Governance approver or Management viewer. An access role is not a business role. |
+| Approval gate | One of the seven decision steps a business role passes through: initiation, discovery, engineering, validation, approval, publication and periodic review. Each gate has an accountable governance role. |
+| As-of date | See evaluation date. |
+| Automatic role | A business role that people receive because they meet its eligibility rule, without a request. Birthright and many functional roles are automatic. |
+| Birthright role | An automatic role in tier 1 (general birthright, for everyone) or tier 2 (organisational birthright, derived from the department or division a person belongs to). |
+| Business role | A role defined in business terms, for a job or group of people, that grants access through the access profiles linked to it. Business roles are versioned and governed through the approval gates. |
+| Candidate | A pattern found by role mining that could become a business role. A candidate is a recommendation and never a role in its own right. |
+| Demonstration data | The fictional company Northwind Appliances, which you can load into a project to learn the product. It contains no real people or systems. |
+| Design Workbook | An Excel workbook of the current role design, downloaded at a numbered design revision so it can be reviewed or edited offline and applied again. |
+| Eligibility rule | A rule that says which people should hold a business role, based on HR attributes such as job function, organisation unit, legal entity or location. |
+| Entitlement | A single grant in an application or directory: a group, an application role, a licence or, for SAP, a role. Entitlements are the lowest level a business role is built from, apart from fine-grained permissions. |
+| Evaluation date | The date on which a project evaluates eligibility, exceptions, register validity, readiness and reconciliation. It only moves forward, and the evaluation at the previous date is recorded when it moves. |
+| Governance party | A person, team or function that can hold responsibilities in the governance register. A signed-in person acts in governance only through the party their sign-in is mapped to. |
+| Governance register | The record of who is accountable, responsible, consulted or informed for each business domain, application and role. Confirmed entries count. Decisions by a party whose entry is proposed or disputed count provisionally and keep the role from becoming production-ready; vacant, missing, conflicting and retired entries do not count. |
+| Governance-ready role | A role is governance-ready when the governance register resolves a confirmed owner for each of the three accountabilities it requires, for the role's business domain or the role itself on today's date: Business Role Owner, Business Authority Owner and Risk & Compliance. If any of them is proposed, disputed, vacant, missing or in conflict, the role is not governance-ready and the Blocking column names which. Governance-ready is about ownership only; it is not approval and not production readiness. |
+| IGA package | The vendor-neutral export of the role model (role definitions, eligibility rules, profiles, entitlements and segregation-of-duties rules) for implementation in an identity governance platform. |
+| Local operator | The person signed in to Role Studio macOS. The sign-in belongs to the Mac's user account and is not a corporate identity. |
+| Observed access | Access that people hold according to the account and entitlement extracts imported from applications and directories. |
+| On-demand role | A business role that a person receives only through an approved request. Specialist roles are always on demand. |
+| Outlier | A person whose access differs markedly from the people they are compared with. Outliers are findings for review, not errors. |
+| Production-ready role | A business role that passes every readiness check: completed approval gates with verified evidence, confirmed owners, no unresolved segregation-of-duties conflict and reconciled access. Approval alone does not make a role production-ready. |
+| Project | A self-contained piece of work with its own imported sources, design, governance register, decisions, history, audit trail and results, isolated from every other project. |
+| Quarantine | Where rows that cannot be trusted are kept when a file is imported. They are listed with the reason and are never silently corrected. What is shown of the row depends on the edition, as described below the table. |
+| Readiness check | One of the checks a business role must pass before it can be published as production-ready. The dashboard counts the roles failing each check. |
+| Reconciliation | The comparison of intended access with observed access that produces access findings. |
+| Segregation of duties (SoD) | The rule that certain combinations of access must not be held by one person. Role Studio reports conflicts within roles and between the access people hold. |
+| Technical role | A role that exists in an application or IGA platform, such as an SAP role. Technical roles are imported as observed objects and are never business roles; they can be mapped to access profiles. |
+| Tier | The four-level classification of business roles: tier 1 general birthright, tier 2 organisational birthright, tier 3 functional business role and tier 4 specialist role. Tiers classify roles; they do not decide which access wins. |
+
+On a Mac the quarantine keeps each row as it was delivered.
+
+
+------------------------------------------------------------------------
+
+Purpose, value and operating lifecycle
+======================================
+Page id: rs.01.purpose-value-and-lifecycle
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/01-product-overview/purpose-value-and-lifecycle.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+Role Studio is where an organisation designs, tests and documents who should have which access, and why. This page explains what that is for: the problems it addresses, the work it supports, and how it fits into the recurring cycle of identity and access management rather than a one-off project. Every capability named here is described on its own page.
+
+ROLE ENGINEERING AS A SYSTEM OF DESIGN
+
+Most organisations grant access one request at a time, and over the years the result becomes hard to explain: people hold access nobody can justify, and nobody can say who should approve what. Role engineering replaces that with a designed model. Business roles describe what groups of people need, access profiles bundle the access of one application, and eligibility rules say who receives an automatic role. Role Studio provides the four-tier structure for this model (general and organisational birthright, functional business roles, specialist roles), the pages to build it, and the checks that keep it consistent.
+
+Role Studio is a system of design, not a system of execution. It holds the intended access model with its versions, decisions and evidence, while the identity governance platform and the applications keep doing the provisioning. The model is handed over as a vendor-neutral IGA package, and every change is recorded in an append-only audit trail. Because the design lives in one place, it can be reviewed, approved and compared with reality before anything changes in production.
+
+READINESS AND INDEPENDENT ASSESSMENT
+
+Before an identity governance platform is introduced or extended, Role Studio shows whether the organisation is ready for it. Data quality checks expose HR data that cannot support eligibility and accounts that cannot be matched to people. The governance register shows which roles and applications have no accountable owner. The readiness checks show, role by role, what still blocks production: missing approvals, unverified evidence, open access differences or conflicts.
+
+Consultants and internal audit teams use Role Studio to assess an organisation's access without changing anything in its systems. Extracts are imported read-only and kept with their checksums, so every finding can be traced to the data it came from. Role mining shows the access patterns that exist, access findings show where actual access departs from the intended model, and segregation of duties analysis shows conflicting access. The Excel reports present the results to the people who must act on them.
+
+OPTIMISATION, TRANSFORMATION AND INTEGRATION
+
+A role model is never finished. People move, applications change, and roles drift from what people need. Each new extract is imported over the previous one, and the access comparison, role mining and conflict analysis are run again against the same model. Periodic review dates are tracked for every approved role, and a role is changed by creating a new version that goes through the approval gates again.
+
+When an organisation replaces its identity governance platform, consolidates applications or reorganises, Role Studio is the place to prepare the new model. Lifecycle simulation shows what the design would grant or remove for joiners, movers, leavers and organisational changes before anything is configured, and the IGA package gives the implementation team a complete, versioned definition to build from.
+
+Role Studio does not depend on one identity platform or one HR system. It reads HR, directory, application and SAP extracts in documented formats, and it writes Excel reports and a vendor-neutral JSON package. SAP roles, Microsoft Entra ID groups and application entitlements are handled in the same model.
+
+RECURRING ACTIVITIES AND MEASURABLE VALUE
+
+Role Studio supports a recurring cycle:
+
+1. Import the latest HR and access extracts and resolve data quality issues with their owners.
+2. Run role mining and the access comparison, and review candidates, outliers and findings.
+3. Adjust roles, profiles and eligibility rules, and simulate their effect.
+4. Collect decisions from the accountable owners and record the evidence.
+5. Hand over the approved model and generate the reports for each audience.
+6. Repeat on the next extract, and at each role's periodic review date.
+
+The value can be measured in Role Studio itself: the share of observed access that the model explains, the number of findings and conflicts and how they change between runs, the number of roles with confirmed owners, and how many roles pass the readiness checks.
+
+Related pages: What Role Studio is [page rs.01.what-is-role-studio], Run your first role analysis [page rs.03.first-role-analysis], Known limitations [page rs.10.known-limitations].
+
+
+------------------------------------------------------------------------
+
+Who Role Studio is for and which edition to choose
+==================================================
+Page id: rs.01.audiences-and-edition-choice
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/01-product-overview/audiences-and-edition-choice.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+This page is for the people who decide whether Role Studio fits their work and which edition to use. It describes who Role Studio is for, the business benefits it offers, what it does and does not do, and where its limits lie. The functions themselves are described once, in the user manual, and this page links to them.
+
+WHO ROLE STUDIO IS FOR
+
+Role Studio macOS is for the individual IAM consultant or architect. Consider a consultant who starts a new customer engagement with thousands of identities, hundreds of applications and complex access assignments. Instead of analysing the customer's Excel files by hand, the consultant imports the HR and access extracts into Role Studio and carries out the analysis, the role design and the customer deliverables on their own Mac.
+
+The consultant does this independently. Role Studio macOS runs entirely on one Mac, signs its one user in automatically as the local operator, and takes its data from files that the user imports. There is no server to install, no account to administer and no connection to the customer's source systems, so the work can start as soon as the extracts arrive. The edition suits assessments, pilots and design work by a consultant, or by a small IAM team whose role engineering is done by one person.
+
+Its value is that one person can carry out professional role engineering independently, from raw extracts to deliverables the customer can act on.
+
+BUSINESS BENEFITS
+
+The table lists the commercial benefits of Role Studio macOS for a consultant and how each follows from the way the product works.
+
+| Benefit | How Role Studio macOS supports it |
+| Reduced consulting effort | Role mining, access findings, segregation of duties analysis and data quality checks run on the imported extracts, so the consultant reviews results instead of building them in spreadsheets |
+| Faster delivery | The work starts without infrastructure or connections to arrange. When the customer delivers a corrected or newer extract, it is imported over the previous one and the analyses run again against the same model |
+| Improved productivity | One application covers the path from data to deliverables, and the dashboard shows which readiness checks still block each role |
+| Consistent deliverables | Role Studio offers the same set of Excel reports on every engagement, most of them written for a stated audience, and a vendor-neutral IGA package. The consultant chooses which reports to generate. Role mining is deterministic, so the same data always gives the same candidates |
+| Potentially higher profit margins | Less of each engagement is spent on manual analysis and report preparation |
+
+The consultant's customer gains as well. The imported files are kept read-only with their checksums, so the data behind the results is preserved, and the IGA package is not tied to a single identity governance platform.
+
+WHAT ROLE STUDIO DOES AND DOES NOT DO
+
+Role Studio macOS imports HR, directory, application and SAP extracts from CSV and Excel files, with quarantine of untrusted rows and a preserved copy of every file. It reports data quality problems and mines role candidates, outliers and sensitive access.
+
+It supports the design of business roles, access profiles, eligibility rules and birthright roles. It simulates joiners, movers, leavers and other lifecycle events, compares intended with observed access, checks segregation of duties, keeps the governance register and shows the readiness of each role. It produces Excel reports, the Design Workbook and a draft IGA package, and it records every change in an audit trail.
+
+Role Studio macOS does not do the following:
+
+| Not done by Role Studio macOS | What this means for the work |
+| Connect to source systems or to the internet | Data enters through imported files and leaves through reports and packages that the user downloads or publishes |
+| Support several users | There is one user, the local operator, on one Mac. People who review or approve the design do so outside the application, for example through the owner review packages |
+| Record approvals with a single local operator | Gate decisions need a governance party that the register resolves, and an approver other than the designer. The local operator is normally not mapped to a governance party, so approvals are not recorded on the Mac. Prepare the design on the Mac and have it approved by the responsible people |
+| Produce a production IGA package in this release | No approved evidence system is integrated, so IGA packages are always drafts and production publication stays closed |
+| Pseudonymise data on import | Leave names and other details that the work does not need out of the extracts |
+| Sign in to Microsoft 365 | If OneDrive synchronises a folder on the Mac, Role Studio uses that folder as an ordinary folder, for import and publication |
+| Run on Intel-based Macs | It needs a Mac with Apple silicon and macOS 11 or later |
+
+Advanced role mining is not part of this release. The full list, with what to do instead, is in Known limitations [page rs.10.known-limitations].
+
+BOUNDARIES OF ROLE STUDIO
+
+Role Studio is a system of design, not a system of execution. It holds the intended access model with its versions, decisions and evidence, and it never provisions or revokes access. A finding goes to the person responsible for resolving it, and the change is made in the target systems by the IAM operations team.
+
+A role mining candidate is a recommendation. It becomes a business role only as a draft that passes the approval gates. Role Studio never corrects a source value: problems in the data are reported to the people who own the source, and the next import brings the correction in, so the results are only as complete as the extracts. Segregation of duties analysis checks the rules defined for the project; without active rules there are no findings. An "approved" column in a spreadsheet is kept as history but never counts as an approval.
+
+Related pages: Practical use cases for IAM consultants [page rs.01.consultant-use-cases], Purpose, value and operating lifecycle [page rs.01.purpose-value-and-lifecycle], Architecture and supported environments [page rs.01.architecture], Known limitations [page rs.10.known-limitations].
+
+
+------------------------------------------------------------------------
+
+Practical use cases for IAM consultants
+=======================================
+Page id: rs.01.consultant-use-cases
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/01-product-overview/consultant-use-cases.md
+Edition: Role Studio macOS
+Product version: 1.4.0
+Status: Accepted
+
+An IAM consultant who starts a new customer engagement usually receives a set of extracts: HR data on thousands of people, account and entitlement lists from hundreds of applications, and SAP role exports. This page describes the work a consultant can carry out on that data with Role Studio macOS, on their own Mac and without installing infrastructure or connecting to the customer's systems. Each use case names the function that does the work and the page that explains it.
+
+THE USE CASES
+
+| Use case | What Role Studio macOS does | Where it is described |
+| Analyse workforce and access data | Recognises what each CSV or Excel extract contains, checks every row, quarantines the rows it cannot trust and keeps the original file with its checksum. Matches accounts to people, and the dashboard summarises the size and confidence of the imported data | Imports [page rs.04.imports], Import your first HR and access data [page rs.03.import-your-first-data], Matching accounts to people [page rs.05.account-correlation], Dashboard [page rs.04.dashboard] |
+| Discover potential business roles through role mining | Finds groups of people who share access, anchored on an HR attribute such as job function or organisation unit, and explains every candidate. A candidate can be turned into a draft role | Role mining [page rs.04.role-mining], Run your first role analysis [page rs.03.first-role-analysis], Promote a mining candidate to a draft role [page rs.04.promote-a-candidate] |
+| Identify excessive and unjustified access | Lists access that people hold but that no role, approved assignment or exception explains, outliers whose privileged or potentially excessive access differs from their peers, and sensitive entitlements with how each should be treated | Access findings [page rs.04.access-findings], Role mining [page rs.04.role-mining] |
+| Detect segregation of duties conflicts | Checks the project's segregation of duties rules on single roles, on combinations of roles, on the access people hold today and on accounts not attributed to a person | Segregation of duties [page rs.04.segregation-of-duties] |
+| Design and validate RBAC models | Supports business roles in four tiers, access profiles per application, eligibility rules and birthright roles, and maps SAP technical roles to access profiles. The RBAC mapping shows gaps in the chain from role to entitlement, and the readiness checks show what still blocks each role | Business roles [page rs.04.business-roles], Access profiles [page rs.04.access-profiles], Eligibility [page rs.04.eligibility], Birthright access [page rs.04.birthright-access], Technical roles [page rs.04.technical-roles], RBAC mapping [page rs.04.rbac-mapping] |
+| Identify data quality problems | Reports each problem with its severity, rule code, the record concerned and the owner who should correct it, such as unknown managers, accounts that match no person and job codes that map to no job | Data quality [page rs.04.data-quality] |
+| Simulate workforce lifecycle changes | Replays a joiner, mover, leaver, rejoiner or change of legal entity, or the retirement or suspension of a role, against the design and lists what would be granted, kept or revoked, with any new segregation of duties conflict. Nothing is executed | Lifecycle simulation [page rs.04.lifecycle-simulation], Worked example: a joiner and a mover in a manufacturing company [page rs.04.example-joiner-and-mover] |
+| Produce professional customer deliverables | Generates Excel reports for each audience, the Design Workbook for offline review with business owners, and a vendor-neutral IGA package for the implementation team | Reports and publishing [page rs.04.reports-and-publishing], Design Workbook [page rs.04.design-workbook], Vendor-neutral IGA package [page rs.05.iga-package] |
+
+WHAT TO EXPECT FROM EACH RESULT
+
+Validation in Role Studio macOS means testing the design before anyone implements it: the RBAC mapping, the segregation of duties checks on draft roles, the lifecycle simulation and the comparison with observed access all work on the design as it stands.
+
+Formal validation and approval are decisions for the customer's accountable people. Gate decisions need a governance party that the register resolves, and an approver other than the designer. The local operator is normally not mapped to a governance party, so approvals are not recorded on the Mac. Prepare the design in Role Studio and take it to the responsible people with the owner review packages.
+
+The table shows a selection of the Excel reports with the people each one is addressed to. The Role mining report is also offered; it has no stated audience.
+
+| Report | Intended for |
+| Readiness dashboard | Programme sponsor and management, IAM Product Owner |
+| Governance readiness | IAM Product Owner, risk and assurance |
+| Reconciliation and SoD | IAM Product Owner, application owners, risk and assurance |
+| Owner review packages | Business function owners, role owners and application owners |
+| Role catalogue | Business function owners, role owners and the IGA implementation team |
+| HR action list | HR |
+| SAP technical roles | The IGA implementation team |
+
+In this release the IGA package is always a draft, because no approved evidence system is integrated. It contains the roles with their versions and eligibility rules, the access profiles, the entitlements, the segregation of duties rules and the governance register, but it is not meant to configure production access.
+
+Segregation of duties analysis checks the rules that the consultant enters for the project, usually agreed with the customer, in the segregation of duties sheets of the Design Workbook. Without active rules the page has no findings. Role mining needs only accounts and entitlements, but its candidates are far easier to interpret when HR data is present. Every result is only as complete as the extracts it was made from, which is why the data quality findings come first.
+
+A TYPICAL ENGAGEMENT
+
+1. Create a project for the customer and import the HR, access and SAP extracts. Check each file before you import it. On Imports [page rs.04.imports], choose Read worksheets, choose the column that holds each item of a worksheet, and choose Check all rows before Import this worksheet.
+2. Review the data quality findings and send the HR action list to the people who own the source data. Import corrected extracts as they arrive.
+3. Run role mining and review the candidates, the outliers and the sensitive access.
+4. Design business roles, access profiles and eligibility rules, starting from the candidates you accept.
+5. Compare the design with observed access, check segregation of duties and simulate the lifecycle events that matter to the customer.
+6. Generate the reports and the draft IGA package, and take the owner review packages to the customer's role and application owners.
+
+To rehearse an engagement or prepare a demonstration without customer data, use the fictional company in Try Role Studio with demonstration data [page rs.03.demonstration-data]. What Role Studio macOS does not do is listed in Known limitations [page rs.10.known-limitations].
+
+Related pages: Who Role Studio is for and which edition to choose [page rs.01.audiences-and-edition-choice], Purpose, value and operating lifecycle [page rs.01.purpose-value-and-lifecycle], Role Studio macOS [page rs.macos].
+
+
+------------------------------------------------------------------------
+
+What Role Studio macOS can do
+=============================
+Page id: rs.01.macos-capabilities
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/01-product-overview/macos-capabilities.md
+Edition: Role Studio macOS
+Product version: 1.4.0
+Status: Accepted
+
+This page lists every function of Role Studio macOS 1.4.0, grouped by area. For each function it says what you can do, whether the server edition offers it too, and which page gives the steps or the details. Use it to check whether a task is supported before you plan an engagement.
+
+The list describes Role Studio macOS 1.4.0, build 1400020. Functions marked "New in build 1400020" were added in that build. A function with a note in its description has a limit, and a function marked "Not on a Mac" is described here only so that you know the Mac edition does not offer it.
+
+Read the list together with Known limitations [page rs.10.known-limitations], which says what the application does not do or does only within limits, and what to do instead.
+
+STARTING, NAVIGATING AND ACCESSIBILITY
+
+| Function | What you can do | Editions | Described in |
+| Start on My Work | Open the application and start on My Work, signed in automatically as the local operator of the Mac. | Mac only | Install Role Studio on a Mac [page rs.02.macos-installation], First start on a Mac [page rs.03.first-start-macos] |
+| Sidebar navigation by area | Find each page in the sidebar, grouped as Home, Roles, Discovery, Assurance, Data and Outputs. | Mac only | First start on a Mac [page rs.03.first-start-macos], Navigation map [page rs.09.navigation-map] |
+| Every function reachable | Reach every page of the application from the sidebar or the menus. | Both editions | Navigation map [page rs.09.navigation-map] |
+| Go menu with shortcuts | Open the main pages from the Go menu with Command-1 to Command-7. | Mac only | Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts] |
+| Settings for project and members | Open Project & members with Settings (Command-comma). | Mac only | Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts], Project and members [page rs.04.project-and-members] |
+| Project switching from the menu | Change to another project with Switch Project (Shift-Command-P). | Mac only | Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts], Create a project [page rs.03.create-a-project] |
+| Hide sidebar | Hide or show the sidebar with Control-Command-S. | Mac only | Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts], First start on a Mac [page rs.03.first-start-macos] |
+| Find on page | Search the current page with Find (Command-F); matches are highlighted. | Mac only | Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts], Role Studio macOS 1.4.0 release notes [page rs.10.macos-1-4-0-release-notes] |
+| Back and forward navigation | Go back and forward between the pages you opened. | Mac only | Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts] |
+| Product name in the app menu and About panel | See the product name in the application menu and in the About panel. | Mac only | Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts], Upgrade Role Studio on a Mac [page rs.02.macos-upgrade] |
+| File menu | Import files, open exports and reports, and open the data and reports folders from the File menu. | Mac only | Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts], Data folder and backup on a Mac [page rs.06.macos-data-folder-and-backup] |
+| Built-in help | Open Getting Started and the log file from the Help menu. | Mac only | Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts], First start on a Mac [page rs.03.first-start-macos] |
+| Page title in the toolbar | See the title of the current page in the toolbar. | Mac only | First start on a Mac [page rs.03.first-start-macos] |
+| Project switcher in the toolbar | Change project with the project switcher in the toolbar. | Mac only | First start on a Mac [page rs.03.first-start-macos], Create a project [page rs.03.create-a-project] |
+| Adaptive window layout | Make the window as small as 1024 by 640 pixels; below a width of 1280 pixels the side panel opens over the page. | Mac only | First start on a Mac [page rs.03.first-start-macos] |
+| Mac-relevant options only | See only the pages that apply to the Mac; there is no OneDrive page. | Mac only | Role Studio macOS [page rs.macos] |
+| Keyboard operation | Operate tables and commands with the keyboard. | Both editions | Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts] |
+| Visible focus indicator | See a visible focus ring on the control that has the keyboard focus. | Both editions | Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts] |
+| Colour-independent status indicators | Read every status from a symbol and a word, not from colour alone. | Both editions | Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts] |
+| Plain language | Read plain language instead of specification codes in ordinary text. | Both editions | Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts], Role Studio macOS 1.4.0 release notes [page rs.10.macos-1-4-0-release-notes] |
+| Accessibility support | Use VoiceOver, Increase Contrast, Reduce Motion and larger text sizes. | Both editions | Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts], Known limitations [page rs.10.known-limitations] |
+
+IMPORTING DATA
+
+| Function | What you can do | Editions | Described in |
+| Native file selection on the Mac | Choose import files in the standard Mac Open panel. | Mac only | Imports [page rs.04.imports], Import your first HR and access data [page rs.03.import-your-first-data] |
+| File inspection before import | Check a file before importing it; checking stores nothing (on a Mac: Read worksheets and Check all rows). | Both editions | Imports [page rs.04.imports], Import your first HR and access data [page rs.03.import-your-first-data] |
+| HR data import with quarantine | Import HR data; rows that cannot be trusted are quarantined instead of corrected. | Both editions | Imports [page rs.04.imports], Import your first HR and access data [page rs.03.import-your-first-data] |
+| Duplicate-free re-import | Import a corrected extract again without creating duplicates. | Both editions | Imports [page rs.04.imports], Import your first HR and access data [page rs.03.import-your-first-data] |
+| Access data import | Import accounts and entitlements from your applications. | Both editions | Imports [page rs.04.imports], Import your first HR and access data [page rs.03.import-your-first-data] |
+| SAP multi-sheet workbook import | Import a SAP role export with several sheets as one Excel workbook, for a named system. | Both editions | Imports [page rs.04.imports], Import your first HR and access data [page rs.03.import-your-first-data] |
+| Unrecognised file handling | Get a clear refusal when a file matches no supported format; nothing is imported. | Both editions | Imports [page rs.04.imports], Import your first HR and access data [page rs.03.import-your-first-data] |
+| Import provenance | See each imported file in the import history with its checksum. | Both editions | Imports [page rs.04.imports], Import your first HR and access data [page rs.03.import-your-first-data] |
+| Quarantine review | Review quarantined rows with the original row and the reason. | Both editions | Data quality [page rs.04.data-quality] |
+| Saved column mappings | Save a column mapping when your extract uses other column names. | Both editions | Imports [page rs.04.imports], Import your first HR and access data [page rs.03.import-your-first-data] |
+| Design Workbook download | Download the Design Workbook, an Excel copy of the role design. | Both editions | Design Workbook (offline review and bulk edit) [page rs.04.design-workbook] |
+| Offline Design Workbook editing | Edit the Design Workbook offline and apply the changes. | Both editions | Design Workbook (offline review and bulk edit) [page rs.04.design-workbook] |
+| Lost-update protection for workbooks | Be protected against overwriting changes made in Role Studio after the workbook was downloaded. | Both editions | Design Workbook (offline review and bulk edit) [page rs.04.design-workbook], Common errors in the application [page rs.08.common-errors] |
+| Third-party workbook compatibility | Apply a Design Workbook saved by another spreadsheet application in the Excel format. | Both editions | Design Workbook (offline review and bulk edit) [page rs.04.design-workbook] |
+| Merge or replace on import | Import a file again without losing what other files delivered; make one worksheet the complete content of its data type only by choosing Replace and confirming it. New in build 1400020. | Mac only | Imports [page rs.04.imports], Import file formats [page rs.05.import-file-formats] |
+| Organisation hierarchy with one column per level | Import an organisation hierarchy delivered as business unit, division, department and team columns; units, levels and parents are derived row by row. New in build 1400020. | Mac only | Import field reference [page rs.05.macos-import-field-reference], Import file formats [page rs.05.import-file-formats] |
+| Job function codes derived from names | Import a job-code worksheet that names job functions without codes; Role Studio makes a code beginning DERIVED-JF- and reports it. New in build 1400020. | Mac only | Import field reference [page rs.05.macos-import-field-reference], Data quality [page rs.04.data-quality] |
+| Job code and organisation unit from the position | Import assignments that carry a position but no job code or organisation unit; the position supplies them and Data quality reports it. New in build 1400020. | Mac only | Import file formats [page rs.05.import-file-formats], Data quality [page rs.04.data-quality] |
+| Plain reporting of unreadable cells and file layout problems | See Excel error cells, formulas without a saved result, date-formatted identifiers, a title row above the column names and a file without a readable worksheet reported in plain words. New in build 1400020. | Mac only | Imports [page rs.04.imports], Import field reference [page rs.05.macos-import-field-reference] |
+
+DATA QUALITY
+
+| Function | What you can do | Editions | Described in |
+| Data quality findings | Review data quality findings with severity, rule, affected record and owner. | Both editions | Data quality [page rs.04.data-quality] |
+| Data quality severity filter | Filter data quality findings by severity. | Both editions | Data quality [page rs.04.data-quality] |
+| Data quality summary on the dashboard | See the state of the data on the Dashboard. | Both editions | Understand the dashboard [page rs.03.understanding-the-dashboard] |
+| Source or derived origin of records | See on Data quality, the Eligibility matrix and the Excel reports whether a record came from an imported file or was derived by Role Studio. New in build 1400020. | Mac only | Data quality [page rs.04.data-quality], Eligibility [page rs.04.eligibility] |
+
+ROLE ENGINEERING
+
+| Function | What you can do | Editions | Described in |
+| Business role catalogue | Work through the business role catalogue in a sortable table. | Both editions | Business roles [page rs.04.business-roles] |
+| Draft business role creation | Create a draft business role. | Both editions | Business roles [page rs.04.business-roles] |
+| Role detail panel with keyboard navigation | Open a role in the side panel and move through the table with the keyboard. | Both editions | Business roles [page rs.04.business-roles], Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts] |
+| Sortable role lists | Sort role lists by any column. | Both editions | Business roles [page rs.04.business-roles] |
+| Configurable columns | Choose which columns a table shows. | Both editions | Business roles [page rs.04.business-roles] |
+| Role search and filter | Search and filter the role lists. | Both editions | Business roles [page rs.04.business-roles] |
+| Access profiles | Create access profiles; each profile belongs to one application. | Both editions | Access profiles [page rs.04.access-profiles], Common errors in the application [page rs.08.common-errors] |
+| Access profile assignment to roles | Link access profiles to a business role. | Both editions | Access profiles [page rs.04.access-profiles], Role page: definition, versions and gate decisions [page rs.04.role-detail] |
+| Eligibility rules and matrix | Define eligibility rules and review the eligibility matrix. | Both editions | Eligibility [page rs.04.eligibility], Role page: definition, versions and gate decisions [page rs.04.role-detail] |
+| Joiner, mover, leaver and rehire simulation | Simulate joiner, mover, leaver and rehire events against the role model. | Both editions | Lifecycle simulation (joiner, mover, leaver) [page rs.04.lifecycle-simulation], Worked example: a joiner and a mover in a manufacturing company [page rs.04.example-joiner-and-mover] |
+| Role versioning | Edit a role definition and save it as a new version. Recording the approval of a version needs a second person and is done in the server edition. | Both editions | Role page: definition, versions and gate decisions [page rs.04.role-detail], Common errors in the application [page rs.08.common-errors] |
+| Eligibility rule removal | Remove an eligibility rule from a role. | Both editions | Role page: definition, versions and gate decisions [page rs.04.role-detail], Eligibility [page rs.04.eligibility] |
+| Role-based access mapping view | Review which roles give which access on the RBAC mapping page. | Both editions | RBAC mapping [page rs.04.rbac-mapping] |
+
+ROLE DISCOVERY AND MINING
+
+| Function | What you can do | Editions | Described in |
+| Role mining overview | See the results of role mining at a glance. | Both editions | Role mining [page rs.04.role-mining], Run your first role analysis [page rs.03.first-role-analysis] |
+| Plain-language access patterns | Read access patterns in plain words, with the method kept on the candidate page and in the report. | Both editions | Role mining [page rs.04.role-mining], Run your first role analysis [page rs.03.first-role-analysis] |
+| Explained role candidates | Open a role candidate with each measure explained; a candidate is a recommendation, not a role. | Both editions | Role mining [page rs.04.role-mining], Run your first role analysis [page rs.03.first-role-analysis] |
+| Outlier and sensitive access review | Review outliers, sensitive access and the limitations of the analysis on their own tabs. | Both editions | Role mining [page rs.04.role-mining], Run your first role analysis [page rs.03.first-role-analysis] |
+| Role candidate filter | Filter the role candidates. | Both editions | Role mining [page rs.04.role-mining] |
+| Role candidate detail view | Open a role candidate on its own page. | Both editions | Role mining [page rs.04.role-mining], Promote a mining candidate to a draft role [page rs.04.promote-a-candidate] |
+| Promotion permission check | See at the button when turning a candidate into a role is refused, and why. | Both editions | Role mining [page rs.04.role-mining], Promote a mining candidate to a draft role [page rs.04.promote-a-candidate] |
+| Controlled candidate promotion | Turn a candidate into a draft role for further design; this is not an approval. | Both editions | Promote a mining candidate to a draft role [page rs.04.promote-a-candidate] |
+| Technical role catalogue | Browse, search and open the technical roles from your systems. | Both editions | Technical roles [page rs.04.technical-roles], SAP role extracts [page rs.05.sap-role-extracts] |
+| Technical role to access profile mapping | Map a technical role to an access profile; a duplicate mapping is refused. | Both editions | Technical roles [page rs.04.technical-roles] |
+| Candidate and outlier decisions | Recording decisions on candidates and outliers is not part of the Mac edition, and advanced role mining is not part of this release (see Known limitations). | Not on a Mac | Promote a mining candidate to a draft role [page rs.04.promote-a-candidate], Known limitations [page rs.10.known-limitations] |
+| HR-driven role mining | Choose the mining method and get eligibility proposals from HR structure alone, per job function, job-code cluster and organisation subtree, for people or positions. New in build 1400020. | Mac only | Role mining [page rs.04.role-mining], Run your first role analysis [page rs.03.first-role-analysis] |
+| Safeguards for roles promoted from HR-driven candidates | Promote an HR-driven candidate to a draft role with its eligibility rule; the role stays blocked from production, assignments and export until validated access is designed. New in build 1400020. | Mac only | Promote a mining candidate to a draft role [page rs.04.promote-a-candidate], Role mining [page rs.04.role-mining] |
+
+ACCESS ASSURANCE
+
+| Function | What you can do | Editions | Described in |
+| Access reconciliation | Compare the access people should have with the access they have. | Both editions | Access findings (reconciliation) [page rs.04.access-findings] |
+| Segregation of duties analysis | Find conflicting access with the segregation of duties analysis. | Both editions | Segregation of duties [page rs.04.segregation-of-duties] |
+| Governance parties | Add the parties that take part in governance. | Both editions | Responsibilities (governance register) [page rs.04.responsibilities] |
+| Responsibility assignment | Link a person or group to a governance party. | Both editions | Responsibilities (governance register) [page rs.04.responsibilities] |
+| Self-assignment prevention | Be stopped from mapping yourself to a party that would approve your own work. | Both editions | Responsibilities (governance register) [page rs.04.responsibilities], Common errors in the application [page rs.08.common-errors] |
+| Refusal reasons at the point of action | See the reason for a refusal where you took the action. | Both editions | Responsibilities (governance register) [page rs.04.responsibilities], Common errors in the application [page rs.08.common-errors] |
+| Governance assignment management | Save governance assignments and deactivate a party. | Both editions | Responsibilities (governance register) [page rs.04.responsibilities] |
+
+APPROVALS AND PUBLICATION CONTROL
+
+| Function | What you can do | Editions | Described in |
+| Six-step role approval | Follow each role through its six-step approval path; publication stays blocked until the path is complete. | Both editions | Approvals and publication readiness [page rs.04.approvals-and-publication], Role page: definition, versions and gate decisions [page rs.04.role-detail] |
+| Segregation-of-duties enforcement in approvals | See an approval refused with the segregation of duties reason; nothing is recorded. | Both editions | Approvals and publication readiness [page rs.04.approvals-and-publication], Role page: definition, versions and gate decisions [page rs.04.role-detail] |
+| Approval integrity for imported decisions | Rely on approvals: imported or typed decisions never count as approval. | Both editions | Approvals and publication readiness [page rs.04.approvals-and-publication], Role page: definition, versions and gate decisions [page rs.04.role-detail] |
+| Publication readiness checklist | Check a role against its readiness checklist and see why publication is closed. | Both editions | Approvals and publication readiness [page rs.04.approvals-and-publication], Role page: definition, versions and gate decisions [page rs.04.role-detail] |
+| Decision log integrity status | See whether the decision log is intact. | Both editions | Approvals and publication readiness [page rs.04.approvals-and-publication], Audit trail [page rs.04.audit-trail] |
+| Recorded approval decisions | Recording a permitted approval decision needs a second person and is available in the server edition only. On a Mac, decisions are not recorded. | Not on a Mac | Approvals and publication readiness [page rs.04.approvals-and-publication], Role page: definition, versions and gate decisions [page rs.04.role-detail] |
+| Evidence verification | Verify the evidence of a generated package. | Both editions | Reports and publishing [page rs.04.reports-and-publishing] |
+
+WORK MANAGEMENT AND THE DASHBOARD
+
+| Function | What you can do | Editions | Described in |
+| My Work for users without assignments | See a useful My Work page even before you are assigned any work. | Both editions | My Work [page rs.04.my-work], First start on a Mac [page rs.03.first-start-macos] |
+| Role engineer work assignment | See the work assigned to you as role engineer. | Both editions | My Work [page rs.04.my-work] |
+| Notifications | Follow changes in the project through the notifications bell. | Both editions | Notifications [page rs.04.notifications] |
+| Guided start with demonstration data | Start from an empty project, or load fictional demonstration data to learn the product. | Both editions | Try Role Studio with demonstration data [page rs.03.demonstration-data], Dashboard [page rs.04.dashboard] |
+| Production readiness dashboard | See the four capabilities and what blocks production use on the Dashboard, in plain words. | Both editions | Understand the dashboard [page rs.03.understanding-the-dashboard], Dashboard [page rs.04.dashboard] |
+| Fail-safe production publication | Rely on publication to production being refused, with a notice, while its conditions are not met. | Both editions | Understand the dashboard [page rs.03.understanding-the-dashboard], Approvals and publication readiness [page rs.04.approvals-and-publication] |
+
+DELIVERABLES, REPORTS AND PUBLICATION
+
+| Function | What you can do | Editions | Described in |
+| Excel deliverables | Generate the Excel deliverables of the project. | Both editions | Reports and publishing [page rs.04.reports-and-publishing] |
+| IGA package draft | Write a draft IGA package for your identity governance system. | Both editions | Reports and publishing [page rs.04.reports-and-publishing], Vendor-neutral IGA package [page rs.05.iga-package] |
+| Collision-safe downloads | Download a file without replacing an existing file of the same name. | Both editions | Reports and publishing [page rs.04.reports-and-publishing], Reports for you [page rs.04.reports-for-you] |
+| Original file names kept | Keep the original file name when no file of that name exists. | Both editions | Reports and publishing [page rs.04.reports-and-publishing] |
+| Show downloads in Finder | Show a downloaded file in the Finder from the notice. | Mac only | Reports and publishing [page rs.04.reports-and-publishing] |
+| Clean downloads | Download without leaving temporary files behind. | Both editions | Reports and publishing [page rs.04.reports-and-publishing], Role Studio macOS 1.4.0 release notes [page rs.10.macos-1-4-0-release-notes] |
+| Audited downloads | Have every download recorded in the audit trail. | Both editions | Reports for you [page rs.04.reports-for-you], Audit trail [page rs.04.audit-trail] |
+| Reports for you | Find the reports meant for you on Reports for you. | Both editions | Reports for you [page rs.04.reports-for-you] |
+| Document store publication | Publish deliverables to a folder on the Mac. | Both editions | Reports and publishing [page rs.04.reports-and-publishing] |
+| Safe download interruption | Cancel a download, or recover from an interrupted or failed one, without a partial file under the final name. | Both editions | Reports and publishing [page rs.04.reports-and-publishing], Common errors in the application [page rs.08.common-errors] |
+
+AUDIT TRAIL
+
+| Function | What you can do | Editions | Described in |
+| Tamper-evident audit trail | Rely on a tamper-evident audit trail per project and see its integrity status. | Both editions | Audit trail [page rs.04.audit-trail] |
+| Recording of sign-ins, refusals and changes | Find every sign-in, refusal and change in the audit trail. | Both editions | Audit trail [page rs.04.audit-trail] |
+| Audit trail filters | Filter the audit trail. | Both editions | Audit trail [page rs.04.audit-trail] |
+
+PROJECTS
+
+| Function | What you can do | Editions | Described in |
+| Project creation | Create a project; required fields are checked and a duplicate project id is refused. | Both editions | Create a project [page rs.03.create-a-project], Project and members [page rs.04.project-and-members] |
+| Project switching | Open a project and switch between projects. | Both editions | Project and members [page rs.04.project-and-members], Create a project [page rs.03.create-a-project] |
+| Project data isolation | Keep the data of each project separate from every other project. | Both editions | Create a project [page rs.03.create-a-project], Project and members [page rs.04.project-and-members] |
+| Project membership and lifecycle | Manage project members, archive a project and set its evaluation date. | Both editions | Project and members [page rs.04.project-and-members], Create a project [page rs.03.create-a-project] |
+| Self-parent organisational root setting | Recognise an organisation unit that names itself as its parent as the valid root of the organisation, with a reason that is kept and audited. New in build 1400020. | Mac only | Project and members [page rs.04.project-and-members], Data quality [page rs.04.data-quality] |
+
+ACCESS SECURITY AND SESSIONS
+
+| Function | What you can do | Editions | Described in |
+| Secure local sign-in on the Mac | Be signed in automatically and securely as the local operator; there are no passwords. | Mac only | Security and privacy on a Mac [page rs.07.macos-security-and-privacy], First start on a Mac [page rs.03.first-start-macos] |
+| Session reset after restart | Keep your saved work when the local service restarts, with a message at start-up. How the related sign-in protection is described publicly is being reviewed. | Mac only | First start on a Mac [page rs.03.first-start-macos], Start-up and service messages on a Mac [page rs.08.macos-start-up-messages] |
+| Protection against cross-site requests | Only the Role Studio window can use its local connection. How this protection is described publicly is being reviewed. | Both editions | Security and privacy on a Mac [page rs.07.macos-security-and-privacy], First start on a Mac [page rs.03.first-start-macos] |
+| Local-only service on the Mac | Rely on the local service being reachable from this Mac only, with its data in private folders. | Mac only | Security and privacy on a Mac [page rs.07.macos-security-and-privacy], Architecture and supported environments [page rs.01.architecture] |
+| Single running instance | Run one copy at a time; opening Role Studio again brings the running window to the front. | Mac only | Start-up and service messages on a Mac [page rs.08.macos-start-up-messages], Security and privacy on a Mac [page rs.07.macos-security-and-privacy] |
+| Protection against port hijacking | See a clear message at start-up when no free local port is available. How the related protection is described publicly is being reviewed. | Mac only | Start-up and service messages on a Mac [page rs.08.macos-start-up-messages] |
+| My access overview | See your own permissions on My access. | Both editions | My access [page rs.04.my-access], Access roles and permissions [page rs.06.access-roles] |
+| Automatic session expiry | Be signed out after 30 minutes without activity or after 8 hours, and sign in again by reopening the application. | Both editions | Security and privacy on a Mac [page rs.07.macos-security-and-privacy], Configuration reference [page rs.09.workspace-configuration] |
+| Hardened runtime protection on the Mac | Run an application whose code is protected by the macOS hardened runtime and notarised by Apple. | Mac only | Install Role Studio on a Mac [page rs.02.macos-installation], Security and privacy on a Mac [page rs.07.macos-security-and-privacy] |
+
+RELIABILITY AND DATA INTEGRITY
+
+| Function | What you can do | Editions | Described in |
+| Clean quit | Quit from the application menu; the application and its local service stop. | Mac only | First start on a Mac [page rs.03.first-start-macos], Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts] |
+| Work kept after restart | Open the application again and find all your work as you left it. | Both editions | First start on a Mac [page rs.03.first-start-macos], Upgrade Role Studio on a Mac [page rs.02.macos-upgrade] |
+| Recovery after a service failure | Continue after the local service stopped unexpectedly; saved work is kept. | Mac only | First start on a Mac [page rs.03.first-start-macos], Start-up and service messages on a Mac [page rs.08.macos-start-up-messages] |
+| Rollback to the previous version | Return to the previous version with the backup of the data folder; ask support before you roll back. | Mac only | Version compatibility [page rs.10.compatibility], Upgrade Role Studio on a Mac [page rs.02.macos-upgrade] |
+| Database integrity checks | Rely on each change being saved as a whole; restore the backup if the data folder was damaged. | Both editions | Data folder and backup on a Mac [page rs.06.macos-data-folder-and-backup], Configuration reference [page rs.09.workspace-configuration] |
+| Reproducible, explainable results | Get the same results from the same data, with an explanation for each result. | Both editions | Role mining methods and their limits [page rs.09.algorithms-and-limitations], Role mining [page rs.04.role-mining] |
+| Existing files never modified | Rely on Role Studio never changing your existing files. | Both editions | Reports for you [page rs.04.reports-for-you], Reports and publishing [page rs.04.reports-and-publishing] |
+
+THE MAC APPLICATION
+
+| Function | What you can do | Editions | Described in |
+| Signed and notarised Mac application | Install an application that is signed and notarised, so macOS confirms where it comes from. | Mac only | Install Role Studio on a Mac [page rs.02.macos-installation], Security and privacy on a Mac [page rs.07.macos-security-and-privacy] |
+| Product name in Finder, Spotlight and the menu bar | Find the application as IG Role Studio in the Finder, in Spotlight and in the menu bar. | Mac only | Install Role Studio on a Mac [page rs.02.macos-installation], Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts] |
+| Light appearance | Work in the Light appearance. | Mac only | First start on a Mac [page rs.03.first-start-macos], Role Studio macOS 1.4.0 release notes [page rs.10.macos-1-4-0-release-notes] |
+| Live Light and Dark mode | Switch between Light and Dark while the application is open; it follows the Mac setting. | Mac only | First start on a Mac [page rs.03.first-start-macos], Role Studio macOS 1.4.0 release notes [page rs.10.macos-1-4-0-release-notes] |
+| Native Mac window design | Use a Mac window with the window buttons over the sidebar. | Mac only | First start on a Mac [page rs.03.first-start-macos] |
+| Direct downloads with notice | Save downloads straight to the Downloads folder without a Save panel, with a notice. | Mac only | Reports and publishing [page rs.04.reports-and-publishing], Role Studio macOS 1.4.0 release notes [page rs.10.macos-1-4-0-release-notes] |
+
+FURTHER FUNCTIONS DESCRIBED IN THIS DOCUMENTATION
+
+The pages also describe the following functions. They are parts of the functions above, except the OneDrive folder, which is a function of its own.
+
+| What you can do | Described in |
+| Import from, and publish to, a OneDrive-synchronised folder on the Mac when OneDrive is installed. | Imports [page rs.04.imports], Reports and publishing [page rs.04.reports-and-publishing] |
+| Set a review frequency for a role and see the periodic reviews that are due on My Work. | Role page: definition, versions and gate decisions [page rs.04.role-detail], My Work [page rs.04.my-work] |
+| Review the governance register: activity coverage, outstanding decisions, register integrity, actors and responsibility spaces. | Responsibilities (governance register) [page rs.04.responsibilities] |
+| See the design change history and compare versions of a role field by field. | Role page: definition, versions and gate decisions [page rs.04.role-detail], Audit trail [page rs.04.audit-trail] |
+| Set the data folder, the log level and the session limits as an administrator. | Configuration reference [page rs.09.workspace-configuration] |
+| Back up and restore the data folder, and remove the data at the end of an engagement. | Data folder and backup on a Mac [page rs.06.macos-data-folder-and-backup], Data handling and synthetic data [page rs.07.data-handling] |
+
+NOT PART OF THIS RELEASE
+
+Moving a workspace from a Mac into a server installation with an encrypted migration package is still being built and is not part of Role Studio macOS 1.4.0. Advanced role mining is not part of this release either.
+
+Related pages: What Role Studio is [page rs.01.what-is-role-studio], Practical use cases for IAM consultants [page rs.01.consultant-use-cases], Known limitations [page rs.10.known-limitations], Navigation map [page rs.09.navigation-map].
+
+
+------------------------------------------------------------------------
+
+Deliverables of Role Studio on a Mac
+====================================
+Page id: rs.01.macos-deliverables
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/01-product-overview/macos-deliverables.md
+Edition: Role Studio macOS
+Product version: 1.4.0
+Status: Accepted
+
+A role engineering engagement ends with files that the organisation keeps: the role design, the evidence behind it, and the lists of what its people must decide or correct. This page lists every file Role Studio macOS produces, what it contains and who it is for, so that you can agree the deliverables at the start of an engagement and hand them over at its end. All of them are produced on Reports and publishing [page rs.04.reports-and-publishing] or, for the Design Workbook, on Imports [page rs.04.imports], by the local operator.
+
+THE EXCEL REPORTS
+
+Each report is an Excel workbook whose first sheet states the organisation code, the evaluation date and, where it applies, the reconciliation basis. File names start with RBW_ and the report, mostly followed by the organisation code of the project, and end with a version number, for example RBW_Role_Catalogue_NWA_v1.xlsx. Generating a report again adds a new version and never overwrites the earlier file.
+
+| Report | For | What it contains |
+| Readiness dashboard | Programme sponsor and management, IAM Product Owner | Summary figures (data-quality blockers, roles defined, identities with roles, production-ready roles, accountability coverage, unjustified and unresolved access) and, per role, the readiness checks it fails |
+| Role catalogue | Role owners, the team that implements the roles | Every business role with its definition (sheet Role_Catalogue), the eligibility matrix of job functions against roles, the roles each identity would receive, the lineage from role to entitlement, accountability per role, design issues, the identities left out because they are not human, and the data-quality issues |
+| Role mining | Role engineering | The candidates with their measures, entitlements and members, peer groups, outliers, sensitive access, role-explosion indicators and a template for candidate decisions |
+| Reconciliation and SoD | Application owners, risk and assurance | Every access finding with its class, findings per application and per role, segregation-of-duties findings and rule set, the exception register and the readiness check results. It is generated only when access data has been imported |
+| Governance readiness (RACI) | IAM Product Owner, risk and assurance | Accountability coverage per activity, the gaps, accountability per role, the people and teams in the register, outstanding decisions and the register's history and integrity checks |
+| HR action list | HR | HR data-quality issues, people for whom eligibility cannot be decided, and job functions that no role covers yet |
+| Owner review packages | Each business role owner and application owner | One workbook per owner with their roles, the access in their applications to validate, and the technical role mappings to check. File names start with Review_ and the owner's name. A package named Unassigned collects what has no confirmed owner yet |
+| SAP technical roles | The team that implements the roles, SAP role owners | The imported technical roles with their users and content, unassigned roles, duplicates and overlaps, the mappings to access profiles, and the limitations of the analysis |
+
+The reconciliation basis, Current design or Approved model, applies to the readiness dashboard, the reconciliation report, the owner review packages and the HR action list, and is written into each of them; files on the Approved model basis carry ApprovedModel in their name. On a Mac roles are not approved (see Approvals and publication [page rs.04.approvals-and-publication]), so use Current design for the hand-over of a design.
+
+THE IGA PACKAGE AND THE DESIGN WORKBOOK
+
+The IGA package is a vendor-neutral JSON file with the role definitions, eligibility rules, access profiles, entitlements and segregation-of-duties rules of the project, for the team that configures roles in an identity governance platform. Choose the scope all current roles (draft) for a design hand-over. A package is marked production only when every role in it passes all readiness checks; otherwise it carries the note "DRAFT - not for production configuration", which is always the case on a Mac. IGA package [page rs.05.iga-package] describes its structure.
+
+The Design Workbook is an Excel copy of the role design for offline review and bulk editing, downloaded from Imports. It is the natural deliverable for a workshop with the organisation's role owners, and its sheets are described in Design Workbook sheets [page rs.09.design-workbook-sheets]. Decisions written into it are kept as history only.
+
+EXPORT AND PUBLISH SAFELY
+
+1. Generate the reports you need, export the package, and download the Design Workbook if the hand-over includes one.
+2. Download each file by choosing its name. It is saved in your Downloads folder, and a file of the same name already there is never replaced.
+3. To publish a set, select the files, check the Publication target and the Folder, and choose Publish selected. On a Mac the target This computer - Documents/RBAC Workbench writes to ~/Documents/RBAC Workbench, in a folder named after the project unless you change it. Role Studio writes a manifest with the files and their SHA-256 checksums and never overwrites an existing file.
+4. Hand the files to the organisation only through the channel agreed with it.
+
+Choose a publication target that is not synchronised to a cloud service unless the data's owner has agreed to that storage. If OneDrive synchronises a folder on the Mac, Role Studio lists a OneDrive target first and selects it, so change the target to This computer before you publish. If your Documents folder is synchronised with iCloud Drive, ~/Documents/RBAC Workbench is synchronised too; then download the files instead and keep them in a folder that is not synchronised.
+
+Every download and publication is recorded in the audit trail [page rs.04.audit-trail]. Role Studio keeps the checksum of every generated file and refuses to publish a file that has changed since it was generated.
+
+Related pages: Reports and publishing [page rs.04.reports-and-publishing], IGA package [page rs.05.iga-package], Design Workbook [page rs.04.design-workbook], Run a role engineering pilot on a Mac [page rs.03.macos-pilot-guide].

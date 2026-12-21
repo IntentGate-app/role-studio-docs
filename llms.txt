@@ -1,0 +1,127 @@
+# IntentGate Role Studio documentation
+
+> Customer documentation for IntentGate Role Studio macOS, a role engineering and access governance desktop application that keeps all data on one Mac. Every page states its edition, product version and acceptance status. Pages marked "Not yet generally available" describe functions that are not released; do not present them as available.
+
+## Start here
+
+- [IntentGate Role Studio documentation](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/index.md): Start page: what Role Studio is, the two editions and where to begin. [Role Studio macOS; Accepted]
+- [Role Studio macOS](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/macos.md): Start page for the macOS desktop edition, with the pages in reading order. [Role Studio macOS; Accepted]
+- [Start here: Role Studio macOS from installation to deliverables](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/start-here-macos.md): The shortest route through the macOS documentation for a pilot or a first engagement, from installation to deliverables, backup, troubleshooting and limitations. [Role Studio macOS; Accepted]
+- [Documentation contents for Role Studio macOS](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/contents-macos.md): Every page of the Role Studio macOS documentation, by part, with its stable page id and a one-line summary. [Role Studio macOS; Accepted]
+
+## Product overview
+
+- [What Role Studio is](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/01-product-overview/what-is-role-studio.md): The problems Role Studio addresses, its four capabilities and how the work flows from data to approved roles. [Role Studio macOS; Accepted]
+- [Architecture and supported environments](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/01-product-overview/architecture.md): How each edition is built and where it runs, with the requirements of Role Studio macOS. [Role Studio macOS; Accepted]
+- [Glossary](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/01-product-overview/glossary.md): The terms Role Studio uses, defined once for both editions. [Role Studio macOS; Accepted]
+- [Purpose, value and operating lifecycle](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/01-product-overview/purpose-value-and-lifecycle.md): What Role Studio is for: the problems it addresses, the work it supports and the recurring cycle it fits into. [Role Studio macOS; Accepted]
+- [Who Role Studio is for and which edition to choose](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/01-product-overview/audiences-and-edition-choice.md): The intended audience and suitability of each edition, its business benefits, what it does and does not do, its limits and when to choose each edition. [Role Studio macOS; Accepted]
+- [Practical use cases for IAM consultants](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/01-product-overview/consultant-use-cases.md): How an IAM consultant uses Role Studio macOS on a customer engagement, with each use case mapped to the function and page that does it. [Role Studio macOS; Accepted]
+- [What Role Studio macOS can do](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/01-product-overview/macos-capabilities.md): Every function of Role Studio macOS 1.4.0, grouped by area, with the page that describes it and its status. [Role Studio macOS; Accepted]
+- [Deliverables of Role Studio on a Mac](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/01-product-overview/macos-deliverables.md): Every file Role Studio macOS produces for a role engineering engagement, what each contains, who it is for, and how to export and publish it safely. [Role Studio macOS; Accepted]
+
+## Installation and deployment
+
+- [Install Role Studio on a Mac](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/02-installation-and-deployment/macos-installation.md): System requirements, installing from the disk image, the first start and removing the app. [Role Studio macOS; Accepted]
+- [Upgrade Role Studio on a Mac](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/02-installation-and-deployment/macos-upgrade.md): Replacing the application with a newer release while keeping all projects, and going back. [Role Studio macOS; Accepted]
+
+## Getting started
+
+- [First start on a Mac](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/03-getting-started/first-start-macos.md): What you see the first time Role Studio opens, the local operator sign-in and how to stop the app. [Role Studio macOS; Accepted]
+- [Try Role Studio with demonstration data](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/03-getting-started/demonstration-data.md): Loading the fictional Northwind Appliances company to learn the product without real data. [Role Studio macOS; Accepted]
+- [Create a project](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/03-getting-started/create-a-project.md): Projects, their isolation, and how to create and open one. [Role Studio macOS; Accepted]
+- [Import your first HR and access data](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/03-getting-started/import-your-first-data.md): The order in which to import extracts, how to check a file before importing it and what happens to rows that cannot be trusted. [Role Studio macOS; Accepted]
+- [Run your first role analysis](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/03-getting-started/first-role-analysis.md): Using role mining on imported access and reading the first candidates and outliers. [Role Studio macOS; Accepted]
+- [Understand the dashboard](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/03-getting-started/understanding-the-dashboard.md): How the dashboard reports progress on the four capabilities and what blocks production publication. [Role Studio macOS; Accepted]
+- [Run a role engineering pilot on a Mac](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/03-getting-started/macos-pilot-guide.md): The complete course of a role engineering pilot with Role Studio macOS, from the first start to the deletion of the data at the end, with what the pilot can and cannot deliver on one Mac. [Role Studio macOS; Accepted]
+
+## User manual
+
+- [My Work](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/my-work.md): Your outstanding decisions, validations and assignments. [Role Studio macOS; Accepted]
+- [Dashboard](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/dashboard.md): Screen reference for the dashboard. [Role Studio macOS; Accepted]
+- [Business roles](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/business-roles.md): The business role catalogue: browsing, filtering and creating draft roles. [Role Studio macOS; Accepted]
+- [Role page: definition, versions and gate decisions](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/role-detail.md): Editing a role, creating a new version and recording gate decisions. [Role Studio macOS; Accepted]
+- [Access profiles](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/access-profiles.md): Bundling the entitlements of one application into a profile. [Role Studio macOS; Accepted]
+- [Eligibility](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/eligibility.md): The eligibility matrix and eligibility rules. [Role Studio macOS; Accepted]
+- [Birthright access](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/birthright-access.md): How tier 1 and tier 2 birthright roles are granted automatically through eligibility rules. [Role Studio macOS; Accepted]
+- [Lifecycle simulation (joiner, mover, leaver)](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/lifecycle-simulation.md): Simulating role assignments for joiner, mover, leaver, rejoiner, legal-entity change and role retirement. [Role Studio macOS; Accepted]
+- [Role mining](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/role-mining.md): Screen reference for role mining: candidates, outliers, sensitive access and limitations. [Role Studio macOS; Accepted]
+- [Promote a mining candidate to a draft role](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/promote-a-candidate.md): Turning a recommendation into a draft role, and the rules that refuse it. [Role Studio macOS; Accepted]
+- [Technical roles](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/technical-roles.md): Exploring imported technical roles and mapping them to access profiles. [Role Studio macOS; Accepted]
+- [Access findings (reconciliation)](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/access-findings.md): Intended versus observed access and recording how each finding is resolved. [Role Studio macOS; Accepted]
+- [Segregation of duties](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/segregation-of-duties.md): SoD rules and findings. [Role Studio macOS; Accepted]
+- [Responsibilities (governance register)](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/responsibilities.md): Naming accountable owners per domain, application and role, and mapping sign-ins to governance parties. [Role Studio macOS; Accepted]
+- [Approvals and publication readiness](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/approvals-and-publication.md): The gate path from request to publication, who may decide each gate and why typed approvals do not count. [Role Studio macOS; Accepted]
+- [Imports](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/imports.md): Bringing HR, access and SAP extracts into a project, and what a re-import changes. [Role Studio macOS; Accepted]
+- [Design Workbook (offline review and bulk edit)](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/design-workbook.md): Downloading the role design as an Excel workbook, editing it offline and applying it again. [Role Studio macOS; Accepted]
+- [Data quality](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/data-quality.md): Reviewing validation issues and quarantined rows, with the meaning of every rule code. [Role Studio macOS; Accepted]
+- [Reports and publishing](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/reports-and-publishing.md): Generating Excel reports and the IGA package, verifying evidence, downloading and publishing. [Role Studio macOS; Accepted]
+- [Reports for you](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/reports-for-you.md): The reports you may download: those addressed to you and shared reports for your access role. [Role Studio macOS; Accepted]
+- [Audit trail](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/audit-trail.md): The append-only, hash-chained record of events, decisions and design changes, and how to search it. [Role Studio macOS; Accepted]
+- [Project and members](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/project-and-members.md): Opening, creating and archiving projects, managing members and moving the evaluation date. [Role Studio macOS; Accepted]
+- [My access](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/my-access.md): Your identity, access roles, governance party and permissions, with the reason for each. [Role Studio macOS; Accepted]
+- [Notifications](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/notifications.md): Assignments, decisions and changes in the open project that concern you. [Role Studio macOS; Accepted]
+- [RBAC mapping](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/rbac-mapping.md): The read-only role to profile to entitlement mapping, with governance stage and implementation evidence. [Role Studio macOS; Accepted]
+- [Worked example: a joiner and a mover in a manufacturing company](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/example-joiner-and-mover.md): End-to-end example from HR and SAP extracts to an approved role model, using synthetic data. [Role Studio macOS; Accepted]
+
+## Integration guide
+
+- [Import file formats](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/05-integration-guide/import-file-formats.md): The source categories Role Studio recognises in CSV and Excel extracts, with their required fields. [Role Studio macOS; Accepted]
+- [SAP role extracts](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/05-integration-guide/sap-role-extracts.md): Preparing SAP role and user extracts (AGR and USR tables) and importing them with a system id. [Role Studio macOS; Accepted]
+- [HR extracts](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/05-integration-guide/hr-extracts.md): Preparing workforce extracts in the SuccessFactors-style structure Role Studio expects. [Role Studio macOS; Accepted]
+- [Matching accounts to people](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/05-integration-guide/account-correlation.md): How accounts in application extracts are linked to people, and how to improve the match. [Role Studio macOS; Accepted]
+- [Vendor-neutral IGA package](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/05-integration-guide/iga-package.md): The vendor-neutral IGA package: what it contains and how implementers use it. [Role Studio macOS; Accepted]
+- [Prepare HR and access data for a Mac project](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/05-integration-guide/macos-data-preparation.md): The minimum HR and access extracts a role engineering project needs, the key that links them, the values Role Studio interprets, and a checklist for the people who produce the extracts. [Role Studio macOS; Accepted]
+- [Import field reference](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/05-integration-guide/macos-import-field-reference.md): File types, encodings, dates and size limits Role Studio reads, the checks on every row, the messages a file can produce, and the fields of the HR catalogue and access categories. [Role Studio macOS; Accepted]
+
+## Administration
+
+- [Access roles and permissions](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/06-administration/access-roles.md): The access roles of Role Studio and what each may do, generated from the product's policy. [Role Studio macOS; Accepted]
+- [Data folder and backup on a Mac](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/06-administration/macos-data-folder-and-backup.md): Where Role Studio keeps data on a Mac, how to back it up and restore it, and how to delete it. [Role Studio macOS; Accepted]
+
+## Security and privacy
+
+- [Security and privacy on a Mac](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/07-security-and-privacy/macos-security-and-privacy.md): What Role Studio protects on a Mac and what the Mac should have in place before real data is used. [Role Studio macOS; Accepted]
+- [Data handling and synthetic data](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/07-security-and-privacy/data-handling.md): How workforce and access data moves through Role Studio, what leaves it, and how it is removed. [Role Studio macOS; Accepted]
+- [Security and compliance control mapping for Role Studio macOS 1.4.0](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/07-security-and-privacy/macos-control-mapping.md): Which ISO/IEC 27001:2022 Annex A controls Role Studio macOS 1.4.0 supports, what remains your responsibility, and how they relate to the GDPR, NIS2 and NIST CSF 2.0. [Role Studio macOS; Accepted]
+
+## Operations and troubleshooting
+
+- [Start-up and service messages on a Mac](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/08-operations-and-troubleshooting/macos-start-up-messages.md): Every message Role Studio shows when it cannot start or its local service stops, with what to do. [Role Studio macOS; Accepted]
+- [Log file and support information on a Mac](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/08-operations-and-troubleshooting/macos-log-file.md): Finding the log file, what it contains and what to send to your IAM team. [Role Studio macOS; Accepted]
+- [Common errors in the application](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/08-operations-and-troubleshooting/common-errors.md): How to read Role Studio's messages, and the messages you are most likely to meet with what to do. [Role Studio macOS; Accepted]
+- [Performance guidance](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/08-operations-and-troubleshooting/performance.md): The data volumes Role Studio has been measured with, and how to keep large projects manageable. [Role Studio macOS; Accepted]
+
+## Technical reference
+
+- [Menus and keyboard shortcuts on a Mac](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/09-technical-reference/macos-menus-and-shortcuts.md): Every menu command and keyboard shortcut of the macOS edition. [Role Studio macOS; Accepted]
+- [Navigation map](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/09-technical-reference/navigation-map.md): Every page of Role Studio, where it sits in the navigation and the permission it needs. [Role Studio macOS; Accepted]
+- [Data model](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/09-technical-reference/data-model.md): The access model, people and eligibility, role versions and governance that Role Studio works with. [Role Studio macOS; Accepted]
+- [Configuration reference](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/09-technical-reference/workspace-configuration.md): What can be configured in Role Studio macOS, in the application and by IT administrators. [Role Studio macOS; Accepted]
+- [Role mining methods and their limits](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/09-technical-reference/algorithms-and-limitations.md): How role mining, access comparison and simulation behave, and what limits their results. [Role Studio macOS; Accepted]
+- [Design Workbook sheets](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/09-technical-reference/design-workbook-sheets.md): The editable sheets of the Design Workbook, column by column, with the columns that must be filled and what to enter. [Role Studio macOS; Accepted]
+
+## Release documentation
+
+- [Role Studio macOS 1.4.0 release notes](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/10-release-documentation/macos-1-4-0-release-notes.md): What is new in Role Studio macOS 1.4.0 and its known limitations. [Role Studio macOS; Accepted]
+- [Version compatibility](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/10-release-documentation/compatibility.md): Supported macOS versions and hardware, and how projects from earlier versions are treated. [Role Studio macOS; Accepted]
+- [Known limitations](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/10-release-documentation/known-limitations.md): What Role Studio macOS 1.4.0 does not do, or does only within limits, and what to do instead. [Role Studio macOS; Accepted]
+- [Upgrade guidance](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/10-release-documentation/upgrade-guidance.md): Which upgrade procedure to follow, and what to check before and after an upgrade. [Role Studio macOS; Accepted]
+
+## Optional
+
+- [All pages as plain text](https://github.com/IntentGate-app/role-studio-docs/blob/main/llms-full.txt): every published page in one file
+- [All pages as plain text, in sections](https://github.com/IntentGate-app/role-studio-docs/blob/main/llms-full/start-here.txt): the same text as llms-full.txt in 12 files of at most 100 KB, for assistants that cannot load the whole file. In the plain text a cross-reference names its target as [page <id>]; that page is txt/<id>.txt
+- [Start here](https://github.com/IntentGate-app/role-studio-docs/blob/main/llms-full/start-here.txt): 4 pages, IntentGate Role Studio documentation to Documentation contents for Role Studio macOS
+- [Product overview](https://github.com/IntentGate-app/role-studio-docs/blob/main/llms-full/01-product-overview.txt): 8 pages, What Role Studio is to Deliverables of Role Studio on a Mac
+- [Installation and deployment](https://github.com/IntentGate-app/role-studio-docs/blob/main/llms-full/02-installation-and-deployment.txt): 2 pages, Install Role Studio on a Mac to Upgrade Role Studio on a Mac
+- [Getting started](https://github.com/IntentGate-app/role-studio-docs/blob/main/llms-full/03-getting-started.txt): 7 pages, First start on a Mac to Run a role engineering pilot on a Mac
+- [User manual (1 of 2)](https://github.com/IntentGate-app/role-studio-docs/blob/main/llms-full/04-user-manual-1.txt): 13 pages, My Work to Segregation of duties
+- [User manual (2 of 2)](https://github.com/IntentGate-app/role-studio-docs/blob/main/llms-full/04-user-manual-2.txt): 13 pages, Responsibilities (governance register) to Worked example: a joiner and a mover in a manufacturing company
+- [Integration guide](https://github.com/IntentGate-app/role-studio-docs/blob/main/llms-full/05-integration-guide.txt): 7 pages, Import file formats to Import field reference
+- [Administration](https://github.com/IntentGate-app/role-studio-docs/blob/main/llms-full/06-administration.txt): 2 pages, Access roles and permissions to Data folder and backup on a Mac
+- [Security and privacy](https://github.com/IntentGate-app/role-studio-docs/blob/main/llms-full/07-security-and-privacy.txt): 3 pages, Security and privacy on a Mac to Security and compliance control mapping for Role Studio macOS 1.4.0
+- [Operations and troubleshooting](https://github.com/IntentGate-app/role-studio-docs/blob/main/llms-full/08-operations-and-troubleshooting.txt): 4 pages, Start-up and service messages on a Mac to Performance guidance
+- [Technical reference](https://github.com/IntentGate-app/role-studio-docs/blob/main/llms-full/09-technical-reference.txt): 6 pages, Menus and keyboard shortcuts on a Mac to Design Workbook sheets
+- [Release documentation](https://github.com/IntentGate-app/role-studio-docs/blob/main/llms-full/10-release-documentation.txt): 4 pages, Role Studio macOS 1.4.0 release notes to Upgrade guidance
+- [Machine-readable index](https://github.com/IntentGate-app/role-studio-docs/blob/main/docs-index.json): page ids, URLs, editions, statuses and navigation paths

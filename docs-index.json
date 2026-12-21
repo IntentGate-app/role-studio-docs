@@ -1,0 +1,2931 @@
+{
+ "schema": "rs-docs-index/1",
+ "review_build": false,
+ "base_url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/",
+ "editions": [
+  "macos"
+ ],
+ "pages": [
+  {
+   "id": "rs.index",
+   "title": "IntentGate Role Studio documentation",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/index.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/index.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.index.txt",
+   "part": "hub",
+   "part_title": "Start here",
+   "navigation_path": [
+    "Start here",
+    "IntentGate Role Studio documentation"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "Start page: what Role Studio is, the two editions and where to begin.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.macos",
+   "title": "Role Studio macOS",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/macos.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/macos.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.macos.txt",
+   "part": "hub",
+   "part_title": "Start here",
+   "navigation_path": [
+    "Start here",
+    "Role Studio macOS"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "1.4.0",
+   "summary": "Start page for the macOS desktop edition, with the pages in reading order.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.start-here",
+   "title": "Start here: Role Studio macOS from installation to deliverables",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/start-here-macos.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/start-here-macos.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.start-here.txt",
+   "part": "hub",
+   "part_title": "Start here",
+   "navigation_path": [
+    "Start here",
+    "Start here: Role Studio macOS from installation to deliverables"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "1.4.0",
+   "summary": "The shortest route through the macOS documentation for a pilot or a first engagement, from installation to deliverables, backup, troubleshooting and limitations.",
+   "topics": [
+    "start",
+    "pilot",
+    "install",
+    "first start",
+    "import",
+    "role mining",
+    "deliverables",
+    "backup",
+    "troubleshooting",
+    "limitations"
+   ],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.contents-macos",
+   "title": "Documentation contents for Role Studio macOS",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/contents-macos.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/contents-macos.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.contents-macos.txt",
+   "part": "hub",
+   "part_title": "Start here",
+   "navigation_path": [
+    "Start here",
+    "Documentation contents for Role Studio macOS"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "1.4.0",
+   "summary": "Every page of the Role Studio macOS documentation, by part, with its stable page id and a one-line summary.",
+   "topics": [
+    "contents",
+    "index",
+    "navigation",
+    "page ids"
+   ],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.01.what-is-role-studio",
+   "title": "What Role Studio is",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/01-product-overview/what-is-role-studio.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/01-product-overview/what-is-role-studio.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.01.what-is-role-studio.txt",
+   "part": "01-product-overview",
+   "part_title": "Product overview",
+   "navigation_path": [
+    "Product overview",
+    "What Role Studio is"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "The problems Role Studio addresses, its four capabilities and how the work flows from data to approved roles.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.01.architecture",
+   "title": "Architecture and supported environments",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/01-product-overview/architecture.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/01-product-overview/architecture.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.01.architecture.txt",
+   "part": "01-product-overview",
+   "part_title": "Product overview",
+   "navigation_path": [
+    "Product overview",
+    "Architecture and supported environments"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "How each edition is built and where it runs, with the requirements of Role Studio macOS.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.01.glossary",
+   "title": "Glossary",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/01-product-overview/glossary.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/01-product-overview/glossary.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.01.glossary.txt",
+   "part": "01-product-overview",
+   "part_title": "Product overview",
+   "navigation_path": [
+    "Product overview",
+    "Glossary"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "The terms Role Studio uses, defined once for both editions.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.01.purpose-value-and-lifecycle",
+   "title": "Purpose, value and operating lifecycle",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/01-product-overview/purpose-value-and-lifecycle.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/01-product-overview/purpose-value-and-lifecycle.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.01.purpose-value-and-lifecycle.txt",
+   "part": "01-product-overview",
+   "part_title": "Product overview",
+   "navigation_path": [
+    "Product overview",
+    "Purpose, value and operating lifecycle"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "What Role Studio is for: the problems it addresses, the work it supports and the recurring cycle it fits into.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.01.audiences-and-edition-choice",
+   "title": "Who Role Studio is for and which edition to choose",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/01-product-overview/audiences-and-edition-choice.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/01-product-overview/audiences-and-edition-choice.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.01.audiences-and-edition-choice.txt",
+   "part": "01-product-overview",
+   "part_title": "Product overview",
+   "navigation_path": [
+    "Product overview",
+    "Who Role Studio is for and which edition to choose"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "The intended audience and suitability of each edition, its business benefits, what it does and does not do, its limits and when to choose each edition.",
+   "topics": [
+    "audience",
+    "suitability",
+    "benefits",
+    "editions",
+    "choose an edition",
+    "limitations"
+   ],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.01.consultant-use-cases",
+   "title": "Practical use cases for IAM consultants",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/01-product-overview/consultant-use-cases.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/01-product-overview/consultant-use-cases.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.01.consultant-use-cases.txt",
+   "part": "01-product-overview",
+   "part_title": "Product overview",
+   "navigation_path": [
+    "Product overview",
+    "Practical use cases for IAM consultants"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "1.4.0",
+   "summary": "How an IAM consultant uses Role Studio macOS on a customer engagement, with each use case mapped to the function and page that does it.",
+   "topics": [
+    "use cases",
+    "consultant",
+    "engagement",
+    "deliverables"
+   ],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.01.macos-capabilities",
+   "title": "What Role Studio macOS can do",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/01-product-overview/macos-capabilities.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/01-product-overview/macos-capabilities.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.01.macos-capabilities.txt",
+   "part": "01-product-overview",
+   "part_title": "Product overview",
+   "navigation_path": [
+    "Product overview",
+    "What Role Studio macOS can do"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "1.4.0",
+   "summary": "Every function of Role Studio macOS 1.4.0, grouped by area, with the page that describes it and its status.",
+   "topics": [
+    "capabilities",
+    "functions",
+    "supported functionality",
+    "what the Mac edition does"
+   ],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.01.macos-deliverables",
+   "title": "Deliverables of Role Studio on a Mac",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/01-product-overview/macos-deliverables.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/01-product-overview/macos-deliverables.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.01.macos-deliverables.txt",
+   "part": "01-product-overview",
+   "part_title": "Product overview",
+   "navigation_path": [
+    "Product overview",
+    "Deliverables of Role Studio on a Mac"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "1.4.0",
+   "summary": "Every file Role Studio macOS produces for a role engineering engagement, what each contains, who it is for, and how to export and publish it safely.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.02.macos-installation",
+   "title": "Install Role Studio on a Mac",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/02-installation-and-deployment/macos-installation.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/02-installation-and-deployment/macos-installation.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.02.macos-installation.txt",
+   "part": "02-installation-and-deployment",
+   "part_title": "Installation and deployment",
+   "navigation_path": [
+    "Installation and deployment",
+    "Install Role Studio on a Mac"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "1.4.0",
+   "summary": "System requirements, installing from the disk image, the first start and removing the app.",
+   "topics": [
+    "install",
+    "dmg",
+    "requirements"
+   ],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.02.macos-upgrade",
+   "title": "Upgrade Role Studio on a Mac",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/02-installation-and-deployment/macos-upgrade.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/02-installation-and-deployment/macos-upgrade.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.02.macos-upgrade.txt",
+   "part": "02-installation-and-deployment",
+   "part_title": "Installation and deployment",
+   "navigation_path": [
+    "Installation and deployment",
+    "Upgrade Role Studio on a Mac"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "1.4.0",
+   "summary": "Replacing the application with a newer release while keeping all projects, and going back.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.03.first-start-macos",
+   "title": "First start on a Mac",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/03-getting-started/first-start-macos.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/03-getting-started/first-start-macos.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.03.first-start-macos.txt",
+   "part": "03-getting-started",
+   "part_title": "Getting started",
+   "navigation_path": [
+    "Getting started",
+    "First start on a Mac"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "1.4.0",
+   "summary": "What you see the first time Role Studio opens, the local operator sign-in and how to stop the app.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.03.demonstration-data",
+   "title": "Try Role Studio with demonstration data",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/03-getting-started/demonstration-data.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/03-getting-started/demonstration-data.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.03.demonstration-data.txt",
+   "part": "03-getting-started",
+   "part_title": "Getting started",
+   "navigation_path": [
+    "Getting started",
+    "Try Role Studio with demonstration data"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "1.4.0",
+   "summary": "Loading the fictional Northwind Appliances company to learn the product without real data.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.03.create-a-project",
+   "title": "Create a project",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/03-getting-started/create-a-project.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/03-getting-started/create-a-project.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.03.create-a-project.txt",
+   "part": "03-getting-started",
+   "part_title": "Getting started",
+   "navigation_path": [
+    "Getting started",
+    "Create a project"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "Projects, their isolation, and how to create and open one.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.03.import-your-first-data",
+   "title": "Import your first HR and access data",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/03-getting-started/import-your-first-data.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/03-getting-started/import-your-first-data.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.03.import-your-first-data.txt",
+   "part": "03-getting-started",
+   "part_title": "Getting started",
+   "navigation_path": [
+    "Getting started",
+    "Import your first HR and access data"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "The order in which to import extracts, how to check a file before importing it and what happens to rows that cannot be trusted.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.03.first-role-analysis",
+   "title": "Run your first role analysis",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/03-getting-started/first-role-analysis.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/03-getting-started/first-role-analysis.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.03.first-role-analysis.txt",
+   "part": "03-getting-started",
+   "part_title": "Getting started",
+   "navigation_path": [
+    "Getting started",
+    "Run your first role analysis"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "Using role mining on imported access and reading the first candidates and outliers.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.03.understanding-the-dashboard",
+   "title": "Understand the dashboard",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/03-getting-started/understanding-the-dashboard.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/03-getting-started/understanding-the-dashboard.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.03.understanding-the-dashboard.txt",
+   "part": "03-getting-started",
+   "part_title": "Getting started",
+   "navigation_path": [
+    "Getting started",
+    "Understand the dashboard"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "How the dashboard reports progress on the four capabilities and what blocks production publication.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.03.macos-pilot-guide",
+   "title": "Run a role engineering pilot on a Mac",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/03-getting-started/macos-pilot-guide.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/03-getting-started/macos-pilot-guide.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.03.macos-pilot-guide.txt",
+   "part": "03-getting-started",
+   "part_title": "Getting started",
+   "navigation_path": [
+    "Getting started",
+    "Run a role engineering pilot on a Mac"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "1.4.0",
+   "summary": "The complete course of a role engineering pilot with Role Studio macOS, from the first start to the deletion of the data at the end, with what the pilot can and cannot deliver on one Mac.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.04.my-work",
+   "title": "My Work",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/my-work.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/my-work.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.04.my-work.txt",
+   "part": "04-user-manual",
+   "part_title": "User manual",
+   "navigation_path": [
+    "User manual",
+    "My Work"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "Your outstanding decisions, validations and assignments.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.04.dashboard",
+   "title": "Dashboard",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/dashboard.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/dashboard.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.04.dashboard.txt",
+   "part": "04-user-manual",
+   "part_title": "User manual",
+   "navigation_path": [
+    "User manual",
+    "Dashboard"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "Screen reference for the dashboard.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.04.business-roles",
+   "title": "Business roles",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/business-roles.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/business-roles.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.04.business-roles.txt",
+   "part": "04-user-manual",
+   "part_title": "User manual",
+   "navigation_path": [
+    "User manual",
+    "Business roles"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "The business role catalogue: browsing, filtering and creating draft roles.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.04.role-detail",
+   "title": "Role page: definition, versions and gate decisions",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/role-detail.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/role-detail.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.04.role-detail.txt",
+   "part": "04-user-manual",
+   "part_title": "User manual",
+   "navigation_path": [
+    "User manual",
+    "Role page: definition, versions and gate decisions"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "Editing a role, creating a new version and recording gate decisions.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.04.access-profiles",
+   "title": "Access profiles",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/access-profiles.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/access-profiles.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.04.access-profiles.txt",
+   "part": "04-user-manual",
+   "part_title": "User manual",
+   "navigation_path": [
+    "User manual",
+    "Access profiles"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "Bundling the entitlements of one application into a profile.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.04.eligibility",
+   "title": "Eligibility",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/eligibility.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/eligibility.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.04.eligibility.txt",
+   "part": "04-user-manual",
+   "part_title": "User manual",
+   "navigation_path": [
+    "User manual",
+    "Eligibility"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "The eligibility matrix and eligibility rules.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.04.birthright-access",
+   "title": "Birthright access",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/birthright-access.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/birthright-access.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.04.birthright-access.txt",
+   "part": "04-user-manual",
+   "part_title": "User manual",
+   "navigation_path": [
+    "User manual",
+    "Birthright access"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "How tier 1 and tier 2 birthright roles are granted automatically through eligibility rules.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.04.lifecycle-simulation",
+   "title": "Lifecycle simulation (joiner, mover, leaver)",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/lifecycle-simulation.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/lifecycle-simulation.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.04.lifecycle-simulation.txt",
+   "part": "04-user-manual",
+   "part_title": "User manual",
+   "navigation_path": [
+    "User manual",
+    "Lifecycle simulation (joiner, mover, leaver)"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "Simulating role assignments for joiner, mover, leaver, rejoiner, legal-entity change and role retirement.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.04.role-mining",
+   "title": "Role mining",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/role-mining.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/role-mining.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.04.role-mining.txt",
+   "part": "04-user-manual",
+   "part_title": "User manual",
+   "navigation_path": [
+    "User manual",
+    "Role mining"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "Screen reference for role mining: candidates, outliers, sensitive access and limitations.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.04.promote-a-candidate",
+   "title": "Promote a mining candidate to a draft role",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/promote-a-candidate.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/promote-a-candidate.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.04.promote-a-candidate.txt",
+   "part": "04-user-manual",
+   "part_title": "User manual",
+   "navigation_path": [
+    "User manual",
+    "Promote a mining candidate to a draft role"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "Turning a recommendation into a draft role, and the rules that refuse it.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.04.technical-roles",
+   "title": "Technical roles",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/technical-roles.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/technical-roles.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.04.technical-roles.txt",
+   "part": "04-user-manual",
+   "part_title": "User manual",
+   "navigation_path": [
+    "User manual",
+    "Technical roles"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "Exploring imported technical roles and mapping them to access profiles.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.04.access-findings",
+   "title": "Access findings (reconciliation)",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/access-findings.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/access-findings.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.04.access-findings.txt",
+   "part": "04-user-manual",
+   "part_title": "User manual",
+   "navigation_path": [
+    "User manual",
+    "Access findings (reconciliation)"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "Intended versus observed access and recording how each finding is resolved.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.04.segregation-of-duties",
+   "title": "Segregation of duties",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/segregation-of-duties.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/segregation-of-duties.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.04.segregation-of-duties.txt",
+   "part": "04-user-manual",
+   "part_title": "User manual",
+   "navigation_path": [
+    "User manual",
+    "Segregation of duties"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "SoD rules and findings.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.04.responsibilities",
+   "title": "Responsibilities (governance register)",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/responsibilities.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/responsibilities.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.04.responsibilities.txt",
+   "part": "04-user-manual",
+   "part_title": "User manual",
+   "navigation_path": [
+    "User manual",
+    "Responsibilities (governance register)"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "Naming accountable owners per domain, application and role, and mapping sign-ins to governance parties.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.04.approvals-and-publication",
+   "title": "Approvals and publication readiness",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/approvals-and-publication.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/approvals-and-publication.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.04.approvals-and-publication.txt",
+   "part": "04-user-manual",
+   "part_title": "User manual",
+   "navigation_path": [
+    "User manual",
+    "Approvals and publication readiness"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "The gate path from request to publication, who may decide each gate and why typed approvals do not count.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.04.imports",
+   "title": "Imports",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/imports.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/imports.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.04.imports.txt",
+   "part": "04-user-manual",
+   "part_title": "User manual",
+   "navigation_path": [
+    "User manual",
+    "Imports"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "Bringing HR, access and SAP extracts into a project, and what a re-import changes.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.04.design-workbook",
+   "title": "Design Workbook (offline review and bulk edit)",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/design-workbook.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/design-workbook.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.04.design-workbook.txt",
+   "part": "04-user-manual",
+   "part_title": "User manual",
+   "navigation_path": [
+    "User manual",
+    "Design Workbook (offline review and bulk edit)"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "Downloading the role design as an Excel workbook, editing it offline and applying it again.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.04.data-quality",
+   "title": "Data quality",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/data-quality.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/data-quality.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.04.data-quality.txt",
+   "part": "04-user-manual",
+   "part_title": "User manual",
+   "navigation_path": [
+    "User manual",
+    "Data quality"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "Reviewing validation issues and quarantined rows, with the meaning of every rule code.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.04.reports-and-publishing",
+   "title": "Reports and publishing",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/reports-and-publishing.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/reports-and-publishing.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.04.reports-and-publishing.txt",
+   "part": "04-user-manual",
+   "part_title": "User manual",
+   "navigation_path": [
+    "User manual",
+    "Reports and publishing"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "Generating Excel reports and the IGA package, verifying evidence, downloading and publishing.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.04.reports-for-you",
+   "title": "Reports for you",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/reports-for-you.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/reports-for-you.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.04.reports-for-you.txt",
+   "part": "04-user-manual",
+   "part_title": "User manual",
+   "navigation_path": [
+    "User manual",
+    "Reports for you"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "The reports you may download: those addressed to you and shared reports for your access role.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.04.audit-trail",
+   "title": "Audit trail",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/audit-trail.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/audit-trail.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.04.audit-trail.txt",
+   "part": "04-user-manual",
+   "part_title": "User manual",
+   "navigation_path": [
+    "User manual",
+    "Audit trail"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "The append-only, hash-chained record of events, decisions and design changes, and how to search it.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.04.project-and-members",
+   "title": "Project and members",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/project-and-members.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/project-and-members.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.04.project-and-members.txt",
+   "part": "04-user-manual",
+   "part_title": "User manual",
+   "navigation_path": [
+    "User manual",
+    "Project and members"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "Opening, creating and archiving projects, managing members and moving the evaluation date.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.04.my-access",
+   "title": "My access",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/my-access.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/my-access.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.04.my-access.txt",
+   "part": "04-user-manual",
+   "part_title": "User manual",
+   "navigation_path": [
+    "User manual",
+    "My access"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "Your identity, access roles, governance party and permissions, with the reason for each.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.04.notifications",
+   "title": "Notifications",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/notifications.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/notifications.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.04.notifications.txt",
+   "part": "04-user-manual",
+   "part_title": "User manual",
+   "navigation_path": [
+    "User manual",
+    "Notifications"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "Assignments, decisions and changes in the open project that concern you.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.04.rbac-mapping",
+   "title": "RBAC mapping",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/rbac-mapping.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/rbac-mapping.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.04.rbac-mapping.txt",
+   "part": "04-user-manual",
+   "part_title": "User manual",
+   "navigation_path": [
+    "User manual",
+    "RBAC mapping"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "The read-only role to profile to entitlement mapping, with governance stage and implementation evidence.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.04.example-joiner-and-mover",
+   "title": "Worked example: a joiner and a mover in a manufacturing company",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/example-joiner-and-mover.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/example-joiner-and-mover.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.04.example-joiner-and-mover.txt",
+   "part": "04-user-manual",
+   "part_title": "User manual",
+   "navigation_path": [
+    "User manual",
+    "Worked example: a joiner and a mover in a manufacturing company"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "End-to-end example from HR and SAP extracts to an approved role model, using synthetic data.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.05.import-file-formats",
+   "title": "Import file formats",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/05-integration-guide/import-file-formats.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/05-integration-guide/import-file-formats.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.05.import-file-formats.txt",
+   "part": "05-integration-guide",
+   "part_title": "Integration guide",
+   "navigation_path": [
+    "Integration guide",
+    "Import file formats"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "The source categories Role Studio recognises in CSV and Excel extracts, with their required fields.",
+   "topics": [
+    "csv",
+    "xlsx",
+    "schema",
+    "columns",
+    "mapping"
+   ],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.05.sap-role-extracts",
+   "title": "SAP role extracts",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/05-integration-guide/sap-role-extracts.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/05-integration-guide/sap-role-extracts.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.05.sap-role-extracts.txt",
+   "part": "05-integration-guide",
+   "part_title": "Integration guide",
+   "navigation_path": [
+    "Integration guide",
+    "SAP role extracts"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "Preparing SAP role and user extracts (AGR and USR tables) and importing them with a system id.",
+   "topics": [
+    "sap",
+    "agr_users",
+    "agr_define",
+    "usr02"
+   ],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.05.hr-extracts",
+   "title": "HR extracts",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/05-integration-guide/hr-extracts.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/05-integration-guide/hr-extracts.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.05.hr-extracts.txt",
+   "part": "05-integration-guide",
+   "part_title": "Integration guide",
+   "navigation_path": [
+    "Integration guide",
+    "HR extracts"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "Preparing workforce extracts in the SuccessFactors-style structure Role Studio expects.",
+   "topics": [
+    "hr",
+    "successfactors",
+    "empjob",
+    "job function"
+   ],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.05.account-correlation",
+   "title": "Matching accounts to people",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/05-integration-guide/account-correlation.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/05-integration-guide/account-correlation.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.05.account-correlation.txt",
+   "part": "05-integration-guide",
+   "part_title": "Integration guide",
+   "navigation_path": [
+    "Integration guide",
+    "Matching accounts to people"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "How accounts in application extracts are linked to people, and how to improve the match.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.05.iga-package",
+   "title": "Vendor-neutral IGA package",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/05-integration-guide/iga-package.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/05-integration-guide/iga-package.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.05.iga-package.txt",
+   "part": "05-integration-guide",
+   "part_title": "Integration guide",
+   "navigation_path": [
+    "Integration guide",
+    "Vendor-neutral IGA package"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "The vendor-neutral IGA package: what it contains and how implementers use it.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.05.macos-data-preparation",
+   "title": "Prepare HR and access data for a Mac project",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/05-integration-guide/macos-data-preparation.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/05-integration-guide/macos-data-preparation.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.05.macos-data-preparation.txt",
+   "part": "05-integration-guide",
+   "part_title": "Integration guide",
+   "navigation_path": [
+    "Integration guide",
+    "Prepare HR and access data for a Mac project"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "1.4.0",
+   "summary": "The minimum HR and access extracts a role engineering project needs, the key that links them, the values Role Studio interprets, and a checklist for the people who produce the extracts.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.05.macos-import-field-reference",
+   "title": "Import field reference",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/05-integration-guide/macos-import-field-reference.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/05-integration-guide/macos-import-field-reference.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.05.macos-import-field-reference.txt",
+   "part": "05-integration-guide",
+   "part_title": "Integration guide",
+   "navigation_path": [
+    "Integration guide",
+    "Import field reference"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "1.4.0",
+   "summary": "File types, encodings, dates and size limits Role Studio reads, the checks on every row, the messages a file can produce, and the fields of the HR catalogue and access categories.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.06.access-roles",
+   "title": "Access roles and permissions",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/06-administration/access-roles.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/06-administration/access-roles.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.06.access-roles.txt",
+   "part": "06-administration",
+   "part_title": "Administration",
+   "navigation_path": [
+    "Administration",
+    "Access roles and permissions"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "The access roles of Role Studio and what each may do, generated from the product's policy.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.06.macos-data-folder-and-backup",
+   "title": "Data folder and backup on a Mac",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/06-administration/macos-data-folder-and-backup.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/06-administration/macos-data-folder-and-backup.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.06.macos-data-folder-and-backup.txt",
+   "part": "06-administration",
+   "part_title": "Administration",
+   "navigation_path": [
+    "Administration",
+    "Data folder and backup on a Mac"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "1.4.0",
+   "summary": "Where Role Studio keeps data on a Mac, how to back it up and restore it, and how to delete it.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.07.macos-security-and-privacy",
+   "title": "Security and privacy on a Mac",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/07-security-and-privacy/macos-security-and-privacy.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/07-security-and-privacy/macos-security-and-privacy.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.07.macos-security-and-privacy.txt",
+   "part": "07-security-and-privacy",
+   "part_title": "Security and privacy",
+   "navigation_path": [
+    "Security and privacy",
+    "Security and privacy on a Mac"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "1.4.0",
+   "summary": "What Role Studio protects on a Mac and what the Mac should have in place before real data is used.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.07.data-handling",
+   "title": "Data handling and synthetic data",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/07-security-and-privacy/data-handling.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/07-security-and-privacy/data-handling.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.07.data-handling.txt",
+   "part": "07-security-and-privacy",
+   "part_title": "Security and privacy",
+   "navigation_path": [
+    "Security and privacy",
+    "Data handling and synthetic data"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "How workforce and access data moves through Role Studio, what leaves it, and how it is removed.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.07.macos-control-mapping",
+   "title": "Security and compliance control mapping for Role Studio macOS 1.4.0",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/07-security-and-privacy/macos-control-mapping.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/07-security-and-privacy/macos-control-mapping.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.07.macos-control-mapping.txt",
+   "part": "07-security-and-privacy",
+   "part_title": "Security and privacy",
+   "navigation_path": [
+    "Security and privacy",
+    "Security and compliance control mapping for Role Studio macOS 1.4.0"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "1.4.0",
+   "summary": "Which ISO/IEC 27001:2022 Annex A controls Role Studio macOS 1.4.0 supports, what remains your responsibility, and how they relate to the GDPR, NIS2 and NIST CSF 2.0.",
+   "topics": [
+    "security",
+    "controls",
+    "Annex A",
+    "GDPR",
+    "NIS2",
+    "NIST CSF",
+    "responsibility",
+    "compliance mapping"
+   ],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.08.macos-start-up-messages",
+   "title": "Start-up and service messages on a Mac",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/08-operations-and-troubleshooting/macos-start-up-messages.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/08-operations-and-troubleshooting/macos-start-up-messages.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.08.macos-start-up-messages.txt",
+   "part": "08-operations-and-troubleshooting",
+   "part_title": "Operations and troubleshooting",
+   "navigation_path": [
+    "Operations and troubleshooting",
+    "Start-up and service messages on a Mac"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "1.4.0",
+   "summary": "Every message Role Studio shows when it cannot start or its local service stops, with what to do.",
+   "topics": [
+    "error",
+    "cannot start",
+    "already running",
+    "port",
+    "synchronised folder"
+   ],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.08.macos-log-file",
+   "title": "Log file and support information on a Mac",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/08-operations-and-troubleshooting/macos-log-file.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/08-operations-and-troubleshooting/macos-log-file.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.08.macos-log-file.txt",
+   "part": "08-operations-and-troubleshooting",
+   "part_title": "Operations and troubleshooting",
+   "navigation_path": [
+    "Operations and troubleshooting",
+    "Log file and support information on a Mac"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "1.4.0",
+   "summary": "Finding the log file, what it contains and what to send to your IAM team.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.08.common-errors",
+   "title": "Common errors in the application",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/08-operations-and-troubleshooting/common-errors.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/08-operations-and-troubleshooting/common-errors.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.08.common-errors.txt",
+   "part": "08-operations-and-troubleshooting",
+   "part_title": "Operations and troubleshooting",
+   "navigation_path": [
+    "Operations and troubleshooting",
+    "Common errors in the application"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "How to read Role Studio's messages, and the messages you are most likely to meet with what to do.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.08.performance",
+   "title": "Performance guidance",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/08-operations-and-troubleshooting/performance.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/08-operations-and-troubleshooting/performance.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.08.performance.txt",
+   "part": "08-operations-and-troubleshooting",
+   "part_title": "Operations and troubleshooting",
+   "navigation_path": [
+    "Operations and troubleshooting",
+    "Performance guidance"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "The data volumes Role Studio has been measured with, and how to keep large projects manageable.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.09.macos-menus-and-shortcuts",
+   "title": "Menus and keyboard shortcuts on a Mac",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/09-technical-reference/macos-menus-and-shortcuts.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/09-technical-reference/macos-menus-and-shortcuts.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.09.macos-menus-and-shortcuts.txt",
+   "part": "09-technical-reference",
+   "part_title": "Technical reference",
+   "navigation_path": [
+    "Technical reference",
+    "Menus and keyboard shortcuts on a Mac"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "1.4.0",
+   "summary": "Every menu command and keyboard shortcut of the macOS edition.",
+   "topics": [
+    "keyboard",
+    "shortcuts",
+    "menu",
+    "go menu"
+   ],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.09.navigation-map",
+   "title": "Navigation map",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/09-technical-reference/navigation-map.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/09-technical-reference/navigation-map.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.09.navigation-map.txt",
+   "part": "09-technical-reference",
+   "part_title": "Technical reference",
+   "navigation_path": [
+    "Technical reference",
+    "Navigation map"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "Every page of Role Studio, where it sits in the navigation and the permission it needs.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.09.data-model",
+   "title": "Data model",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/09-technical-reference/data-model.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/09-technical-reference/data-model.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.09.data-model.txt",
+   "part": "09-technical-reference",
+   "part_title": "Technical reference",
+   "navigation_path": [
+    "Technical reference",
+    "Data model"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "The access model, people and eligibility, role versions and governance that Role Studio works with.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.09.workspace-configuration",
+   "title": "Configuration reference",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/09-technical-reference/workspace-configuration.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/09-technical-reference/workspace-configuration.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.09.workspace-configuration.txt",
+   "part": "09-technical-reference",
+   "part_title": "Technical reference",
+   "navigation_path": [
+    "Technical reference",
+    "Configuration reference"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "What can be configured in Role Studio macOS, in the application and by IT administrators.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.09.algorithms-and-limitations",
+   "title": "Role mining methods and their limits",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/09-technical-reference/algorithms-and-limitations.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/09-technical-reference/algorithms-and-limitations.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.09.algorithms-and-limitations.txt",
+   "part": "09-technical-reference",
+   "part_title": "Technical reference",
+   "navigation_path": [
+    "Technical reference",
+    "Role mining methods and their limits"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "How role mining, access comparison and simulation behave, and what limits their results.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.09.design-workbook-sheets",
+   "title": "Design Workbook sheets",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/09-technical-reference/design-workbook-sheets.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/09-technical-reference/design-workbook-sheets.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.09.design-workbook-sheets.txt",
+   "part": "09-technical-reference",
+   "part_title": "Technical reference",
+   "navigation_path": [
+    "Technical reference",
+    "Design Workbook sheets"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "1.4.0",
+   "summary": "The editable sheets of the Design Workbook, column by column, with the columns that must be filled and what to enter.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.10.macos-1-4-0-release-notes",
+   "title": "Role Studio macOS 1.4.0 release notes",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/10-release-documentation/macos-1-4-0-release-notes.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/10-release-documentation/macos-1-4-0-release-notes.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.10.macos-1-4-0-release-notes.txt",
+   "part": "10-release-documentation",
+   "part_title": "Release documentation",
+   "navigation_path": [
+    "Release documentation",
+    "Role Studio macOS 1.4.0 release notes"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "1.4.0",
+   "summary": "What is new in Role Studio macOS 1.4.0 and its known limitations.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.10.compatibility",
+   "title": "Version compatibility",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/10-release-documentation/compatibility.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/10-release-documentation/compatibility.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.10.compatibility.txt",
+   "part": "10-release-documentation",
+   "part_title": "Release documentation",
+   "navigation_path": [
+    "Release documentation",
+    "Version compatibility"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "Supported macOS versions and hardware, and how projects from earlier versions are treated.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.10.known-limitations",
+   "title": "Known limitations",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/10-release-documentation/known-limitations.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/10-release-documentation/known-limitations.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.10.known-limitations.txt",
+   "part": "10-release-documentation",
+   "part_title": "Release documentation",
+   "navigation_path": [
+    "Release documentation",
+    "Known limitations"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "What Role Studio macOS 1.4.0 does not do, or does only within limits, and what to do instead.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  },
+  {
+   "id": "rs.10.upgrade-guidance",
+   "title": "Upgrade guidance",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/10-release-documentation/upgrade-guidance.md",
+   "markdown": "https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/10-release-documentation/upgrade-guidance.md",
+   "text": "https://github.com/IntentGate-app/role-studio-docs/blob/main/txt/rs.10.upgrade-guidance.txt",
+   "part": "10-release-documentation",
+   "part_title": "Release documentation",
+   "navigation_path": [
+    "Release documentation",
+    "Upgrade guidance"
+   ],
+   "edition": "macos",
+   "status": "accepted",
+   "acceptance": "accepted",
+   "publish": true,
+   "status_macos": "accepted",
+   "status_corporate": null,
+   "doc_state": "written",
+   "version": "macOS 1.4.0",
+   "summary": "Which upgrade procedure to follow, and what to check before and after an upgrade.",
+   "topics": [],
+   "reviews": {
+    "technical": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "editorial": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    },
+    "security": {
+     "reviewed": true,
+     "date": "2026-12-21"
+    }
+   }
+  }
+ ],
+ "full_text_sections": [
+  {
+   "title": "Start here",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/llms-full/start-here.txt",
+   "pages": [
+    "rs.index",
+    "rs.macos",
+    "rs.start-here",
+    "rs.contents-macos"
+   ]
+  },
+  {
+   "title": "Product overview",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/llms-full/01-product-overview.txt",
+   "pages": [
+    "rs.01.what-is-role-studio",
+    "rs.01.architecture",
+    "rs.01.glossary",
+    "rs.01.purpose-value-and-lifecycle",
+    "rs.01.audiences-and-edition-choice",
+    "rs.01.consultant-use-cases",
+    "rs.01.macos-capabilities",
+    "rs.01.macos-deliverables"
+   ]
+  },
+  {
+   "title": "Installation and deployment",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/llms-full/02-installation-and-deployment.txt",
+   "pages": [
+    "rs.02.macos-installation",
+    "rs.02.macos-upgrade"
+   ]
+  },
+  {
+   "title": "Getting started",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/llms-full/03-getting-started.txt",
+   "pages": [
+    "rs.03.first-start-macos",
+    "rs.03.demonstration-data",
+    "rs.03.create-a-project",
+    "rs.03.import-your-first-data",
+    "rs.03.first-role-analysis",
+    "rs.03.understanding-the-dashboard",
+    "rs.03.macos-pilot-guide"
+   ]
+  },
+  {
+   "title": "User manual (1 of 2)",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/llms-full/04-user-manual-1.txt",
+   "pages": [
+    "rs.04.my-work",
+    "rs.04.dashboard",
+    "rs.04.business-roles",
+    "rs.04.role-detail",
+    "rs.04.access-profiles",
+    "rs.04.eligibility",
+    "rs.04.birthright-access",
+    "rs.04.lifecycle-simulation",
+    "rs.04.role-mining",
+    "rs.04.promote-a-candidate",
+    "rs.04.technical-roles",
+    "rs.04.access-findings",
+    "rs.04.segregation-of-duties"
+   ]
+  },
+  {
+   "title": "User manual (2 of 2)",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/llms-full/04-user-manual-2.txt",
+   "pages": [
+    "rs.04.responsibilities",
+    "rs.04.approvals-and-publication",
+    "rs.04.imports",
+    "rs.04.design-workbook",
+    "rs.04.data-quality",
+    "rs.04.reports-and-publishing",
+    "rs.04.reports-for-you",
+    "rs.04.audit-trail",
+    "rs.04.project-and-members",
+    "rs.04.my-access",
+    "rs.04.notifications",
+    "rs.04.rbac-mapping",
+    "rs.04.example-joiner-and-mover"
+   ]
+  },
+  {
+   "title": "Integration guide",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/llms-full/05-integration-guide.txt",
+   "pages": [
+    "rs.05.import-file-formats",
+    "rs.05.sap-role-extracts",
+    "rs.05.hr-extracts",
+    "rs.05.account-correlation",
+    "rs.05.iga-package",
+    "rs.05.macos-data-preparation",
+    "rs.05.macos-import-field-reference"
+   ]
+  },
+  {
+   "title": "Administration",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/llms-full/06-administration.txt",
+   "pages": [
+    "rs.06.access-roles",
+    "rs.06.macos-data-folder-and-backup"
+   ]
+  },
+  {
+   "title": "Security and privacy",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/llms-full/07-security-and-privacy.txt",
+   "pages": [
+    "rs.07.macos-security-and-privacy",
+    "rs.07.data-handling",
+    "rs.07.macos-control-mapping"
+   ]
+  },
+  {
+   "title": "Operations and troubleshooting",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/llms-full/08-operations-and-troubleshooting.txt",
+   "pages": [
+    "rs.08.macos-start-up-messages",
+    "rs.08.macos-log-file",
+    "rs.08.common-errors",
+    "rs.08.performance"
+   ]
+  },
+  {
+   "title": "Technical reference",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/llms-full/09-technical-reference.txt",
+   "pages": [
+    "rs.09.macos-menus-and-shortcuts",
+    "rs.09.navigation-map",
+    "rs.09.data-model",
+    "rs.09.workspace-configuration",
+    "rs.09.algorithms-and-limitations",
+    "rs.09.design-workbook-sheets"
+   ]
+  },
+  {
+   "title": "Release documentation",
+   "url": "https://github.com/IntentGate-app/role-studio-docs/blob/main/llms-full/10-release-documentation.txt",
+   "pages": [
+    "rs.10.macos-1-4-0-release-notes",
+    "rs.10.compatibility",
+    "rs.10.known-limitations",
+    "rs.10.upgrade-guidance"
+   ]
+  }
+ ]
+}

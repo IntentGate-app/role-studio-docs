@@ -1,0 +1,116 @@
+IntentGate Role Studio documentation, plain text: Administration
+Section of llms-full.txt; the entry point is llms.txt.
+
+------------------------------------------------------------------------
+
+Access roles and permissions
+============================
+Page id: rs.06.access-roles
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/06-administration/access-roles.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+An access role decides what a person may do in Role Studio: which pages they can open, which data they see, and which changes they may make. Access roles are about using Role Studio. They are separate from the business roles you design for your organisation, and separate from governance authority. Who may approve a business role is decided by the governance register, not by an access role alone.
+
+ACCESS ROLES ON A MAC
+
+On a Mac, Role Studio signs you in automatically as the local operator of the computer. The local operator holds two access roles: Workbench operator (role engineering), which covers all role engineering, imports and reports, and Local role design on this computer (no approval authority), which lets you promote a role mining candidate to a draft role on this Mac. Neither gives approval authority. The account menu and My access [page rs.04.my-access] show your access roles and the reason for every permission.
+
+WHAT EACH ACCESS ROLE MAY DO
+
+The table lists every permission and which access role holds it. "Yes" means everywhere in the project. "Own domains" and "Own applications" mean only for the business domains or applications that the governance register assigns to the person's governance party. "Addressed or shared" means reports addressed to the person's party and shared reports meant for that access role. A permission that is not granted is refused, and the refusal is recorded in the audit trail.
+
+| What the person may do | Workbench operator | IAM Product Owner | Business Role Owner | Application Owner | Governance approver | HR | Management viewer | Local role design |
+| View the dashboard and My Work | Yes | Yes | Yes | Yes | Yes | Yes | Yes |  |
+| View the governance register | Yes | Yes | Yes | Yes | Yes | Yes | Yes |  |
+| View business roles | Yes | Yes | Yes | Yes | Yes | Yes | Yes |  |
+| View people and their access | Yes | Yes | Own domains | Own applications |  | Yes |  |  |
+| View HR data and data quality | Yes | Yes |  |  |  | Yes |  |  |
+| View role mining | Yes | Yes | Own domains |  |  |  |  |  |
+| View technical roles and entitlements | Yes | Yes | Yes | Own applications | Yes |  |  |  |
+| View the RBAC mapping | Yes | Yes | Yes | Own applications | Yes | Own domains | Own domains |  |
+| View access findings | Yes | Yes | Own domains | Own applications |  |  |  |  |
+| View segregation of duties | Yes | Yes | Own domains | Own applications | Yes |  |  |  |
+| Run lifecycle simulations | Yes | Yes |  |  |  | Yes |  |  |
+| View the audit trail | Yes | Yes |  |  |  |  |  |  |
+| Open Reports and publishing | Yes | Yes |  |  |  |  |  |  |
+| Import data and apply a Design Workbook | Yes |  |  |  |  |  |  |  |
+| Create projects and manage members, lifecycle and evaluation date | Yes | Yes |  |  |  |  |  |  |
+| Save column mapping overrides | Yes |  |  |  |  |  |  |  |
+| Edit business roles and eligibility | Yes |  | Own domains |  |  |  |  |  |
+| Edit access profiles | Yes |  |  | Own applications |  |  |  |  |
+| Edit technical role mappings | Yes |  |  | Own applications |  |  |  |  |
+| Edit the governance register | Yes | Yes |  |  |  |  |  |  |
+| Assign a role engineer to a role version | Yes | Yes |  |  |  |  |  |  |
+| Map a signed-in person to a governance party | Yes | Yes |  |  |  |  |  |  |
+| Record gate decisions (subject to the register) | Yes | Yes | Yes | Yes | Yes |  |  |  |
+| Resolve access findings | Yes |  | Own domains | Own applications |  |  |  |  |
+| Promote a mining candidate as a role owner |  |  | Own domains |  |  |  |  |  |
+| Promote a mining candidate to a local design role |  |  |  |  |  |  |  | Yes |
+| Configure role mining | Yes | Yes |  |  |  |  |  |  |
+| Generate Excel reports | Yes |  |  |  |  |  |  |  |
+| Export the IGA package | Yes |  |  |  |  |  |  |  |
+| Publish reports to a target | Yes |  |  |  |  |  |  |  |
+| Verify approval evidence | Yes | Yes |  |  |  |  |  |  |
+| Download reports | Yes | Yes | Addressed or shared | Addressed or shared | Addressed or shared | Addressed or shared | Addressed or shared |  |
+| Download IGA packages | Yes | Yes |  |  |  |  |  |  |
+
+A permission to record decisions is not the same as authority to decide. When someone records a gate decision, Role Studio also checks that the governance register resolves that person's party as the accountable or approving party for the role and the gate, and that the person did not design the role. On a Mac, with a single local operator who is not mapped to a governance party, approvals are therefore not recorded. The role design is prepared on the Mac and approved by the responsible people.
+
+Related pages: My access [page rs.04.my-access], Responsibilities [page rs.04.responsibilities], Approvals and publication [page rs.04.approvals-and-publication].
+
+
+------------------------------------------------------------------------
+
+Data folder and backup on a Mac
+===============================
+Page id: rs.06.macos-data-folder-and-backup
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/06-administration/macos-data-folder-and-backup.md
+Edition: Role Studio macOS
+Product version: 1.4.0
+Status: Accepted
+
+Everything Role Studio stores on a Mac is in one folder: the projects with their imported files, design, decisions and audit trails, and the log files. Knowing where that folder is, and how to back it up, is part of running Role Studio responsibly, particularly once it holds an organisation's workforce data.
+
+WHERE YOUR DATA IS
+
+| What | Where | How to open it |
+| Data folder (projects, imported originals, results) | ~/Library/Application Support/RBAC Workbench | File › Open Data Folder |
+| Log files, one per day | logs inside the data folder, named rbw-YYYY-MM-DD.log | Help › Show Log File |
+| Published reports | ~/Documents/RBAC Workbench, in a folder per project | File › Open Reports Folder |
+| Downloaded reports | Your Downloads folder | Finder |
+
+The data folder keeps the name RBAC Workbench from the product's earlier versions, so that an upgrade keeps all work.
+
+Role Studio protects the data folder when it starts. It must be a real folder owned by you and private to you. Role Studio refuses to start if another user owns it, if other users can write to it or have been given access to it, or if its path contains the name of a known sync service (OneDrive, SharePoint, Dropbox, iCloud or CloudStorage), because a database that is synchronised while it is in use can be damaged. That check reads only the path, so it does not detect every synchronised folder. The start-up message names the exact problem. Start-up and service messages on a Mac [page rs.08.macos-start-up-messages] explains each message and what to do.
+
+The data folder must stay on the Mac. Do not move it into iCloud Drive, Google Drive, OneDrive, Dropbox or any other synchronised folder, and do not change its permissions.
+
+KEEPING THE DATA CONSISTENT
+
+The projects are kept in a database in the data folder. Role Studio saves each change as a whole: a change that is interrupted, for example because the Mac shuts down, is not saved halfway. An upgrade keeps every project with its data and history. To keep the database consistent, do not edit, add or remove files in the data folder yourself, and copy it only while Role Studio is not running, as described below. If the data folder has been damaged, for example by a copy taken while Role Studio was running or by a synchronisation service, quit Role Studio and restore your most recent backup. Always restore the whole folder from one backup: when the database and the files beside it come from different moments, generating reports can fail with "Conflict - nothing was saved: this item already exists" even though one report file was written.
+
+BACK UP AND RESTORE
+
+Back up the data folder before every upgrade, and regularly while a project holds work you cannot recreate. Backing up and restoring are done in Finder while Role Studio is not running, so they need no access role in Role Studio. You need to be signed in to the Mac as the user whose data folder it is, and a backup destination that is encrypted.
+
+1. Quit Role Studio: choose Stop Role Studio in the account menu, or Quit IG Role Studio. Copy the folder only while Role Studio is not running, because a copy taken while the database is being written can be incomplete.
+2. Choose File › Open Data Folder before you quit, or go to the folder in Finder with Go › Go to Folder.
+3. Copy the whole RBAC Workbench folder to the backup destination.
+
+The backup is complete when the destination holds a copy of the whole RBAC Workbench folder, including its logs folder, taken after Role Studio was quit.
+
+To restore, quit Role Studio, replace the RBAC Workbench folder in ~/Library/Application Support with the backup copy, and open Role Studio. The restore has worked when Role Studio starts without a message and the project switcher lists the projects of the backup, in the state they had when the backup was made. The restored folder must again be a real folder that belongs to you and is private to you. If it is not, for example because the copy came from a disk that does not keep owners and permissions, Role Studio does not start and its message names the problem.
+
+Restoring needs nothing besides the folder. Role Studio keeps no password or key in the macOS Keychain, and everything it needs to open your projects is inside the data folder, including the browser profile of its window.
+
+Time Machine can serve as the backup if its backup disk is encrypted, which Time Machine offers when you choose the disk. For a backup you rely on, for example before an upgrade, quit Role Studio first and then choose Back Up Now in the Time Machine menu, so that the copy is not taken while the database is being written. To restore from Time Machine, quit Role Studio and restore the whole RBAC Workbench folder, not single files inside it. A Time Machine disk that is not encrypted must exclude the data folder, ~/Documents/RBAC Workbench and the folder with the extracts.
+
+Treat a backup with the same care as the data folder itself. Use an encrypted destination, such as an encrypted external disk or an encrypted Time Machine backup, and never a folder that is synchronised to a cloud service unless the data's owner has agreed to that storage. Security and privacy on a Mac [page rs.07.macos-security-and-privacy] describes what your Mac should have in place.
+
+REMOVE DATA AT THE END OF AN ENGAGEMENT
+
+Role Studio has no action that deletes a single project. Projects can be archived, which makes them read-only. When an engagement ends and its data must be deleted or returned, export what you need to hand over, quit Role Studio, and delete the RBAC Workbench data folder, the project's folder under ~/Documents/RBAC Workbench, the reports in Downloads and any backup copies. Role Studio creates a new, empty data folder the next time it starts.
+
+Related pages: Install Role Studio on a Mac [page rs.02.macos-installation], Upgrade Role Studio on a Mac [page rs.02.macos-upgrade], Log file on a Mac [page rs.08.macos-log-file], Data handling [page rs.07.data-handling].

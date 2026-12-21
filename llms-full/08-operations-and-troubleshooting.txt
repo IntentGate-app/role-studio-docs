@@ -1,0 +1,155 @@
+IntentGate Role Studio documentation, plain text: Operations and troubleshooting
+Section of llms-full.txt; the entry point is llms.txt.
+
+------------------------------------------------------------------------
+
+Start-up and service messages on a Mac
+======================================
+Page id: rs.08.macos-start-up-messages
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/08-operations-and-troubleshooting/macos-start-up-messages.md
+Edition: Role Studio macOS
+Product version: 1.4.0
+Status: Accepted
+
+Role Studio macOS checks a few conditions before it starts its local service, and it watches the service while you work. When something is wrong it shows a message box and, where the problem would put your data at risk, it stops rather than continuing. None of these messages means that saved work has been lost: your projects stay in the data folder on the Mac. Most messages that stop Role Studio end with the location of the log file. You can always reach the log with Help › Show Log File.
+
+The messages are listed below with their title as it appears in the box, what causes them and what to do.
+
+THE APPLICATION DOES NOT START
+
+| Message | Cause and what to do |
+| "IntentGate Role Studio is already running" | Another copy of Role Studio, or an earlier RBAC Workbench version, is open and using the same data. Two copies working on one database could overwrite each other's changes, so the second copy does not start. Close the other copy with Stop Role Studio in its account menu, or quit it, and then open Role Studio again. If you only see one window, look in the Dock for a second application icon. |
+| "IntentGate Role Studio cannot start", saying that your workbench data is marked as in use but by which copy cannot be determined | Role Studio found a lock file that it cannot attribute to a running copy, for example because it was only partly written when the Mac lost power. It leaves the file as it is rather than guessing. First make sure no other copy of Role Studio or RBAC Workbench is open. Then remove the file that the message names, which lies in the data folder, and open Role Studio again. |
+| "IntentGate Role Studio cannot start", saying that the workbench keeps its database on this computer, not in a synchronised folder | The path of the data folder, which the message shows, contains the name of a known sync service: OneDrive, SharePoint, Dropbox, iCloud or CloudStorage. A database that is synchronised while in use can be damaged, so Role Studio refuses to use it. Ask IT to check why the Library folder of your user account is synchronised; the data folder must be on the Mac's own storage. Role Studio recognises a synchronised folder only by these names, so the absence of this message does not prove that the data folder is not synchronised. |
+| "IntentGate Role Studio cannot start", saying that the data folder, and every folder above it, must belong to you and be private to you | The data folder or one of the folders above it is not a real folder, belongs to another user, can be changed by other users of the Mac or has access-control entries that give others access. If other users can only read the data folder, Role Studio removes that access itself and starts normally. Role Studio keeps workforce data, so it refuses to use a folder that is not private. Ask IT to restore the normal ownership and permissions of your user Library. Do not make the folder accessible to other users to work around the message. |
+| "IntentGate Role Studio cannot start", saying that the application files are incomplete | Part of the application is missing, usually because a copy was interrupted. Remove the application from Applications and install it again from the disk image; your projects are kept. |
+| "IntentGate Role Studio cannot start", saying that no free local port between 3210 and 3299 was found, or "IntentGate Role Studio could not start" with "No local port could be used" | Role Studio's local service listens only on the Mac's own loopback address and needs one free port in that range. Other applications occupy all of them. Close applications you do not need, or restart the Mac, and open Role Studio again. |
+| "IntentGate Role Studio could not start", saying that the local service did not start, or that the previous session could not be cleared | Open Role Studio again. If the message comes back, send the log file to your IAM team. |
+
+WHILE YOU WORK
+
+| Message | Cause and what to do |
+| "The workbench was restarted" | The local service stopped unexpectedly and Role Studio restarted it. Your saved work is kept; an action that was in progress may need to be repeated. |
+| "IntentGate Role Studio keeps stopping" | The local service stopped more than three times within ten minutes, so Role Studio stops instead of restarting it again. Your saved work is kept. Send the log file to your IAM team before you try again, because the log records why the service stopped. |
+| "IntentGate Role Studio stopped", saying that an unexpected error occurred | The application itself met an error it could not handle and closed in an orderly way. Open it again; if it happens again, send the log file. |
+| "IntentGate Role Studio is not responding" | A long analysis is keeping the window busy. Choose Wait to let it finish, or Reload to reload the page; saved work is kept either way. |
+| "No download is in progress" | You chose File › Cancel Download when nothing was being downloaded. A report that finished downloading is already saved in your Downloads folder and is not changed. |
+
+Log file and support information on a Mac [page rs.08.macos-log-file] explains what the log contains and how to send it.
+
+
+------------------------------------------------------------------------
+
+Log file and support information on a Mac
+=========================================
+Page id: rs.08.macos-log-file
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/08-operations-and-troubleshooting/macos-log-file.md
+Edition: Role Studio macOS
+Product version: 1.4.0
+Status: Accepted
+
+Role Studio macOS keeps a log of what the application and its local service did: when it started, which version and runtime it used, which port it took, when the service stopped or was restarted and why. The log is the first thing your IAM team or IntentGate support will ask for when a problem is reported, because most start-up and service problems can be diagnosed from it without access to your Mac.
+
+FIND THE LOG
+
+Choose Help › Show Log File. The Finder opens with the current log file selected. Log files are kept in the logs folder inside the Role Studio data folder, one file per day, named after the date in UTC, such as rbw-2026-12-08.log, so near midnight the date in the name can differ from your Mac's date. When a message box stops Role Studio, its last line usually names the log file.
+
+The data folder itself opens with File › Open Data Folder. It is ~/Library/Application Support/RBAC Workbench; the folder keeps the name of the earlier RBAC Workbench product so that upgrades find existing projects. File › Open Reports Folder opens a separate folder, Documents/RBAC Workbench. Reports you download from Role Studio are saved in your Downloads folder.
+
+SEND IT TO SUPPORT
+
+1. Note the time at which the problem happened and what you were doing.
+2. Choose Help › Show Log File.
+3. Attach the selected file, and the file of the previous day if the problem started then, to your support request. Send it through your organisation's usual channel, or e-mail it to IntentGate support at support@intentgate.app.
+
+The log does not contain passwords. It is still internal information about your computer, so send it only to the people handling your request.
+
+It also helps to say which version you use; the About IG Role Studio window in the application menu shows it, together with the build number. If the problem concerns a particular project, name the project id but do not send the project data unless you are asked to and your organisation allows it. If a message box appeared, copy its exact text: Start-up and service messages on a Mac [page rs.08.macos-start-up-messages] explains each message, and the exact text tells support which check failed.
+
+
+------------------------------------------------------------------------
+
+Common errors in the application
+================================
+Page id: rs.08.common-errors
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/08-operations-and-troubleshooting/common-errors.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+When Role Studio cannot do what you asked, it says why and leaves your data unchanged. This page explains how to read its messages and lists the ones you are most likely to meet, with what to do. Start-up messages on a Mac are on Start-up and service messages on a Mac [page rs.08.macos-start-up-messages], and data quality rule codes on Data quality [page rs.04.data-quality].
+
+HOW TO READ A MESSAGE
+
+Every message about a failed action begins with one of five openings. The opening tells you what kind of problem it is.
+
+| Message begins with | What happened | What to do |
+| "Not authorized:" | Your access role or your scope does not include the action. The rest of the message names the permission | Check My access [page rs.04.my-access]. Ask whoever manages access in your organisation if you need the permission |
+| "Refused:" | The action breaks a rule of the product, for example a separation of duties rule or a format rule. The rest of the message names the rule | Correct the input, or have the action done by the right person |
+| "Conflict - nothing was saved:" | Someone, or another window, changed the same item after you opened it, or the item already exists | Reload the page, check the current state and make your change again |
+| "File not imported - nothing was changed:" | The file cannot be read as delivered | Correct the file as the message says and import again (see Imports [page rs.04.imports]) |
+| "Something went wrong and nothing was changed." | An unexpected problem. The message ends with a reference | Try again. If it happens again, send the reference and the log file to support (see Log file on a Mac [page rs.08.macos-log-file]) |
+
+MESSAGES YOU ARE LIKELY TO MEET
+
+| Message | Where | Meaning and action |
+| "Choose a CSV or XLSX file." | Imports | No file was chosen |
+| "SAP extracts do not carry the system id: specify the system (e.g. SAP-PRD)" | Imports | Enter the SAP system id and import again |
+| "column '…' appears twice (columns … and …)" | Imports, Design Workbook | Rename one of the columns in the header |
+| "unsupported file type ... (CSV or XLSX expected)" | Imports | Save the extract as CSV or .xlsx |
+| "the design changed since revision … (now …); reload and reapply your changes" | Design Workbook | Download a new workbook and make the edits again |
+| "edits to read-only sheet … are not imported" | Design Workbook | Undo the edits on the grey sheets, or download a new workbook |
+| "the Design Workbook changes governed content - nothing was applied" | Design Workbook | The workbook changes a role version that is no longer editable. Create a new role version in Role Studio instead |
+| "project id: 2-31 characters, letters, digits, - or _" | Project & members | Choose a project id of that form, for example FY27-PILOT |
+| "organisation code: 2-20 characters, letters, digits, - or _" | Project & members | Choose an organisation code of that form, for example NWA |
+| "project … already exists" | Project & members | Choose another project id. Ids are never reused |
+| "project … is archived and read-only. Nothing was changed." | Every page | Reactivate the project on Project & members, if the work should continue |
+| "you cannot end your own membership - ask another Operator or the IAM Product Owner" | Project & members | Another operator must remove you |
+| "the evaluation date was not changed" | Project & members | The new date must be later than the current evaluation date and not later than today |
+| "… already exists (v…); use "new version" to create a further version" | Business roles | Create a new version of the existing role instead of a new role |
+| "profile id must look like AP-XXX" | Access profiles | Use an id that starts with AP- |
+| "entitlements must exist and belong to … (a profile is single-application…)" | Access profiles | An access profile holds the entitlements of one application only |
+| "profile … is used by governed role versions …" | Access profiles | Approved access cannot change underneath an approved role. Create a new profile and link it to a new role version |
+| "attribute … is not a static eligibility attribute" | Eligibility | Use one of the eligibility attributes listed on Eligibility [page rs.04.eligibility] |
+| "a rationale is required" | Access findings, decisions | Enter the reason for the decision |
+| "only the resolved validator (…) can decide this item" | Access findings | The finding belongs to another validator |
+| "your sign-in is not mapped to a governance party" | Decisions | Recording a decision needs a governance party. On a Mac the local operator is not mapped, so decisions are recorded by the responsible approvers |
+| "you cannot map your own account (separation of duties)" | Responsibilities | Another register editor must map your account |
+| "you cannot assign a governance responsibility to yourself (separation of duties); another register editor must record it" | Responsibilities | Ask another register editor |
+| "no production-ready roles: production export fails closed until … evidence is verified, owners are confirmed and reconciliation is clean" | Reports and publishing | Export the package with all current roles as a draft, or complete the readiness checks first |
+| "select at least one deliverable to publish - nothing was published" | Reports and publishing | Select the files to publish |
+| "… changed since it was generated - refusing to publish" | Reports and publishing | A report file no longer matches its checksum. Generate it again and publish the new version |
+| "Conflict - nothing was saved: this item already exists" after Generate | Reports and publishing | Known inaccuracy: the database and the files in the data folder disagree, typically after only part of the data folder was restored. One report file may have been written although the message says nothing was saved. Quit Role Studio, restore the whole data folder from one backup, and generate again; if the message returns, send the log file to support |
+| "The download was not saved: …" | Downloads on a Mac | The download was cancelled, interrupted or could not be written. No existing file in Downloads was changed. On an exFAT or FAT volume a download is saved directly and is visible while it is written; see Known limitations [page rs.10.known-limitations] |
+
+Related pages: Start-up and service messages on a Mac [page rs.08.macos-start-up-messages], Data quality [page rs.04.data-quality], Known limitations [page rs.10.known-limitations].
+
+
+------------------------------------------------------------------------
+
+Performance guidance
+====================
+Page id: rs.08.performance
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/08-operations-and-troubleshooting/performance.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+This page tells you what volume of data Role Studio has been measured with, and how to keep large imports and reports manageable.
+
+MEASURED SCALE
+
+The Role Studio engine has been measured with a synthetic organisation of 25,000 people in 8 business domains and 120 job functions, 40 applications with 32,927 entitlements, 328,619 accounts and 1,037,193 entitlement assignments, including 101,619 SAP role assignments, 20,000 SAP technical roles, and a role design of 281 business roles. The measurement was made on a small cloud server with 2 virtual processors and 8 GB of memory, not on a Mac. It shows the order of magnitude, not the times you will see.
+
+At that scale the measured times were, for example, about 4 seconds for the HR import, about 75 seconds for the access import of 1.3 million rows, about 17 seconds for role mining and about 9 seconds for the access comparison. The largest Excel report, the reconciliation workbook, took about 100 seconds and was 117 MB. Processing used up to about 5 GB of memory.
+
+KEEP LARGE PROJECTS MANAGEABLE
+
+1. For large extracts, prefer CSV to Excel. XLSX imports are limited by a per-workbook memory budget (about 1.2 million unstyled cells; a 25,000-identity unstyled SAP export fits). Styled or dated exports fit fewer rows. For full-scale SAP extracts, use CSV.
+2. Close other memory-intensive applications while you import large extracts or generate the reconciliation workbook.
+3. Generate only the reports you need. The reconciliation and role mining workbooks grow with the number of people and assignments. Tables longer than an Excel sheet continue on numbered sheets.
+4. Keep enough free disk space for the imported originals, which Role Studio keeps, and for each version of every report, because reports are never overwritten.
+
+While an import runs, the import form shows "Working...". Leave Role Studio open until a long operation finishes. If the local service stops unexpectedly, Role Studio restarts it and tells you, and you repeat the last action.
+
+Related pages: Known limitations [page rs.10.known-limitations], Import file formats [page rs.05.import-file-formats], Algorithms and limitations [page rs.09.algorithms-and-limitations].

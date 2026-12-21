@@ -1,0 +1,496 @@
+IntentGate Role Studio documentation, plain text: Technical reference
+Section of llms-full.txt; the entry point is llms.txt.
+
+------------------------------------------------------------------------
+
+Menus and keyboard shortcuts on a Mac
+=====================================
+Page id: rs.09.macos-menus-and-shortcuts
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/09-technical-reference/macos-menus-and-shortcuts.md
+Edition: Role Studio macOS
+Product version: 1.4.0
+Status: Accepted
+
+Role Studio macOS uses the standard macOS menu bar. The application menu is named IG Role Studio. Commands that open a page load it in the main window; nothing in the menus sends data anywhere.
+
+MENU COMMANDS
+
+| Menu | Command | Shortcut | What it does |
+| IG Role Studio | About IG Role Studio |  | Shows the version with its build number |
+| IG Role Studio | Settings… | Command-, | Opens Project & members |
+| IG Role Studio | Hide IG Role Studio, Hide Others, Show All | Command-H, Option-Command-H | Standard macOS commands |
+| IG Role Studio | Quit IG Role Studio | Command-Q | Stops the local service and quits; your work is already saved |
+| File | Home | Shift-Command-H | Opens the Dashboard |
+| File | Import Files… | Command-I | Opens Imports |
+| File | Reports & Publishing | Command-E | Opens Reports & publishing |
+| File | Switch Project… | Shift-Command-P | Opens Project & members, where you choose another project |
+| File | Open Data Folder |  | Shows the Role Studio data folder in the Finder |
+| File | Cancel Download |  | Cancels a report download in progress; available only while one is running |
+| File | Open Reports Folder |  | Shows the Documents/RBAC Workbench folder in the Finder |
+| File | Close Window | Command-W | Closes the window, which quits Role Studio |
+| View | Back, Forward | Command-[, Command-] | Moves through the pages you visited |
+| View | Hide Sidebar, Show Sidebar | Control-Command-S | Hides or shows the sidebar; the menu always names the action it will take |
+| View | Reload | Command-R | Reloads the current page; saved work is kept |
+| View | Actual Size, Zoom In, Zoom Out | Command-0, Command-+, Command-− | Changes the text size |
+| View | Enter Full Screen | Control-Command-F | Standard macOS full screen |
+| Go | My Work | Command-1 | Opens My Work |
+| Go | Dashboard | Command-2 | Opens the Dashboard |
+| Go | Business Roles | Command-3 | Opens Business Roles |
+| Go | Role Mining | Command-4 | Opens Role Mining |
+| Go | Access Findings | Command-5 | Opens Access Findings |
+| Go | Imports | Command-6 | Opens Imports |
+| Go | Reports & Publishing | Command-7 | Opens Reports & Publishing |
+
+In the Edit menu, Undo, Redo, Cut, Copy, Paste and Select All work as in any macOS application. Find (Command-F) puts the cursor in the current page's own search field, or in the toolbar's search field when the page has none.
+
+The Window menu has the standard macOS commands. Help › Getting Started (F1) opens a one-page guide to the first steps, and Help › Show Log File shows the current log file in the Finder; see Log file and support information on a Mac [page rs.08.macos-log-file].
+
+FIND TEXT ON THE CURRENT PAGE
+
+To find text on the current page with the toolbar's search field:
+
+1. Type the word or phrase in the field and press Return. Role Studio highlights the first match and scrolls it into view.
+2. Press Return again for the next match, or Shift-Return for the previous one. The field shows where you are, for example "2 of 5", or says that the text is not on this page.
+3. Press Escape to clear the search and the highlight.
+
+On a page with its own filter field, such as the tables on Business roles and Role mining, Command-F puts the cursor in that field instead, and typing there narrows the table to the matching rows.
+
+KEYBOARD USE AND ACCESSIBILITY
+
+The tables on pages such as Business roles and Role mining can be used without a mouse. Up Arrow and Down Arrow move the selection, Return opens the side panel of the selected row, Command-Down Arrow opens the selected item on its own page, and Escape closes the side panel.
+
+Role Studio follows the accessibility settings of the Mac. You turn them on in System Settings › Accessibility, and Role Studio applies them the next time its window becomes active or opens a page.
+
+The control that has keyboard focus, and the focused row of a table, are outlined with a blue focus ring, so you can always see where you are.
+
+Status labels carry a symbol and a word as well as a colour: a filled circle for a good result, a triangle for a warning, a square for a problem, a part-filled circle for information and an empty circle for a neutral state.
+
+Text has a contrast ratio of at least 4.5:1 against its background, in the Light and the Dark appearance. To make borders and dividing lines stronger, turn on Display › Increase contrast. To switch off Role Studio's animations and transitions, turn on Display › Reduce motion.
+
+VoiceOver reads the names of buttons, fields, tables and side panels, and table headings report how the table is sorted. Turn VoiceOver on with Command-F5 or in System Settings › Accessibility › VoiceOver.
+
+To change the text size, choose View › Zoom In (Command-+), View › Zoom Out (Command-−) or View › Actual Size (Command-0). Role Studio keeps the size you chose the next time you open it. Pages use plain words instead of specification codes.
+
+The current limitations, for example at 200 percent zoom, are listed under Accessibility in Known limitations [page rs.10.known-limitations].
+
+
+------------------------------------------------------------------------
+
+Navigation map
+==============
+Page id: rs.09.navigation-map
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/09-technical-reference/navigation-map.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+Role Studio macOS groups its pages in the sidebar by the kind of work they support. The table lists every page in the order of the sidebar with the access roles that can see it. On a Mac you are the local operator, who holds the Workbench operator role and therefore sees every page in the table.
+
+"(own scope)" means that a business role owner or application owner sees the page but only the data for the business domains or applications they are responsible for in the governance register. What a person may change on a page is a separate question from whether they see it; each page in the user manual says which actions need which access role.
+
+| Group | Page | What it is for | Access roles that see it |
+| Home | My Work | Decisions, validations and assignments waiting for you | Approver, Operator, HR, IAM Product Owner, Management, Role Owner, Application Owner |
+| Home | Dashboard | Where the role model stands and what blocks production | Approver, Operator, HR, IAM Product Owner, Management, Role Owner, Application Owner |
+| Roles | Business roles | The business role catalogue; each role's page holds its definition, versions and gate decisions | Approver, Operator, HR, IAM Product Owner, Management, Role Owner, Application Owner |
+| Roles | Access profiles | Entitlement bundles of one application each | Approver, Operator, HR, IAM Product Owner, Management, Role Owner, Application Owner |
+| Roles | Eligibility | Job functions against roles: who holds or may request each role | Approver, Operator, HR, IAM Product Owner, Management, Role Owner, Application Owner |
+| Roles | Lifecycle simulation | What the design would assign and remove for joiners, movers, leavers and other events | Operator, HR, IAM Product Owner |
+| Discovery | Role mining | Candidates, outliers, sensitive access and limitations found in observed access | Operator, IAM Product Owner, Role Owner (own scope) |
+| Discovery | Technical roles | Imported technical roles, such as SAP roles, and their mapping to access profiles | Approver, Operator, IAM Product Owner, Role Owner, Application Owner (own scope) |
+| Assurance | Access findings | Intended against observed access, and how each finding is resolved | Operator, IAM Product Owner, Role Owner (own scope), Application Owner (own scope) |
+| Assurance | Segregation of duties | Conflicting combinations of access | Approver, Operator, IAM Product Owner, Role Owner (own scope), Application Owner (own scope) |
+| Assurance | Responsibilities | The governance register: who is accountable for each domain, application and role | Approver, Operator, HR, IAM Product Owner, Management, Role Owner, Application Owner |
+| Data | Imports | Importing extracts, choosing the columns of your extracts, the Design Workbook and import history | Operator |
+| Data | Data quality | Data quality findings and quarantined rows | Operator, HR, IAM Product Owner |
+| Outputs | Reports & publishing | Excel deliverables, the IGA package, evidence verification and publication | Operator, IAM Product Owner |
+| Outputs | Reports for you | Reports addressed to you | Approver, Operator, HR, IAM Product Owner, Management, Role Owner, Application Owner |
+| Outputs | Audit trail | The hash-chained audit trail of the project | Operator, IAM Product Owner |
+
+PAGES REACHED FROM ELSEWHERE
+
+Four pages are not in the macOS sidebar. Project & members opens from the project switcher in the toolbar (All projects and members), from Settings (Command-comma) and from File › Switch Project. Notifications opens from the bell in the toolbar. My access opens from the account menu (My access and permissions) and shows what your sign-in may see and do. RBAC mapping, which follows a business role through its access profiles and applications down to the entitlements, opens from a link on Business roles.
+
+The menu commands and keyboard shortcuts that lead to these pages on a Mac are listed in Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts].
+
+
+------------------------------------------------------------------------
+
+Data model
+==========
+Page id: rs.09.data-model
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/09-technical-reference/data-model.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+This page describes the model Role Studio works with: the objects you import, the objects you design, and how they relate. It is meant for architects and implementers who want to understand what Role Studio's pages and reports are built on. The fields of each import category are listed in Import file formats [page rs.05.import-file-formats].
+
+THE ACCESS MODEL
+
+Role Studio models access in five levels, from the business view down to the technical one:
+
+1. A business role describes what a group of people needs for their work, for example the accounts payable clerk of a legal entity.
+2. A business role grants one or more access profiles. An access profile bundles the access needed in one application.
+3. Each access profile belongs to one application.
+4. An access profile grants entitlements in its application: a directory group, an application role, a licence or, for SAP, an SAP role.
+5. An entitlement can carry fine-grained permissions, such as SAP authorisation objects and transaction codes.
+
+Business roles are classified in four tiers. Tier 1 is general birthright access that everyone receives. Tier 2 is organisational birthright access, derived from organisation unit, legal entity, location or country. Tier 3 is a functional business role and tier 4 a specialist role. Tiers 1 and 2 are always assigned automatically, tier 4 always on demand, and tier 3 either way. Tiers classify roles. They do not decide which access wins when roles overlap.
+
+PEOPLE AND ELIGIBILITY
+
+People come from the HR data. Each person has a person key, a worker type and an identity type (human, non-human or AI agent), and has effective-dated employment records with a job code, organisation unit, legal entity and location. Job codes belong to job functions. Applications and their accounts come from the access extracts, and each account is matched to a person as described in Account correlation [page rs.05.account-correlation].
+
+An eligibility rule decides who receives an automatic role. It compares a person's attributes on the project's evaluation date with values. The attributes are job function, job code, position type, organisation unit, legal entity, location, country, worker type, identity type and employment class. The operators are equals, not equals, in a list, not in a list, and under, which matches an organisation unit and everything below it. Conditions are grouped: a person is eligible when every condition of at least one group holds.
+
+ROLE VERSIONS AND THEIR STATUS
+
+A business role is designed in versions. A version moves through the approval gates (initiation, discovery, engineering, validation, approval, publication and periodic review), and its status shows where it stands:
+
+| Status | Meaning |
+| Requested | Created, waiting for initiation |
+| Draft | Initiated, in discovery |
+| In Design | Being engineered |
+| Submitted | Engineering complete, waiting for validation |
+| Validated | Validated, waiting for approval |
+| Approved | Approved, not yet published |
+| Published | Published for implementation |
+| Under Review | Published, with a periodic review open |
+| Suspended | Temporarily withdrawn |
+| Retired | Withdrawn permanently |
+| Rejected | Not approved |
+
+A version can be edited only while it is Requested, Draft, In Design or Rejected. After that, a change needs a new version, which starts the gates again. Validation and approval cannot be recorded by someone who designed the version. Approvals and publication [page rs.04.approvals-and-publication] explains each gate and who decides it.
+
+The governance register records who is accountable for what: the business authority owner, role owner, application owner, risk and compliance owner and other governance roles, by business domain or application. Role Studio resolves the accountable party for every gate decision and every access finding from the register, so the register, not an access role in Role Studio, decides who may approve. Segregation of duties rules compare two functions, each a set of entitlements or roles, and report people who hold both.
+
+Related pages: Glossary [page rs.01.glossary], Business roles [page rs.04.business-roles], Eligibility [page rs.04.eligibility], Responsibilities [page rs.04.responsibilities], IGA package [page rs.05.iga-package].
+
+
+------------------------------------------------------------------------
+
+Configuration reference
+=======================
+Page id: rs.09.workspace-configuration
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/09-technical-reference/workspace-configuration.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+This page says what can be configured in Role Studio macOS and where. Most of the product's behaviour is fixed by design, so that results are the same on every Mac and can be explained later.
+
+SETTINGS YOU CHANGE IN THE APPLICATION
+
+Each project has an organisation code, set when the project is created, and an evaluation date, which you move forward on Project and members [page rs.04.project-and-members]. The column choices that teach Role Studio the column names of your extracts are saved per project on Imports [page rs.04.imports]. Everything else that shapes the results is data you import or design: the HR data, the governance register, roles, profiles, eligibility rules and SoD rules.
+
+The thresholds that role mining and the readiness checks use, and the rules for matching accounts to people, are product defaults in Role Studio macOS 1.4.0. They are not editable in the application. Algorithms and limitations [page rs.09.algorithms-and-limitations] describes how role mining behaves, and Account correlation [page rs.05.account-correlation] how accounts are matched.
+
+Do not edit or add files in the data folder. Role Studio checks the integrity of what it stores, and a file changed outside the application can make a project unusable.
+
+SETTINGS FOR IT ADMINISTRATORS
+
+The packaged application reads RBW_STANDALONE_HOME itself when it starts. Its local service accepts only three RBW_ settings, and ignores every other RBW_ setting and every value that is not valid; the log names each ignored setting, without its value:
+
+| Setting | Effect |
+| RBW_STANDALONE_HOME | Uses another folder as the data folder. It must be an absolute path to a folder on the Mac that is owned by the user and private to them, not inside the application and not in a synchronised folder. If the value is not acceptable, Role Studio does not start. Read by the application, not by its local service |
+| RBW_LOG_LEVEL | Sets the detail of the log file: debug, info (the default), warn or error. The log never contains secrets |
+| RBW_SESSION_IDLE_MINUTES, RBW_SESSION_ABSOLUTE_HOURS | Shorten the sign-in session: 1 to 30 minutes of inactivity, and 1 to 8 hours in total. The defaults of 30 minutes and 8 hours are the maximum, so these settings can only make a session shorter |
+
+The application cannot be started with debugging or developer tools enabled. Options that would open a debugging port stop the start.
+
+Related pages: Data folder and backup on a Mac [page rs.06.macos-data-folder-and-backup], Log file on a Mac [page rs.08.macos-log-file], Security and privacy on a Mac [page rs.07.macos-security-and-privacy].
+
+
+------------------------------------------------------------------------
+
+Role mining methods and their limits
+====================================
+Page id: rs.09.algorithms-and-limitations
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/09-technical-reference/algorithms-and-limitations.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+This page describes how Role Studio's analyses behave and where their limits are, so that you can judge their results. It describes behaviour, not the internal algorithms. How to use each analysis is described on its page in the user manual.
+
+ROLE MINING
+
+Role mining looks at the access people actually have and proposes candidates: groups of entitlements that a recognisable group of people holds in common. It looks for three kinds of pattern:
+
+- access that almost everyone holds, which suggests a general birthright role (tier 1);
+- access that almost everyone in an organisation unit, legal entity, location or country holds and few others do, which suggests an organisational birthright role (tier 2);
+- the core access of the people in a job function, which suggests a functional business role (tier 3). This is the main source of candidates.
+
+Privileged entitlements are not proposed as birthright access. A candidate needs a group of at least five people. Role mining is deterministic: the same data always gives the same candidates, in the same order, with the same identifiers, so a result can be reproduced and explained.
+
+Each candidate carries measures that help you judge it. Coverage gain is the share of all observed access that the pattern explains. Attribute purity is the share of members who belong to the anchoring group. Over-provisioning is the share of the pattern that the anchoring group would receive without holding it today. Stability shows whether the pattern holds across subsets of the data. Overlaps with existing roles and with other candidates are shown, and so are SoD conflicts inside a candidate.
+
+Candidates are recommendations for business review, never approved roles. A statistical pattern shows what people have, not what they should have. Role mining also reports outliers, people whose access differs from their peers, and sensitive access, for review.
+
+WHAT LIMITS THE RESULTS
+
+Role mining reports its own limitations on its Limitations tab. The most common are these:
+
+- Accounts that cannot be matched to exactly one person are excluded. The page says how many.
+- Without HR data, there are no job-function peer groups, no organisational birthright candidates and no peer comparison for outliers.
+- An application whose catalogue was imported without user assignments cannot contribute to patterns.
+- For SAP, without authorisation details (the role authorisation and transaction extracts), permission-level SoD and content overlap cannot be evaluated.
+
+The figures on the role explosion indicators show whether the selected candidates would create too many roles for the population.
+
+ACCESS COMPARISON, SOD AND SIMULATION
+
+Access findings compare each person's intended access, from the role design and the HR data on the evaluation date, with their observed access from the extracts. Every combination of a person and an entitlement is classified once, so a difference never appears twice. A finding that cannot be classified reliably, for example because the account is not matched, is reported as unresolved rather than guessed.
+
+Segregation of duties rules are evaluated on the access people hold, and on the access a role design would give them. A rule can only find conflicts in the data that was imported: access that is not in an extract is not seen.
+
+Lifecycle simulation shows what Role Studio's design would grant or remove for a joiner, mover, leaver or rejoiner, a change of legal entity, or when a role is suspended or retired, based on the eligibility rules and the HR data. It changes nothing in Role Studio or in any application.
+
+Related pages: Role mining [page rs.04.role-mining], Access findings [page rs.04.access-findings], Segregation of duties [page rs.04.segregation-of-duties], Lifecycle simulation [page rs.04.lifecycle-simulation], Known limitations [page rs.10.known-limitations].
+
+
+------------------------------------------------------------------------
+
+Design Workbook sheets
+======================
+Page id: rs.09.design-workbook-sheets
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/09-technical-reference/design-workbook-sheets.md
+Edition: Role Studio macOS
+Product version: 1.4.0
+Status: Accepted
+
+This reference lists the editable sheets of the Design Workbook, the Excel copy of the role design that you download and apply on Imports. Design Workbook [page rs.04.design-workbook] explains how to download, edit and apply it, and when Role Studio refuses a workbook. Each table gives the column name as it appears in the header row, whether the column must be filled in every row you add, and what to enter, taken from the description that the workbook itself shows for the column. Values separated by a slash are the choices the column accepts. Dates are written as YYYY-MM-DD, and yes or no as Y or N.
+
+Sheets whose names start with REF_ are reference data generated from the project, such as its job functions and organisation units. Do not edit them: a workbook with edits on a read-only sheet is refused. Keep the header rows as they are, do not merge cells, and apply the workbook in the same sitting in which you downloaded it: a workbook is refused when the design changed after its download.
+
+PARTIES AND THE GOVERNANCE REGISTER
+
+The parties are the people, teams and functions that take governance roles, and the register says which party is accountable for what. Gate decisions and the deliverables name the parties that the register resolves.
+
+Parties
+
+| Column | Required | What to enter |
+| party_id | yes | Stable id of a person, team or function |
+| display_name | yes | Name shown in reports |
+| party_type | yes | Person / Team / Function |
+| external_ref | no | Reference in HR / directory (optional) |
+| active | yes | Y / N |
+
+Governance_Register
+
+| Column | Required | What to enter |
+| assignment_id | yes | Stable id (e.g. GA-0001); a change = a new version_no |
+| version_no | yes | 1, 2, ... the latest version is effective; earlier versions are history |
+| process | yes | Role governance / Identity lifecycle (JMLR) / Any |
+| activity_id | no | Framework activity (REF_Framework_RACI) or * for every activity of this governance role |
+| governance_role | yes | Framework governance role - never inferred from job titles |
+| responsibility_space | no | Responsibility space (default derived from the governance role) |
+| business_domain | yes | Business domain code, or * for enterprise-wide |
+| org_scope | no | Optional organizational scope (documentation) |
+| app_scope | no | Application id, or * |
+| object_type | yes | GLOBAL / DOMAIN / APPLICATION / ROLE (most specific scope wins) |
+| object_id | no | Role id or application id for ROLE / APPLICATION scope |
+| party_id | no | Actor (Parties); empty only when Vacant |
+| status | yes | Proposed / Confirmed / Vacant / Disputed / Retired |
+| decision_authority | no | Decision rights held |
+| decision_limits | no | Limits of the decision authority |
+| valid_from | no | ISO date |
+| valid_to | no | ISO date |
+| substitute_party_id | no | Authorized substitute / delegate |
+| substitute_valid_to | no | End of the delegation (required with a substitute) |
+| evidence_ref | no | Evidence of confirmation (required for Confirmed) |
+| changed_on | yes | ISO date of this version |
+| change_note | no | What changed and why |
+
+ROLES, ELIGIBILITY AND ACCESS PROFILES
+
+Roles
+
+| Column | Required | What to enter |
+| role_id | yes | Stable id, e.g. ROLE-T3-AP. Never reuse. |
+| version_no | yes | Change after approval = new version |
+| tier | yes | T1 / T2 / T3 / T4 |
+| role_name | yes | Business name |
+| business_domain | yes | Business domain owning the role; resolves its governance actors |
+| description | yes | What the role covers |
+| business_purpose | yes | Business purpose |
+| scope_note | no | Scope and boundaries |
+| assignment_method | yes | Automatic / OnDemand (T1/T2 Automatic, T3 either, T4 OnDemand) |
+| identity_types_allowed | yes | Human (non-human identities do not receive human business roles) |
+| risk_level | yes | Low / Medium / High |
+| review_frequency_months | yes | Periodic review interval |
+| ttl_days | no | T4: time-to-live days unless JIT |
+| jit_required | no | T4: Y if just-in-time |
+| justification_for_automatic | no | T3 Automatic: why automation is justified |
+| origin | yes | TopDown / Candidate:<id> / Imported |
+| supersedes_version_no | no | Previous version |
+| last_review_date | no | Informational only: the last completed review is derived from the approval, publication and review decisions |
+
+Role_Job_Functions
+
+| Column | Required | What to enter |
+| role_id | yes | Role |
+| version_no | yes | Role version |
+| job_function_id | yes | HR job function |
+| relation | yes | Primary / Contributing |
+
+Eligibility_Rules
+
+| Column | Required | What to enter |
+| rule_id | yes | Stable id |
+| role_id | yes | Role |
+| version_no | yes | Role version |
+| rule_group | yes | Same group = AND; groups are OR-ed |
+| attribute | yes | Static HR attribute only |
+| operator | yes | EQ / NE / IN / NOT_IN / UNDER |
+| value | yes | Value; IN / NOT_IN values separated by ; |
+| valid_from | no | ISO date |
+| valid_to | no | ISO date |
+
+Access_Profiles
+
+| Column | Required | What to enter |
+| profile_id | yes | Stable id |
+| version_no | yes | Profile version |
+| app_id | yes | One application per profile |
+| profile_name | yes | Name |
+| description | yes | Capability granted |
+| owner_party_id | yes | Application Owner |
+| origin | yes | TopDown / Candidate:<id> / Imported |
+
+Profile_Entitlements
+
+| Column | Required | What to enter |
+| profile_id | yes | Profile |
+| version_no | yes | Profile version |
+| app_id | yes | Application |
+| entitlement_key | yes | Entitlement key as in the source |
+| mandatory | yes | Y = required in reconciliation |
+| rationale | no | Why |
+
+Role_Profiles
+
+| Column | Required | What to enter |
+| role_id | yes | Role |
+| version_no | yes | Role version |
+| profile_id | yes | Access profile |
+| rationale | yes | Why |
+
+Rules in the same rule group must all hold; a person who meets any one group is eligible. The operator UNDER applies to organisation units only and includes the units below.
+
+SEGREGATION OF DUTIES AND EXCEPTIONS
+
+SoD_Functions
+
+| Column | Required | What to enter |
+| sod_function_id | yes | Stable id |
+| name | yes | Business capability |
+| description | no | Description |
+
+SoD_Function_Members
+
+| Column | Required | What to enter |
+| sod_function_id | yes | Function |
+| member_type | yes | Permission / Entitlement / Profile / Role |
+| member_ref | yes | Permission/Entitlement: APP:KEY; Profile id; Role id |
+
+SoD_Rules
+
+| Column | Required | What to enter |
+| sod_id | yes | Stable id |
+| name | yes | Rule name |
+| left_function_id | yes | Function A |
+| right_function_id | yes | Function B |
+| severity | yes | Critical / High / Medium |
+| regulatory_ref | no | Reference |
+| business_requirement_owner | yes | Business requirement owner |
+| rule_design_owner | yes | Rule design owner |
+| control_owner | yes | Control owner |
+| status | yes | Active / Inactive |
+
+SoD_Mitigations
+
+| Column | Required | What to enter |
+| mitigation_id | yes | Stable id |
+| sod_id | yes | Rule |
+| scope | yes | Identity / Role |
+| scope_id | yes | Person key or role id |
+| control_description | yes | Compensating control |
+| owner_party_id | yes | Owner |
+| valid_to | yes | ISO date |
+| evidence_ref | yes | Evidence |
+
+Exceptions
+
+| Column | Required | What to enter |
+| exception_id | yes | Stable id |
+| person_key | yes | HR person key |
+| app_id | no | Application |
+| entitlement_key | no | Entitlement key |
+| role_id | no | Or: role id |
+| justification | yes | Justification |
+| approver_party_id | yes | Approver of record |
+| valid_from | yes | ISO date |
+| valid_to | yes | ISO date |
+| evidence_ref | yes | Evidence |
+
+DECISIONS, KEPT AS HISTORY ONLY
+
+Reviewers can write down in these sheets what they decided in a workshop. Role Studio keeps those entries as history and never counts them as gate decisions: a gate decision is recorded in Role Studio by the person who holds the authority. See Approvals and publication [page rs.04.approvals-and-publication].
+
+Decisions
+
+| Column | Required | What to enter |
+| decision_id | yes | Stable id |
+| object_type | yes | ROLE |
+| object_id | yes | Role id |
+| object_version | yes | Role version |
+| gate | yes | G1-INIT ... G7-REVIEW, SUSPEND, REINSTATE, RETIRE |
+| outcome | yes | Pass / Fail / Approved / Rejected / ReturnForRevision / Opened |
+| decided_by_party_id | yes | Party |
+| acting_as_role | yes | Must be the accountable governance role |
+| decided_on | yes | ISO date |
+| evidence_ref | no | Ticket / signed document / IGA approval id |
+| evidence_sha256 | no | SHA-256 of the evidence |
+| approval_basis | yes | RecordedAttestation / ExternalAuthenticated |
+| package_id | no | Publish step: export package id |
+| notes | no | Notes |
+
+Candidate_Decisions
+
+| Column | Required | What to enter |
+| run_id | yes | Mining run id |
+| candidate_id | yes | Candidate |
+| decision | yes | AcceptAsProposal / MergeInto / Reject / Defer |
+| target_role_id | no | Role id |
+| decided_by_party_id | yes | Role Owner |
+| decided_on | yes | ISO date |
+| rationale | yes | Why |
+
+Recon_Decisions
+
+| Column | Required | What to enter |
+| item_key | yes | Reconciliation item key |
+| resolution | yes | Allowed resolution |
+| decided_by_party_id | yes | Validator |
+| acting_as_role | yes | Role Owner / Business Authority Owner / Application Owner |
+| decided_on | yes | ISO date |
+| evidence_ref | no | Evidence |
+| rationale | yes | Why |
+
+MAPPING TECHNICAL ROLES
+
+Map_Technical_Roles lists the technical roles and entitlements observed in the imported data. Its first columns are filled by Role Studio. To map a technical role into an access profile, fill the columns whose description starts with EDIT, usually by filtering the sheet and filling down.
+
+| Column | What it holds |
+| app_id | Application |
+| entitlement_key | Technical role / entitlement (observed) |
+| entitlement_type | Type |
+| description | Source description |
+| holders | Current holders |
+| profile_id | EDIT: access profile to map into |
+| version_no | EDIT: profile version (default 1) |
+| mandatory | EDIT: Y/N (default Y) |
+| rationale | EDIT: rationale |
+
+Related pages: Design Workbook [page rs.04.design-workbook], Business roles [page rs.04.business-roles], Access profiles [page rs.04.access-profiles], Responsibilities (governance register) [page rs.04.responsibilities], Deliverables of Role Studio on a Mac [page rs.01.macos-deliverables].

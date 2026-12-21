@@ -1,0 +1,26 @@
+Role Studio macOS
+=================
+Page id: rs.macos
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/macos.md
+Edition: Role Studio macOS
+Product version: 1.4.0
+Status: Accepted
+
+Role Studio macOS is the desktop edition. It opens in its own window, signs you in automatically as the local operator of the Mac and keeps all of your work on that computer. Nothing is sent to a server, and the application has no network service that other computers can reach.
+
+The desktop edition has no sign-in of its own: there is no Microsoft Entra ID, no single sign-on and no password. The person using the Mac account is signed in automatically as the local operator. Where Role Studio uses OneDrive, it only reads and writes the folder that OneDrive synchronises on the Mac, and it never signs in to Microsoft 365.
+
+For a pilot or a first engagement, begin with Start here [page rs.start-here], which takes you from installation to the deliverables, backup and troubleshooting. Documentation contents [page rs.contents-macos] lists every page with its stable page id.
+
+The pages below follow the order in which most people use the product. The first group gets you running; the second explains everyday work; the third is for reference when something does not behave as you expect.
+
+| Stage | Pages |
+| Decide whether it fits your work | Who Role Studio is for and which edition to choose [page rs.01.audiences-and-edition-choice], Practical use cases for IAM consultants [page rs.01.consultant-use-cases] |
+| Install and start | Install Role Studio on a Mac [page rs.02.macos-installation], First start on a Mac [page rs.03.first-start-macos], Version compatibility [page rs.10.compatibility] |
+| Learn with fictional data | Try Role Studio with demonstration data [page rs.03.demonstration-data], Understand the dashboard [page rs.03.understanding-the-dashboard] |
+| Work with your own data | Create a project [page rs.03.create-a-project], Import your first HR and access data [page rs.03.import-your-first-data], Run your first role analysis [page rs.03.first-role-analysis] |
+| Prepare extracts | Import file formats [page rs.05.import-file-formats], HR extracts [page rs.05.hr-extracts], SAP role extracts [page rs.05.sap-role-extracts] |
+| Reference | Navigation map [page rs.09.navigation-map], Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts] |
+| When something goes wrong | Start-up and service messages on a Mac [page rs.08.macos-start-up-messages], Log file and support information on a Mac [page rs.08.macos-log-file] |
+
+There is one user, the local operator, who does the role engineering. That user can turn a mining candidate into a local design role but cannot record gate decisions. Gate decisions are recorded by the governance parties the register makes accountable, with verifiable evidence, and validation and approval are never recorded by the role's designer. The OneDrive page, which browses OneDrive and document libraries with a Microsoft 365 sign-in, is not offered in the desktop edition. If OneDrive synchronises a folder on the Mac, Role Studio uses that folder as an ordinary folder on the Mac: the Imports page offers it as an import source, and Reports and publishing lists it first as a publication target and selects it. Anything published there is copied to Microsoft's cloud by OneDrive, so check the target before you publish (see Reports and publishing [page rs.04.reports-and-publishing]).

@@ -1,0 +1,78 @@
+IntentGate Role Studio documentation, plain text: Installation and deployment
+Section of llms-full.txt; the entry point is llms.txt.
+
+------------------------------------------------------------------------
+
+Install Role Studio on a Mac
+============================
+Page id: rs.02.macos-installation
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/02-installation-and-deployment/macos-installation.md
+Edition: Role Studio macOS
+Product version: 1.4.0
+Status: Accepted
+
+Role Studio macOS is delivered as a disk image that contains the application. Installing it takes a minute and needs no administrator rights beyond what your Mac normally asks for when you copy an application into the Applications folder.
+
+BEFORE YOU INSTALL
+
+You need a Mac with Apple silicon running macOS 11 Big Sur or later. The release is built for Apple silicon only; it is not offered for Intel-based Macs.
+
+Role Studio keeps its database on the Mac's internal storage, in your user Library. A database that is synchronised while it is in use can be damaged, so Role Studio refuses to start if the path of that folder contains the name of a known sync service: OneDrive, SharePoint, Dropbox, iCloud or CloudStorage. The check reads only the path and does not detect every synchronised folder. Keep the data folder outside iCloud Drive, Google Drive and any other synchronisation service. On a standard Mac this needs no action. If your organisation redirects the Library or uses folder synchronisation policies, ask IT to confirm that the folder described in Data folder and backup on a Mac [page rs.06.macos-data-folder-and-backup] stays local.
+
+Real workforce data may only be used in Role Studio once your organisation's security and privacy approvals are in place. Until then, use the demonstration data [page rs.03.demonstration-data].
+
+INSTALL THE APPLICATION
+
+The release consists of a disk image named IntentGate-Role-Studio-<version>-macos-arm64.dmg and a checksum file with the same name ending in .sha256. IntentGate provides both files to licensed customers.
+
+1. Optionally, check that the download is complete and unchanged. Open Terminal, go to the folder that holds both files and run shasum -a 256 IntentGate-Role-Studio-<version>-macos-arm64.dmg. The value printed must equal the value in the .sha256 file.
+2. Double-click the disk image. A window opens showing IntentGate Role Studio and a shortcut to the Applications folder.
+3. Drag IntentGate Role Studio onto the Applications shortcut.
+4. Eject the disk image, for example by dragging it to the Bin in the Dock.
+
+The application is signed with an Apple Developer ID and notarised by Apple, so macOS opens it without a warning about an unidentified developer. If your Mac nevertheless shows such a warning, do not override it: the copy may not be the released one. Download it again and compare the checksum.
+
+START IT FOR THE FIRST TIME
+
+Open IntentGate Role Studio from Applications, Launchpad, Spotlight or the Dock. A loading screen appears while the application starts its local service, and then the main window opens on My Work. You are signed in automatically as the local operator of the Mac; the account menu at the top right shows "Local operator". First start on a Mac [page rs.03.first-start-macos] explains the window and what to do next.
+
+In the menu bar the application is called IG Role Studio. To check which version is installed, choose IG Role Studio › About IG Role Studio. The panel names IntentGate Role Studio and the Desktop edition, and shows the version with its build number.
+
+Opening the application a second time brings the existing window to the front instead of starting another copy. If an earlier RBAC Workbench version is still running on the same data, Role Studio does not start and asks you to stop the other copy first; see Start-up and service messages on a Mac [page rs.08.macos-start-up-messages].
+
+REMOVE THE APPLICATION
+
+Quit Role Studio with Quit IG Role Studio (Command-Q), then move the application from Applications to the Bin. Your projects are not removed, because they live in the data folder rather than in the application. Installing Role Studio again later opens them unchanged. To remove your projects as well, delete the data folder after you have made any backup you need; Data folder and backup on a Mac [page rs.06.macos-data-folder-and-backup] gives its location.
+
+
+------------------------------------------------------------------------
+
+Upgrade Role Studio on a Mac
+============================
+Page id: rs.02.macos-upgrade
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/02-installation-and-deployment/macos-upgrade.md
+Edition: Role Studio macOS
+Product version: 1.4.0
+Status: Accepted
+
+Upgrading Role Studio on a Mac replaces the application and keeps your work. Projects live in the data folder, not in the application, and a new release opens the projects of the earlier ones unchanged, including projects created with earlier RBAC Workbench versions.
+
+Plan the upgrade for a moment when no import or report generation is running, and allow a few minutes. You need the disk image of the new release with its .sha256 file, a current backup of the data folder, and the same rights on the Mac as for installing the application in the Applications folder. Role Studio itself asks for no access role during an upgrade, because it is not running.
+
+UPGRADE
+
+1. Make a backup of the data folder as described in Data folder and backup on a Mac [page rs.06.macos-data-folder-and-backup]. The backup is your way back if anything goes wrong.
+2. Quit Role Studio: choose Stop Role Studio in the account menu, or Quit IG Role Studio (Command-Q). Quitting stops the local service, and everything you did is already saved.
+3. Obtain the new disk image and its .sha256 file, and check the checksum as for a first installation (see Install Role Studio on a Mac [page rs.02.macos-installation]).
+4. Open the disk image and drag IntentGate Role Studio onto the Applications shortcut. When Finder asks, choose Replace.
+5. Eject the disk image and open Role Studio.
+
+Role Studio opens on My Work with your projects. To confirm the new version, choose About IG Role Studio in the application menu, or look at the version shown at the bottom of the sidebar. The upgrade has worked when the new version is shown there and the project switcher lists the same projects as before, with their data.
+
+If the old copy is still running when you start the new one, Role Studio does not start and says that it is already running. Quit the other copy, then open Role Studio again. Start-up and service messages on a Mac [page rs.08.macos-start-up-messages] explains this and the other start-up messages.
+
+GOING BACK TO THE EARLIER RELEASE
+
+Going back to an earlier release is not part of the normal procedure. Clear it with IntentGate support (support@intentgate.app) before you do it. The dependable way back is to quit Role Studio, install the earlier release from its disk image, and restore the backup you made in step 1. Work you did after the upgrade is not in that backup.
+
+Related pages: Upgrade guidance [page rs.10.upgrade-guidance], Release notes [page rs.10.macos-1-4-0-release-notes], Data folder and backup on a Mac [page rs.06.macos-data-folder-and-backup].

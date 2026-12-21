@@ -1,0 +1,372 @@
+IntentGate Role Studio documentation, plain text: Getting started
+Section of llms-full.txt; the entry point is llms.txt.
+
+------------------------------------------------------------------------
+
+First start on a Mac
+====================
+Page id: rs.03.first-start-macos
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/03-getting-started/first-start-macos.md
+Edition: Role Studio macOS
+Product version: 1.4.0
+Status: Accepted
+
+When Role Studio opens, it starts a small service on your Mac that only the application window can talk to, and then shows the main window. There is no browser, no address bar and no sign-in dialog. You are signed in as the local operator: the person using this Mac account. That sign-in is a workstation sign-in and not a corporate identity, which is why the account menu at the top right says "Local operator". There is no Microsoft Entra ID or other single sign-on in the desktop edition, and Role Studio never signs in to Microsoft 365, also when it uses a folder that OneDrive synchronises on the Mac.
+
+[image: Getting Started guide window from the Help menu, scrolled to the sections Review, approve and report, Stop, and If something goes wrong (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/getting-started-guide-review-and-stop.png)]
+
+Figure: The Getting Started guide (Help menu).
+
+[image: Annotated screenshot of the Getting Started guide window, with 4 numbered callouts that the list below the figure explains (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/getting-started-guide-review-and-stop-annotated.png)]
+
+Figure: The Getting Started guide, annotated.
+
+1. Getting Started guide: Help › Getting Started, F1, opens this one-page guide inside the application.
+2. Review, approve and report: the first steps for decisions and reports.
+3. Stop: choose Quit, Command-Q, or Stop Role Studio in the account menu.
+4. If something goes wrong: what to do when the local service stops unexpectedly.
+
+The guide sums up governance responsibility mapping in one line: only Confirmed assignments count. That line is about who may decide. Only a confirmed assignment gives a party the scope to decide, and a new decision from anyone else is refused. A decision already on record from a party whose assignment is proposed or disputed still counts, but only provisionally, and the role cannot become production-ready until that assignment is confirmed. The full rules are on Responsibilities [page rs.04.responsibilities].
+
+THE WINDOW
+
+The sidebar on the left groups the pages by the kind of work they support. Home holds My Work and the Dashboard. Roles holds Business roles, Access profiles, Eligibility and Lifecycle simulation. Discovery holds Role mining and Technical roles. Assurance holds Access findings, Segregation of duties and Responsibilities. Data holds Imports and Data quality, and Outputs holds Reports & publishing, Reports for you and the Audit trail. The navigation map [page rs.09.navigation-map] describes every page and the few that are reached from elsewhere, such as Project & members from the project switcher.
+
+The toolbar at the top shows the title of the current page, the project switcher, a search field for the current page and the notifications bell. The footer of the sidebar names the edition and version, for example "IG Role Studio · macOS · 1.4.0".
+
+[image: Annotated screenshot of the main window, with the account menu open, with 8 numbered callouts that the list below the figure explains (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/account-menu-local-operator-annotated.png)]
+
+Figure: The main window, with the account menu open.
+
+1. Sidebar: groups the pages by the kind of work they support.
+2. Page title: the toolbar shows the title of the current page.
+3. Project switcher: Project & members is reached from it.
+4. Search field: searches the current page.
+5. Notifications bell: opens Notifications.
+6. Account menu: shows Local operator, a workstation sign-in and not a corporate identity.
+7. Stop Role Studio: stops Role Studio; your work is saved as you make it.
+8. Sidebar footer: names the edition and version.
+
+The window can be made as small as 1024 by 640 pixels. Below a width of 1280 pixels, the side panel that opens when you select a row in a table overlays the page instead of sitting beside it. You can hide the sidebar with View › Hide Sidebar (Control-Command-S) and show it again with the same command.
+
+The window has no separate title bar. Its close, minimise and zoom buttons sit at the top left, over the sidebar.
+
+Role Studio follows the appearance of your Mac and has no appearance setting of its own. To change it, open System Settings › Appearance and choose Light, Dark or Auto. The window changes at once, without a restart, and your work is not affected.
+
+WHAT TO DO FIRST
+
+A new installation opens on My Work, which is empty until there is work assigned to you. Two paths lead from here.
+
+If you want to learn the product before touching real data, open the Dashboard and choose Load demonstration data. Role Studio fills a project with the fictional company Northwind Appliances in about half a minute. Try Role Studio with demonstration data [page rs.03.demonstration-data] suggests a short tour.
+
+If you are ready to work with your own extracts, create a project [page rs.03.create-a-project] for them and then import your first data [page rs.03.import-your-first-data]. Keep real workforce data out of Role Studio until your organisation's security and privacy approvals are in place.
+
+Help › Getting Started (F1) opens a one-page guide inside the application with the same first steps.
+
+SAVING AND STOPPING
+
+Role Studio saves every change as you make it; there is no Save command for your work. To stop, choose Quit IG Role Studio (Command-Q) or Stop Role Studio in the account menu. The next time you open the application, your projects are there as you left them.
+
+If the local service stops unexpectedly, Role Studio restarts it and tells you with the message "The workbench was restarted". Repeat the action you were doing if it did not complete. If a large analysis keeps the window busy, Role Studio shows the message "IntentGate Role Studio is not responding" with the choices Wait and Reload. Waiting is usually right; Reload keeps all saved work. Other start-up messages are explained in Start-up and service messages on a Mac [page rs.08.macos-start-up-messages].
+
+
+------------------------------------------------------------------------
+
+Try Role Studio with demonstration data
+=======================================
+Page id: rs.03.demonstration-data
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/03-getting-started/demonstration-data.md
+Edition: Role Studio macOS
+Product version: 1.4.0
+Status: Accepted
+
+The quickest way to understand Role Studio is to see it working on a complete set of data. The desktop edition includes a generator for a fictional company, Northwind Appliances, with HR records, applications, accounts, entitlements and SAP roles. None of it describes a real person or system, so you can explore, change and delete it freely, and you can use it in training sessions and demonstrations.
+
+[image: Dashboard of the fictional Northwind Appliances demonstration project after the demonstration data was loaded, with the confirmation that 15 files and 38 roles were loaded (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/dashboard-demonstration-data-loaded.png)]
+
+Figure: The dashboard after loading the demonstration data (15 files, 38 roles).
+
+LOAD THE DATA
+
+The Load demonstration data button appears on the Dashboard of a project that is still empty, under the heading "Try it with fictional data". It loads into the project you are in, so give the demonstration its own project and keep your real extracts in another.
+
+1. Create a project for the demonstration, for example with the project id DEMO and the name "Northwind demonstration". Create a project [page rs.03.create-a-project] explains how.
+2. Open that project from the project switcher in the toolbar.
+3. Open the Dashboard. Because the project is empty, the page shows the starting steps and, below them, the Load demonstration data button.
+4. Choose Load demonstration data. After about half a minute Role Studio reports how many files and roles it loaded and reminds you that the data is fictional.
+
+From then on the toolbar marks the project as containing synthetic data, so it cannot be mistaken for a project with real extracts.
+
+The button is shown only to people who may import data and only in an empty project.
+
+A SHORT TOUR
+
+With the demonstration loaded, the Dashboard shows all four capabilities at once, which is the best way to see how they relate. A useful first pass takes about twenty minutes.
+
+Start on the Dashboard and look at What blocks production. It counts, for each readiness check, how many roles fail it, which tells you at a glance whether the gaps are in design, ownership or evidence. Then open Business roles and select a role to read its side panel, then open the role's page to see its eligibility rule, the access profiles it links and where it stands on the approval path. Eligibility shows the same design from the other direction, as job functions against roles.
+
+Next, open Role mining. The candidates there were found in the observed access of the fictional workforce, independently of the role design you just looked at. Select a candidate and compare its coverage and purity with the roles that already exist; the panel tells you when a candidate overlaps an existing role. Access findings then shows where intended and observed access disagree, and Segregation of duties shows the conflicts.
+
+Finally, open Responsibilities to see who is accountable for each domain and application, and Reports & publishing to generate one of the Excel reports. The page explains which report is meant for which audience.
+
+Understand the dashboard [page rs.03.understanding-the-dashboard] explains each part of the Dashboard in more detail.
+
+
+------------------------------------------------------------------------
+
+Create a project
+================
+Page id: rs.03.create-a-project
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/03-getting-started/create-a-project.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+A project is a self-contained piece of work. It keeps its own imported sources, role design, governance register, decisions, history, audit trail and results, and nothing in one project can see or change another. Use a separate project for each organisation you assess, for each clearly separate scope within an organisation, and for training with the demonstration data. Role Studio always has a primary project, which is where you start after installation.
+
+Projects are created and managed on the Project & members page. On a Mac you reach it from the project switcher in the toolbar (All projects and members), with Settings (Command-comma) in the application menu, or with File › Switch Project (Shift-Command-P). Creating a project needs the Workbench operator or IAM Product Owner access role; the local operator of the macOS edition is a Workbench operator.
+
+CREATE THE PROJECT
+
+1. Open Project & members and expand New project at the bottom of the page.
+2. Enter a project id. It must be 2 to 31 characters long, start with a letter or digit, and may contain letters, digits, hyphens and underscores; Role Studio stores it in capitals. Choose something you will recognise in reports, such as FY27-PILOT or NWA-ASSESSMENT. The id cannot be changed later.
+3. Enter a name, such as "Fiscal year 2027 pilot". The name is what the project switcher and the reports show.
+4. Optionally enter an organisation code of 2 to 20 characters, such as NWA, under the same character rules. If you leave it empty, the project id is used, so a project id of more than 20 characters needs an organisation code of its own. The organisation code appears in the names of generated files.
+5. Optionally enter an as-of date in the form 2026-11-30. It becomes the project's first evaluation date. If you leave it empty, today's date is used. A date that does not exist, such as 2026-02-30, is refused with "as-of date: enter a real date in the form YYYY-MM-DD" and no project is created.
+   In Role Studio macOS the field already holds today's date. Choose Calendar to pick another date, or type it in the form 2026-11-30.
+6. Choose Create project. Role Studio confirms with "Project … created - open it to import data", and the project appears in the list.
+7. Open the new project with the project switcher. Its Dashboard reports that the project is empty and offers the first steps.
+
+If the id is already in use, Role Studio refuses with "project … already exists" and creates nothing. An id or organisation code that does not meet the length and character rules is refused with a message that states the rule.
+
+THE EVALUATION DATE
+
+Eligibility, exceptions, the validity of governance responsibilities, readiness and reconciliation are all evaluated on the project's evaluation date rather than on the computer's date. That keeps results stable while you work through one set of extracts. When you import newer HR and access extracts, advance the evaluation date on Project & members and record why, for example "November HR and access extracts imported". The date only moves forward, and before it moves Role Studio records the evaluation at the current date, so earlier results stay explainable. Periodic review due dates are the exception: they are always evaluated on today's date.
+
+ARCHIVE A PROJECT
+
+When the work in a project is finished, archive it on Project & members. An archived project is read-only: you can still open it to inspect its data, results, membership history and audit evidence, but nothing can be changed until it is reactivated. Archiving keeps the record of an assessment intact without the risk of an accidental change.
+
+
+------------------------------------------------------------------------
+
+Import your first HR and access data
+====================================
+Page id: rs.03.import-your-first-data
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/03-getting-started/import-your-first-data.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+Role Studio works from extracts: CSV or Excel files exported from your HR system, your directories, your applications and SAP. It recognises the common kinds of extract, from job functions and workforce assignments to SAP role transactions, and detects which kind a file is from its column names. You do not need to rename columns to a fixed format, because Role Studio knows the usual column names of common sources and lets you map any others. Import file formats [page rs.05.import-file-formats] lists every kind with its required fields.
+
+Imports are designed so that you can repeat them. Every file is preserved read-only with its SHA-256 checksum, so you can always prove which data a result was based on. A re-import of a corrected or newer extract merges by each record's natural key: changed rows are updated and nothing is duplicated.
+
+On a Mac each file name, together with its worksheet, is one source. Importing the same file and worksheet again replaces only what that source delivered before: records it no longer contains are removed, including records whose rows are quarantined in it, and records from other files are kept. Give a corrected extract the same file name, or choose Replace on the worksheet screen to make one worksheet the complete content of its data type (see Merge or replace [page rs.04.imports#merge-or-replace]). Use a separate project for trial imports with small files.
+
+Rows that cannot be trusted, such as a row that lacks a required value, are kept in quarantine with the original row and the reason. Role Studio never corrects them silently; you fix them in the source and import again.
+
+A SENSIBLE ORDER
+
+Role Studio does not force an order, but results make sense sooner if the data that others refer to comes first. In a typical assessment of a manufacturing company that runs SAP and Microsoft Entra ID, an operator would import in this sequence:
+
+1. HR reference data: job functions, job codes, organisation units, legal entities and locations.
+2. HR workforce data: one row per worker, then the effective-dated job assignments.
+3. Applications and directories, then their entitlement catalogues, such as Entra ID groups and application roles.
+4. Accounts and the entitlements each account holds, such as group memberships.
+5. SAP extracts, each with the SAP system id, such as SAP-PRD: the role catalogue, composite role links, user assignments and, where you have them, authorisation values, transactions and organisational levels.
+
+With HR data alone you can already design roles and eligibility rules. With access data alone you can already run role mining. Reconciliation needs both.
+
+CHECK, THEN IMPORT
+
+Imports are done on the Imports page, which you reach from the sidebar under Data or with File › Import Files (Command-I). Importing needs the Workbench operator access role.
+
+In Role Studio macOS you import a workbook worksheet by worksheet:
+
+1. Under File (Excel or CSV), choose the extract in the file dialog and choose Read worksheets. Role Studio lists every worksheet with its rows, the data type it suggests and a status: Ready, Check columns, Choose type or Skip.
+2. Choose a worksheet. Confirm what it contains, and for each item Role Studio needs, the column that holds it. The first values of each column are shown next to it, so you can see whether the choice is right.
+3. For an SAP extract, enter the SAP system, for example SAP-PRD. SAP files do not carry it themselves, and the same role name can exist in several SAP systems.
+4. Choose Check all rows. Every row is checked with the import's own rules, and the result says how many rows can be imported and how many would be set aside for review, with the reasons.
+5. Choose Import this worksheet. Import is offered only after a check without problems for the same choices.
+
+Repeat this for each worksheet you need, and skip the others. The steps are described in detail on Imports [page rs.04.imports].
+
+WHEN A COLUMN HAS A DIFFERENT NAME
+
+In Role Studio macOS you choose the right column for the item on the worksheet screen, for example "Personnel No." for the Person key. Your choice is remembered and suggested again for the next file with the same columns.
+
+CHECK WHAT HAPPENED
+
+The Import history table on the Imports page records every import with its time, the person who imported it, the category, the SAP system, the file and sheet, the row counts and the first characters of the file's checksum. After each import Role Studio checks the role design against the new data again; if eligibility values, job functions, entitlements or owners in the design no longer exist in the data, the link above the history table takes you to the design issues on Business roles.
+
+Quarantined rows are listed on the Data quality [page rs.04.data-quality] page with the rule that rejected them. Row-level problems are reported with a rule code. A required field without a value is quarantined under DQ-IMP-001, two rows with the same identifier but different values under DQ-IMP-002, and a value that is not a valid date, number or Y/N flag under DQ-IMP-003 or DQ-IMP-004. An exact duplicate row is collapsed into one and noted as a minor finding (DQ-IMP-005).
+
+The Data quality page also shows each quarantined row as it was delivered.
+
+Some problems stop a table from being imported at all, and then nothing from that table is written:
+
+| Message | What to do |
+| several schemas fit; choose the category explicitly | Choose the data type or category yourself and check again. On a Mac this message appears only for a file imported from the OneDrive-synchronised folder, where the data type is detected automatically. Import the file with Import a workbook instead. |
+| no supported schema matched; map the columns (Source Mappings) or choose the category explicitly | Check the column names against Import file formats [page rs.05.import-file-formats], tell Role Studio which column holds each field, or choose the data type or category yourself. On a Mac this message appears only for a file imported from the OneDrive-synchronised folder, where the data type is detected automatically; Source Mappings is not a panel on the Mac. Import the file with Import a workbook instead. |
+| required fields not mapped: … | Tell Role Studio which column holds each field named in the message, then check again. On a Mac this message appears only for a file imported from the OneDrive-synchronised folder. Import the file with Import a workbook instead and choose the column for each item; there, Check all rows names each missing item as "Choose the column that holds the" followed by the item. |
+| SAP extracts do not carry the system id: specify the system (e.g. SAP-PRD) | Enter the SAP system id and import again. |
+
+Use synthetic data until your organisation's security and privacy approvals for real workforce data are in place.
+
+
+------------------------------------------------------------------------
+
+Run your first role analysis
+============================
+Page id: rs.03.first-role-analysis
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/03-getting-started/first-role-analysis.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+Role mining is usually the first analysis people run, because it needs nothing more than the access your applications already grant. It does not need a role catalogue, approved owners or even HR data, although HR attributes make the results much easier to interpret. As soon as a project contains application accounts and their entitlements, Role mining can show you which groups of people hold the same access and where individual access stands out.
+
+The analysis is deterministic and explainable. The same data always gives the same candidates, and each candidate states which group of people it is anchored on, how many of them hold the access and what that access is. Role mining recommends; it never creates or approves a role.
+
+OPEN THE ANALYSIS
+
+Open Role mining from the sidebar under Discovery, or with Command-4. If the page says "Import HR data or application accounts and entitlements first", the project does not yet contain HR or access data; see Import your first HR and access data [page rs.03.import-your-first-data]. Role mining is available to the Workbench operator and the IAM Product Owner, and to business role owners for their own domains.
+
+Role Studio runs the analysis when you open the page. The figures at the top give the number of candidates, how many are selected for review, the outlier findings, the sensitive entitlements and the limitations of this run. Run details shows the population the analysis covered.
+
+READ THE CANDIDATES
+
+The Candidates tab lists the patterns Role Studio found. Each row names the pattern in plain words, the anchor (the HR attribute and value the group shares, such as a job function or department), the number of people, the number of entitlements, the coverage and whether the candidate is selected for review. The column chooser adds rank, purity, over-provisioning, stability, overlaps with existing roles and internal segregation-of-duties conflicts.
+
+Select a row to open its side panel. The panel explains four measures in the product's own words:
+
+| Measure | What it tells you |
+| Coverage gain | The share of all observed access that the pattern's members hold through it. A high value means a role built on this pattern would explain a lot of existing access. |
+| Purity | The share of the members who belong to the anchoring group. Low purity means the pattern mixes people from different groups and may not be a natural role. |
+| Over-provisioning | The share of the access the anchoring group would receive but does not hold today. A high value means a role built on this pattern would grant more than people use now. |
+| Stability | How much the pattern stays the same when the group is resampled. 1.00 means unchanged; patterns that are not resampled show 1.00. |
+
+The panel also tells you when a candidate overlaps a business role that already exists, which is often the most useful finding: it suggests the existing role either already covers this access or should be compared with the pattern. Open full details shows the complete candidate on its own page.
+
+As an example, in a manufacturing company a candidate anchored on the job function "Production Planner" that covers several SAP planning roles and a shared plant-scheduling group, with high purity and low over-provisioning, is a strong basis for a functional business role. A candidate anchored on a department with low purity is more likely a mix of jobs and is better split before anyone designs a role from it.
+
+OUTLIERS, SENSITIVE ACCESS AND LIMITATIONS
+
+The Outliers tab lists people whose access differs from the people they are compared with. By default it shows only privileged or potentially excessive access, because those need attention first; Show all lists every outlier finding. Outliers are findings for review by the responsible application owner, not errors.
+
+Sensitive access lists privileged or sensitive entitlements and how they should be treated. They usually belong in specialist roles that are requested on demand rather than granted automatically.
+
+Limitations says what the analysis could not take into account. A common one is that accounts which could not be matched to exactly one person are excluded from mining; the message links to Data quality, where you can review the unmatched and ambiguous accounts. The same tab shows the peer groups used for comparison and the role explosion indicators, each with its status.
+
+WHAT COMES NEXT
+
+A candidate becomes a business role only as a draft that then passes the approval gates. Promote a mining candidate to a draft role [page rs.04.promote-a-candidate] describes who may do that in each edition. Role mining [page rs.04.role-mining] in the user manual describes every column and control of the page.
+
+
+------------------------------------------------------------------------
+
+Understand the dashboard
+========================
+Page id: rs.03.understanding-the-dashboard
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/03-getting-started/understanding-the-dashboard.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+The Dashboard answers one question for the whole project: how far is the role model, and what stands between it and production? Open it from the sidebar under Home or with Command-2. In an empty project it shows the first steps instead; see Try Role Studio with demonstration data [page rs.03.demonstration-data].
+
+[image: Dashboard of a new project headed Northwind Appliances demo is empty, before any data was imported, with step 1 Import extracts, step 2 Map responsibilities and the button to load the fictional demonstration data (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/dashboard-empty-project.png)]
+
+Figure: The dashboard of a new project. Every figure is empty until the first import.
+
+ROLE LIFECYCLE AND WHAT BLOCKS PRODUCTION
+
+The top of the page counts the business roles by where they stand. The groups are, in the product's own words: draft or requested; awaiting review (submitted for validation or validated, awaiting approval); approved, could not verify (the approval evidence has not been verified by an approved evidence system); approved, not production-ready (verified evidence, but other production checks still fail); production-ready (passes every production readiness check); and rejected, suspended or retired.
+
+The distinction between approved and production-ready matters. A role can have every approval it needs and still not be ready for an identity governance platform, for example because its owners are not confirmed or because people hold access that the role cannot explain. What blocks production lists the readiness checks with the number of roles that fail each one. A role can fail several. The checks are:
+
+| Check | A role fails it when |
+| Governance gates | its approval gates are not yet complete |
+| Segregation of duties | it has a blocking segregation-of-duties conflict |
+| Reconciliation | open access differences remain |
+| Owners | its accountable owners are not confirmed |
+| Evidence | its approval evidence has not been verified |
+| References | entitlements it uses are missing from the catalogue |
+| Tier | its tier and assignment rules are not met |
+| Design | it has blocking design issues |
+
+Unverified evidence is shown in red because it is not a modelling issue: it needs an approved evidence system, an external prerequisite that your organisation provides. Until such a system is connected, production publication fails closed, and the Dashboard says so: no role can be published as production-ready while its approval evidence cannot be verified. Design, ownership and reconciliation work can and should continue in the meantime.
+
+THE FOUR CAPABILITIES
+
+Below the lifecycle, one panel per capability shows its own state, and each panel works on its own.
+
+Role engineering shows the number of business roles, how many people are covered by roles, how many hold two or more, the number of intended assignments and the design blockers. Role mining shows the candidates (recommendations only), how many are selected for review, the population analysed, the outlier findings and the limitations. Reconciliation shows the role-model coverage and splits observed access into expected and observed, observed but not justified, and required but missing, with the number still unresolved. It needs both intended and observed access. Governance shows role-governance accountability and identity lifecycle (joiner, mover, leaver) accountability, the number of roles that are governance-ready, and the responsibilities that are unassigned, conflicting or unconfirmed.
+
+A data strip summarises the identities, entitlements and account assignments in the project, the data confidence and the number of quarantined rows, with a link to Data quality.
+
+DECISIONS AND REPORTS FOR YOU
+
+If decisions are waiting for you, or for the governance register as a whole, the Dashboard lists them with a link to the object where the decision is recorded. An item on the Dashboard never records a decision itself; you decide on the role or finding it opens. My Work shows the same items in full; see My Work [page rs.04.my-work].
+
+The detailed readiness of each role is on Business roles [page rs.04.business-roles] and on each role's page. For management reporting, the readiness dashboard workbook on Reports and publishing [page rs.04.reports-and-publishing] contains the same figures.
+
+
+------------------------------------------------------------------------
+
+Run a role engineering pilot on a Mac
+=====================================
+Page id: rs.03.macos-pilot-guide
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/03-getting-started/macos-pilot-guide.md
+Edition: Role Studio macOS
+Product version: 1.4.0
+Status: Accepted
+
+A pilot shows an organisation, on its own data, what a role model for its people would look like and how far its current access is from it. With Role Studio macOS one consultant or role engineer runs the pilot on one Mac: the organisation delivers HR and access extracts, the role engineer analyses them and designs the roles, and the organisation's role owners review the result. This page gives the whole course of such a pilot and points to the page that explains each step in detail. The people involved are the role engineer, who works in Role Studio as its local operator, and on the organisation's side the HR and application owners who deliver the data and the role owners who review the design.
+
+BEFORE THE PILOT STARTS
+
+Agree with the organisation which extracts it delivers, on which date, and through which channel. Prepare HR and access data for a Mac project [page rs.05.macos-data-preparation] gives the minimum data set and a checklist to send to the people who produce the extracts. Agree as well which deliverables the pilot ends with; Deliverables of Role Studio on a Mac [page rs.01.macos-deliverables] lists them.
+
+Before you import the organisation's real data, put in place what Security and privacy on a Mac [page rs.07.macos-security-and-privacy] describes, and create one folder for the extracts outside every synchronised location. The Imports page reminds you of this with the line "Synthetic data only until security and privacy approval for real data exists."
+
+START, STOP AND WHERE THE WORK IS KEPT
+
+Open IntentGate Role Studio from the Applications folder. It signs you in as the local operator of the Mac and opens on My Work; First start on a Mac [page rs.03.first-start-macos] describes the first start. To stop, choose Stop Role Studio in the account menu at the top right, or Quit IG Role Studio (Command-Q) in the application menu. Everything you did is saved as you work, so stopping loses nothing, and the next start opens the project you opened last.
+
+All projects, imported originals, results and the log are kept in the data folder ~/Library/Application Support/RBAC Workbench, which File › Open Data Folder opens. Published reports go to ~/Documents/RBAC Workbench, and downloads to your Downloads folder. Data folder and backup on a Mac [page rs.06.macos-data-folder-and-backup] explains the folder and how to back it up; back it up at the end of each pilot day.
+
+THE COURSE OF THE PILOT
+
+1. Create a project for the pilot on Project & members, with the organisation's code and, as as-of date, the date of the extracts, so that the evaluation date matches the data. Use another project for any trial import. See Create a project [page rs.03.create-a-project].
+2. Import the extracts on Imports. Choose a file and Read worksheets. For each worksheet, confirm what it contains and which column holds each item, choose Check all rows, and import when the check shows no problems. Import the HR catalogues first, then workers and assignments, then the access data. The three sub-steps, Read worksheets, the column for each item (column mapping) and Check all rows, are described step by step on Imports [page rs.04.imports]. See Import your first HR and access data [page rs.03.import-your-first-data] and Import field reference [page rs.05.macos-import-field-reference].
+3. Check data quality. Resolve blockers with the data's owners, and look at unmatched accounts before you mine, because role mining leaves them out. Corrected extracts are imported again as complete files. See Data quality [page rs.04.data-quality].
+4. Mine for candidates on Role mining. Read each candidate's measures and the limitations of the run, and promote the candidates you want to work with to local design roles. A promoted role starts in status Requested, which is not an approval. See Run your first role analysis [page rs.03.first-role-analysis] and Promote a candidate [page rs.04.promote-a-candidate].
+5. Design the roles on Business roles, Access profiles and Technical roles: eligibility rules, linked access profiles, tiers and owners. Map responsibilities on Responsibilities so that the deliverables name the organisation's owners. See Business roles [page rs.04.business-roles] and Responsibilities (governance register) [page rs.04.responsibilities].
+6. Validate the design until the numbers settle: no open design issue of severity Blocker or Major, the access findings reviewed on the basis Current design, no blocking segregation-of-duties finding inside a role, and the Eligibility page showing each job function on the roles you intend. Run joiners, movers and leavers on Lifecycle simulation for people in the main job functions. See Access findings [page rs.04.access-findings] and Lifecycle simulation [page rs.04.lifecycle-simulation].
+7. Review with the organisation. Generate the owner review packages, or download the Design Workbook for a workshop. Apply agreed changes in Role Studio, or through the workbook in one sitting.
+8. Produce the deliverables on Reports and publishing: the Excel reports on the basis Current design, the IGA package with the scope all current roles (draft), and the Design Workbook if agreed. Publish to This computer, never to a synchronised target unless agreed, and hand the files over through the agreed channel. See Reports and publishing [page rs.04.reports-and-publishing].
+
+Worked example: a joiner and a mover [page rs.04.example-joiner-and-mover] follows one person through steps 5 and 6 in the demonstration data, which is a safe way to rehearse the pilot first.
+
+WHAT A PILOT ON ONE MAC CAN AND CANNOT DELIVER
+
+A pilot on a Mac delivers a reviewed role design, not approved roles. The local operator is not mapped to a governance party, and gate decisions need the party that the register makes accountable and an approver other than the designer, so no approval is recorded on the Mac. For the same reason, and because no approved evidence system is connected, the IGA package is always marked "DRAFT - not for production configuration". The organisation's own approvers decide on the design afterwards. Nothing is changed in the organisation's systems: access findings, simulations and the package are records and files only.
+
+Plan around these points as well:
+
+- There is no action that deletes a single project; projects can only be archived.
+- If OneDrive synchronises a folder on the Mac, Reports and publishing lists a OneDrive target first and selects it. Change the target before you publish.
+- Accounts are matched to people by person key, alias and override only. Deliver other identifiers as aliases.
+- Role Studio macOS does not pseudonymise data on import, and advanced role mining is not part of this release.
+
+Known limitations [page rs.10.known-limitations] lists the rest.
+
+UPGRADE DURING A PILOT, AND THE END OF THE PILOT
+
+If a new release arrives during the pilot, back up the data folder first and follow Upgrade Role Studio on a Mac [page rs.02.macos-upgrade]; the projects are kept. If Role Studio does not start, or stops while you work, Start-up and service messages on a Mac [page rs.08.macos-start-up-messages] explains each message, and Common errors in the application [page rs.08.common-errors] the messages on the pages.
+
+At the end of the pilot, hand over or delete the data as agreed with the organisation. Archive the project first if the agreement requires you to keep the evidence for a time. To delete, quit Role Studio and delete the RBAC Workbench data folder, the project's folder under ~/Documents/RBAC Workbench, the extracts folder, the reports in Downloads and every backup copy, including Time Machine backups that contain them. Because there is no deletion of a single project, delete the data folder only when no other project in it is still needed. Role Studio creates a new, empty data folder the next time it starts. Record what you deleted and when, if the agreement asks for it.
+
+Related pages: Data folder and backup on a Mac [page rs.06.macos-data-folder-and-backup], Deliverables of Role Studio on a Mac [page rs.01.macos-deliverables], Known limitations [page rs.10.known-limitations], Consultant use cases [page rs.01.consultant-use-cases].

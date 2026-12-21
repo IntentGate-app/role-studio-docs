@@ -1,0 +1,908 @@
+IntentGate Role Studio documentation, plain text: User manual (2 of 2)
+Section of llms-full.txt; the entry point is llms.txt.
+
+------------------------------------------------------------------------
+
+Responsibilities (governance register)
+======================================
+Page id: rs.04.responsibilities
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/responsibilities.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+Responsibilities is where an organisation says who is accountable for what. Every approval gate, every validation of an access finding and every periodic review in Role Studio is decided by a governance role, such as the Business Authority Owner or the Application Owner, and the governance register on this page binds those governance roles to named parties for each business domain, application or role. Role Studio resolves every decision against this register. A person who is not named here cannot decide, whatever their job title.
+
+This part of Role Studio works without any HR or access data. Many organisations start here, because a role model without confirmed owners cannot be approved, and naming owners usually takes longer than designing roles.
+
+Open the page from the sidebar under Assurance. Every access role can see it. Workbench operators and the IAM Product Owner maintain the register, the parties and the mapping of sign-ins to parties.
+
+[image: Governance responsibility mapping page with fictional demonstration data: accountability figures (76.4% role governance, 69.2% JMLR, 3 unassigned, 5 conflicting, 9 unconfirmed), the Activity coverage filters, and a table of activities with their governance role and resolution (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/responsibilities-governance-mapping.png)]
+
+Figure: Governance responsibility mapping.
+
+[image: Annotated screenshot of the Responsibilities page, with 4 numbered callouts that the list below the figure explains (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/responsibilities-governance-mapping-annotated.png)]
+
+Figure: Governance responsibility mapping, annotated.
+
+1. Accountability figures: calculated from the activity coverage table.
+2. Activity coverage: one row per activity, governance role and scope.
+3. Filter: by process, domain, responsibility space, actor and what to show.
+4. Status: Confirmed, Proposed, Vacant, Disputed, Missing or in conflict.
+
+HOW THE REGISTER WORKS
+
+The framework behind Role Studio defines the governance roles and the activities each one is responsible, accountable, consulted or informed for, in two processes: role governance (the approval gates of a business role) and the identity lifecycle (joiner, mover, leaver and rejoiner). Each governance role belongs to a responsibility space, such as the HR space, the business authority space or the access and entitlement space. These definitions are loaded unchanged; what you maintain is who fills each governance role.
+
+A register entry binds a governance role to a party for a scope: the whole organisation, one business domain, one application or one role. Each entry has a status:
+
+| Status | Counts for decisions? |
+| Confirmed | Yes. Confirming needs an evidence reference, such as the minutes or ticket in which the person accepted the responsibility |
+| Proposed | Provisionally. The decision counts, but it is marked provisional, and the role cannot become production-ready until the entry is confirmed |
+| Vacant | No. Nobody holds the responsibility |
+| Disputed | Provisionally, as for Proposed. The proposed party does not accept it, or two parties claim it |
+| Retired | No. The entry is no longer in use |
+
+If no current entry applies, the responsibility is missing, and if the register resolves two different parties for the same responsibility and scope, it is a conflict. Decisions do not count in either case. When you record a new gate decision in Role Studio, your entry must be confirmed, otherwise the decision is refused. A decision already on record whose decider resolves to a proposed or disputed entry counts provisionally, as described above.
+
+Proposed, disputed, vacant, missing or conflicting accountability is shown on this page and on the Dashboard, and it blocks the roles concerned from becoming production-ready.
+
+HOW THE ACCOUNTABILITY FIGURES ARE CALCULATED
+
+The figures at the top of the page come from the activity coverage table. Each row of that table is one activity of the framework, one governance role that the framework makes responsible, accountable, consulted or informed for it, and one scope: the whole organisation or a business domain. For a governance role that is assigned per business domain, the organisation-wide row is not counted. Role-governance accountability takes the rows of the role governance process in which the governance role is accountable, and gives the percentage of them that the register resolves to a confirmed entry, rounded to one decimal. For the Application Owner, entries made per application also count. Identity lifecycle (JMLR) accountability is calculated the same way for the joiner, mover, leaver and rejoiner activities, over the organisation-wide level and the domains that have identity lifecycle entries. A proposed, disputed, vacant, missing or conflicting row lowers the figure. The figure is shown as a warning until it reaches 100%.
+
+MAINTAIN THE REGISTER
+
+The page shows activity coverage (filtered by process, domain, responsibility space, actor and what to show), the outstanding decisions, the accountability resolved for each role by domain and application scope, and the current version of every register entry.
+
+To add or change an entry:
+
+1. In the register form, choose the governance role, the process and the activity.
+2. Choose the scope and enter the domain, or the application or role id, that it applies to, such as MFG for the manufacturing domain.
+3. Choose the party.
+4. Choose the status. To confirm, enter the evidence reference.
+5. Optionally enter the decision authority, limits, a substitute and the date until which the substitute may act, such as 2026-12-31, and a note.
+6. Choose Save as new version.
+
+Every change is saved as a new version; the previous version stays in the history. If someone changed the entry after you opened the form, the save is refused as a conflict and nothing is overwritten.
+
+GOVERNANCE PARTIES
+
+Parties are the people, teams and functions that can hold responsibilities. To add one, enter a party id such as PTY-ROLE-OWNER-MFG, a name, a type and optionally an external reference, and choose Add party. Add a party when a new owner, reviewer or team takes part.
+
+A party is never deleted, because its decisions and history keep referring to it. When its responsibilities have moved to someone else, choose Deactivate. You cannot deactivate the party you are mapped to yourself.
+
+MAP SIGN-INS TO PARTIES
+
+A signed-in person exercises governance authority only through the party their sign-in is mapped to. Operators and the IAM Product Owner maintain the mapping under identity mapping: enter the sign-in subject and tenant exactly as they are shown on the person's My access page, choose the party, enter the approval evidence for the mapping and choose Map principal. Every mapping is audited.
+
+Nobody can map their own sign-in. That would let a person give themselves decision rights, and Role Studio refuses it at the point of action. On a Mac this means the local operator stays unmapped, so gate decisions and validations are not listed for that sign-in on My Work.
+
+The register integrity section reports problems in the register itself, such as conflicting entries, and the actors and responsibility spaces sections list who holds what.
+
+As an example, at a manufacturer the IAM Product Owner proposes the head of production as Business Authority Owner for the domain MFG, records the meeting in which the head of production accepted the role as evidence and confirms the entry. The SAP basis lead becomes the Application Owner for the SAP production system.
+
+Related pages: My Work [page rs.04.my-work], Approvals and publication readiness [page rs.04.approvals-and-publication], Access findings (reconciliation) [page rs.04.access-findings], My access [page rs.04.my-access].
+
+
+------------------------------------------------------------------------
+
+Approvals and publication readiness
+===================================
+Page id: rs.04.approvals-and-publication
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/approvals-and-publication.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+Every business role in Role Studio passes a fixed approval path before it can be published, and every decision on that path is recorded with who made it, in which governance role, on which evidence. This page explains the path, who may decide each step, which decisions count, and why approval alone does not make a role production-ready. The decisions themselves are recorded on each role's page; see Role page: definition, versions and gate decisions [page rs.04.role-detail].
+
+THE APPROVAL PATH
+
+| Step | Decided by | Positive outcome | Role status afterwards |
+| Initiate | Business Authority Owner | Approved | Draft |
+| Discover | Role Owner | Pass | In Design |
+| Design | Role Owner | Pass | Submitted |
+| Validate | Risk and Compliance Owner | Pass | Validated |
+| Approve | Business Authority Owner | Approved | Approved |
+| Publish | Role Owner | Pass | Published |
+| Review | Business Authority Owner | Pass or Opened | Under Review |
+
+A new role, or a new version of a role, starts in status Requested. The steps are taken in order. Negative outcomes are Fail, Rejected and ReturnForRevision. The Business Authority Owner also decides whether a published role is suspended, reinstated or retired.
+
+Who fills each governance role is not set in the role itself. Role Studio resolves it from the governance register for the role's business domain, so the Role Owner of a finance role and of a manufacturing role can be different people. See Responsibilities (governance register) [page rs.04.responsibilities].
+
+WHICH DECISIONS COUNT
+
+Role Studio counts a decision only when all of these hold. The decision was recorded by a signed-in person. That person's sign-in is mapped to a governance party, and the register resolves that party as accountable for this step in this domain, or as its named substitute within the substitution period. The steps before it have been passed. The person did not design this version of the role, for the Validate and Approve steps. The design checks the step depends on pass.
+
+A decision that does not meet these conditions is still kept, as history, with the reason it does not count: imported without a signed-in decision maker, segregation of duties, out of order, not the accountable role, not authorised in the register, or design checks failing. Approvals typed into a Design Workbook, or arriving in an imported spreadsheet, are kept as history only. An "approved" column in Excel never approves a role.
+
+If a gate stays open although a decision was recorded, open the role page: it lists the decision with the reason it does not count, such as out of order or not the accountable role, and it shows who decides the step.
+
+A decision by a party whose register entry is still proposed rather than confirmed counts provisionally. Provisional decisions block production publication until the owner is confirmed.
+
+Every recorded decision goes into an append-only decision log in which each record is chained to the previous one by its hash. The role page and the audit trail report whether the chain is intact, so a record that was altered, removed or reordered afterwards is detected.
+
+EVIDENCE
+
+A decision can carry an evidence reference from an approved system, such as the number of a change in your ITSM system, and the SHA-256 of that evidence. When it is recorded, the evidence is pending verification. For a production approval the evidence has to be verified by an approved evidence system that your organisation has connected to Role Studio. Operators and the IAM Product Owner run the verification with Verify evidence on Reports and publishing.
+
+As long as no approved evidence system is connected, no evidence can be verified and production publication fails closed: the Dashboard and the role pages say so, and no role becomes production-ready. Design, ownership, validation and approval work continue in the meantime; only the last check stays open.
+
+PRODUCTION READINESS AND PUBLICATION
+
+A role becomes production-ready only when it passes every readiness check, not just the gates. The checks are: approved through every gate; no blocking segregation-of-duties finding; reconciliation within tolerance; governance owners in place; validation and approval evidence verified; all entitlements in the catalogue; tier and assignment method consistent; and no blocking design issue. Each role page lists the checks with Pass, Fail or Not applicable, and the Dashboard counts the roles failing each one.
+
+Publication means handing the roles to the identity governance platform that will provision them. On Reports and publishing, an operator builds the vendor-neutral IGA package with either all current roles, as a draft package for review, or production-ready roles only. Only roles that pass every readiness check can be in a production package. The Publish step is then recorded on each role, with the package id, by its Role Owner. See Reports and publishing [page rs.04.reports-and-publishing].
+
+Each governed role version has a review frequency in months, set on the role page (12 by default). Role Studio derives when the next review is due from the last completed approval, publication or review of that version, and shows due and overdue reviews on My Work. Due dates are evaluated on today's date. The review is recorded as the Review step on the role page by the Business Authority Owner.
+
+DECISIONS ON A MAC
+
+On a Mac the local operator designs roles and promotes candidates but does not record gate decisions: the sign-in is not mapped to a governance party, and it cannot map itself. The role page shows the approval path, the readiness checks and who decides each step, with the decision form disabled and the reason stated. Decisions present in a Design Workbook that is applied on the Mac are kept as history only and do not count.
+
+Related pages: Role page: definition, versions and gate decisions [page rs.04.role-detail], Responsibilities (governance register) [page rs.04.responsibilities], My Work [page rs.04.my-work], Audit trail [page rs.04.audit-trail].
+
+
+------------------------------------------------------------------------
+
+Imports
+=======
+Page id: rs.04.imports
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/imports.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+Imports is where data enters a project. You bring in HR extracts, directory and application extracts, and SAP role extracts as CSV or Excel files. Role Studio recognises what each file contains, checks every row, and keeps the original file as evidence. Every analysis in Role Studio works on what has been imported here, so this is usually the first page you use in a new project and the page you return to whenever a source system delivers a newer extract.
+
+Open it from the sidebar under Data, with Command-6, from Go › Imports, or with File › Import Files (Command-I). The page needs the Workbench operator access role. On a Mac the local operator holds it.
+
+BEFORE YOU START
+
+Open the project you want to fill: each project keeps its own data, and an import goes into the project that is open. Prepare complete extracts as CSV or Excel files with one header row in which each column name appears once and no title row above it; Import file formats [page rs.05.import-file-formats] describes what each extract must contain. Use real workforce data only once your organisation's security and privacy approvals are in place.
+
+On a Mac, Prepare HR and access data for a Mac project [page rs.05.macos-data-preparation] takes you through the preparation step by step.
+
+IMPORT A WORKBOOK, WORKSHEET BY WORKSHEET
+
+In Role Studio macOS the Imports page opens with Import a workbook. You choose one file, see every worksheet in it, confirm what each worksheet contains and which column holds each item, let Role Studio check every row, and then import the worksheets you want. Nothing is imported until you choose Import.
+
+Screenshot pending update: there is no screenshot of this screen yet. On a Mac the page shows, from top to bottom:
+
+1. The heading Imports and source mappings, with a short introduction.
+2. The panel Import a workbook, with the line "Step 1: choose a file. Step 2: check what each worksheet contains and which column holds each item. Step 3: import. Nothing is imported until you choose Import.", the field File (Excel or CSV) and the button Read worksheets.
+3. After Read worksheets, two columns inside that panel. On the left, "Worksheets in" followed by the file name and the number of worksheets, then one line per worksheet: its name, its number of rows and the suggested data type, with the status label on the right. Under the list: "Every worksheet is listed. Choose one to check it." On the right, for the chosen worksheet: What does the worksheet "name" contain?, the data type list, an SAP system field for SAP data types, a short description of the data type, and a table with the columns Role Studio needs, Column in your worksheet and First values, with a label at the end of each row: OK, Required, Optional or Used twice. Under the table is the Import mode list, with Merge with earlier imports (default) selected, then the buttons Check all rows, Import this worksheet and Skip this worksheet, and a line that begins "Import is available after a check without problems."
+4. Import from OneDrive / document library, only when OneDrive synchronises a folder on the Mac.
+5. Side by side, Remembered column choices and Design Workbook (offline review and bulk edit).
+6. Import history (provenance), and at the bottom Data types Role Studio can import.
+
+Check two things before you import: every required item has a column with the label OK, and no column is marked Used twice.
+
+1. Under File (Excel or CSV), choose a file. The file dialog offers .csv, .txt, .xlsx and .xlsm files. Choose Read worksheets.
+2. The worksheet list, headed with the name of your file, shows every worksheet with its number of rows, the data type Role Studio suggests, and a status:
+   - Ready: Role Studio recognised the data type and found every required column.
+   - Check columns: a data type is suggested, or none was found, and you need to confirm it and the columns. The line under the name says how many required columns were found, for example "3 of 4 required columns found".
+   - Choose type: the worksheet fits two data types almost equally well. Choose the right one.
+   - Skip: the worksheet has no data table, for example a cover sheet with instructions.
+3. Choose a worksheet in the list. Under What does the worksheet contain?, the data type is preselected when Role Studio suggests one. The list starts with the group Suggested, followed by All data types. A short description of the chosen type appears under the list.
+4. The table shows, for each item Role Studio needs, the column in your worksheet and the first values from that column. Required items are marked with an asterisk. Suggested columns are preselected and marked "suggested". Change a column in its drop-down list when the suggestion is wrong, or choose "Not in this file" for an optional item your file does not have. A column chosen for two items is marked "Used twice".
+5. For an SAP extract, enter the SAP system the extract comes from, for example SAP-PRD. Use the same name every time you import from the same system.
+6. Choose Check all rows. Role Studio checks every row of the worksheet with the same rules as the import, not only the first rows on screen. If something must be fixed first, a box lists it, for example "Choose the column that holds the Job function code." Otherwise the result reads, for example, "Checked all 1,200 rows: 1,199 can be imported, 1 would be set aside for review", followed by the reasons. If none of the rows can be imported, the box reads "None of the N rows can be imported. Correct them in the file and check again." with the most frequent reasons, and if the worksheet has a header row but no data rows, it reads "This worksheet has no data rows to import." In both cases Import this worksheet stays unavailable.
+7. Under Import mode, keep Merge with earlier imports (default) unless you want this worksheet to replace everything imported earlier for its data type (see Merge or replace below). To replace, choose Replace earlier imports of this data type: a box names the data type (and the SAP system) and, after Check all rows, lists every earlier import that would be replaced, with its file, worksheet, date and number of rows. Tick "I confirm: replace ... with this worksheet" to confirm. Changing the mode, or any choice that needs a new check, clears the confirmation.
+8. Choose Import this worksheet. The button is available only after a check without problems, for exactly the choices you checked, and with Replace only after you confirm; if you change the data type, a column or the SAP system, check again. The result reads, for example, "Imported "Job codes" (merge): 1200 rows read, 1199 accepted, 1 set aside for review (Data quality); 1199 added, 0 updated, 0 removed." The worksheet's status changes to Imported.
+9. Choose the next worksheet, or Skip this worksheet for one you do not want to import.
+
+Rows set aside for review are kept with their reason on Data quality [page rs.04.data-quality]. Correct them in the source and import again.
+
+Your confirmed column choices are remembered. They are suggested again for the next file with the same columns, and you can change them on each import. The panel Remembered column choices, lower on the page, lists them by data type in business terms.
+
+IMPORT
+
+Rows that cannot be trusted are quarantined, not corrected. A row with an empty required field, an unreadable date or a key that appears twice with different values is kept with its reason and shown on Data quality [page rs.04.data-quality]. Correct the source and import again.
+
+MERGE OR REPLACE
+
+Every import merges unless you explicitly choose to replace.
+
+- Merge (the default, on every import path). Each file, and each worksheet of a workbook, is one source. A re-import of the same file and worksheet replaces only what that source delivered before: changed records are updated, records no longer in it are removed, and nothing is duplicated. Records that other files delivered for the same data type are kept. A record that two sources deliver identically is kept once (DQ-IMP-012, Minor). A record that another source already delivered with different values is not imported; the existing record is kept and both sources are named on Data quality [page rs.04.data-quality] (DQ-IMP-013, Blocker). Nothing of such a row is stored. When a source no longer delivers a record and another source exists for the data type, the record is named on Data quality (DQ-IMP-014, Minor); re-import the other source if it also delivers that record.
+- Replace (worksheet screen only, explicit and confirmed). The worksheet becomes the complete content of its data type, and for SAP extracts of that SAP system: every record of the earlier imports listed in the confirmation box is removed unless the worksheet delivers it again. Other data types, and the same data type for another SAP system, are not touched. Role Studio refuses a replacement that is not confirmed, has no scope, or whose scope changed after you checked (for example because another import ran); nothing is imported or replaced then, and you check again.
+
+Rows that are quarantined in the new file count as missing for their own source, so their earlier records from that source are removed as well. Every step is recorded in the import history and the audit trail. The audit record of each import names who imported, when, the mode, the data type and system, the earlier imports it superseded and the counts added, updated, unchanged and removed.
+
+Suppose the monthly workers extract from the HR system contains three new joiners, four people whose job changed and two fewer leavers than last month's file. Imported over the previous file, the result line reads +3 ~4 for the joiners and movers and -2 for the leavers, and everyone else is counted as unchanged.
+
+IMPORT FROM A ONEDRIVE-SYNCHRONISED FOLDER
+
+If OneDrive synchronises a folder on your Mac, the Imports page shows a second panel, Import from OneDrive / document library, below the import form. Role Studio reads the files from that folder on the Mac; it does not sign in to Microsoft 365. Without OneDrive on the Mac the panel is not shown.
+
+1. Under Source, the OneDrive folder is listed by its folder name, for example "OneDrive (OneDrive-Contoso)".
+2. Under Folder, enter a folder inside your OneDrive folder, for example RBAC Workbench/inputs, and choose Open. The panel lists the subfolders and the .csv, .txt, .tsv, .xlsx and .xlsm files in it, with their size and modification time. Choose a subfolder to open it, or (up) to go back.
+3. For an SAP extract, enter the SAP system id next to the file, for example SAP-PRD.
+4. Choose Import next to the file. There is no Inspect step and the category is always detected automatically. The result line gives, for each table, the category and the accepted and quarantined row counts.
+
+The file goes through the same import as the form above: its SHA-256 is recorded in the audit trail and the original is kept read-only. Every import here merges, as with the form: a re-import of the same file updates what that file delivered before, removes the records it no longer contains and keeps the records of other files. Replace is offered only on the worksheet screen. Import a file here only when you know what it contains; to check a file first, open it with Read worksheets and Check all rows in the import form above.
+
+MAP COLUMNS THAT ROLE STUDIO DOES NOT RECOGNISE
+
+In Role Studio macOS you choose the column for each item on the worksheet screen (see above). Remembered column choices lists the choices you confirmed, by data type and item in business terms; they are suggested again for the next file with the same columns.
+
+IMPORT HISTORY AND SUPPORTED SCHEMAS
+
+The import history lists every import with the time, who imported it, the category, the SAP system, the file and sheet, the row counts, the first characters of the file's SHA-256 checksum, and whether the batch is still active. After an import, references in the role design are checked again. If roles or profiles now refer to entitlements, accounts or SAP roles that are no longer present, the link above the history takes you to the design issues on Business roles [page rs.04.business-roles].
+
+Data types Role Studio can import, at the bottom of the page, lists the 27 data types with what each contains, in business terms. The import history names the data type in the same terms.
+
+The Design Workbook panel on this page is described in Design Workbook [page rs.04.design-workbook].
+
+CHECK IT WORKED
+
+On a Mac, the result line names the mode and the record counts, for example "Imported "Job codes" (merge): 1200 rows read, 1199 accepted, 1 set aside for review (Data quality); 1199 added, 0 updated, 0 removed." After a replacement it reads "(replace)" and "replaced" instead of "removed". When you import the same worksheet a second time without changes, it reports 0 added, 0 updated and 0 removed. A record that another file delivered differently is on Data quality with rule DQ-IMP-013 and is not imported.
+
+After an import, check where it is recorded. In the Import history, a new row gives the file, the worksheet, and the rows read, accepted and quarantined, which match the result message; on a Mac the worksheet's status in the list also reads Imported. On the Dashboard [page rs.04.dashboard], the Data strip counts the new identities, entitlements or account assignments. The audit trail [page rs.04.audit-trail] records the import with an action that starts with data., and the file name as its object. Rows set aside for review are on Data quality [page rs.04.data-quality].
+
+IF SOMETHING GOES WRONG
+
+| Message | Meaning and what to do |
+| "Choose a CSV or XLSX file." or "Choose a CSV or Excel file." | No file was selected. Choose a file and try again |
+| "This worksheet has no data rows to import." (macOS) | The worksheet has a header row but no data rows. Nothing can be imported from it. Choose another worksheet, or Skip this worksheet |
+| "None of the N rows can be imported. Correct them in the file and check again." (macOS) | Every row would be set aside for review, so the worksheet is not imported. The box lists the most frequent reasons. Correct the rows in the file, choose Read worksheets again and check again |
+| "No worksheet with data could be read in this file. If it opens in Excel, save it there again as an Excel workbook (.xlsx), or export each worksheet as CSV, and choose it again." (macOS) | Read worksheets found no worksheet with data in the file. Save it again as .xlsx or export each worksheet as CSV, then choose it again |
+| A message that a row "looks like a title, not column names" (macOS) | The first row with values holds a single value, such as a report title, above the column names. Nothing was changed. Remove the title row or rows so that the column names are the first row, and import again |
+| "Refused: nothing was imported and nothing was replaced - a replacement must be confirmed explicitly" (macOS) | Import mode is Replace but the confirmation box is not ticked. Tick "I confirm: replace ..." after Check all rows, or choose Merge |
+| "Refused: nothing was imported and nothing was replaced - what this replacement would replace has changed since you confirmed it: check the worksheet again" (macOS) | Another import of the same data type ran after your check. Choose Check all rows again, read the new list of earlier imports and confirm again |
+| A Data quality finding DQ-IMP-013 after a merge (macOS) | Another file already delivered the same record with different values. The existing record is kept and the new row is not imported. Correct one of the two sources, or replace the data type explicitly with the complete extract |
+| "Choose the file again." (macOS) | The file is no longer selected when you check or import a worksheet. Choose the same file and choose Read worksheets again |
+| "SAP extracts do not carry the system id: specify the system (e.g. SAP-PRD)" | The table is an SAP category. Enter the SAP system id and import again |
+| A message that names a column appearing twice, for example "column 'person_key' appears twice (columns 1 and 2)" | The header row repeats a column name. Nothing was changed. Correct the header and import again |
+| A message about a value without a header or beyond the last header | A row has more values than the header row has names. Nothing was changed. Check the delimiter and quoting of the file |
+
+More messages and their causes are listed in Common errors [page rs.08.common-errors].
+
+Related pages: Import your first HR and access data [page rs.03.import-your-first-data], Data quality [page rs.04.data-quality], Import file formats [page rs.05.import-file-formats], HR extracts [page rs.05.hr-extracts], SAP role extracts [page rs.05.sap-role-extracts].
+
+
+------------------------------------------------------------------------
+
+Design Workbook (offline review and bulk edit)
+==============================================
+Page id: rs.04.design-workbook
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/design-workbook.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+The Design Workbook is an Excel copy of the project's role design that you can review offline and edit in bulk. Ordinary authoring happens on the Role Studio pages. The workbook is for the occasions when a spreadsheet is simply the better tool: a workshop with business owners who want to see all roles of a domain side by side, or a change to many profile entitlements at once. You download the workbook, edit it in Excel and apply it again on the Imports page.
+
+The Design Workbook panel is on Imports [page rs.04.imports] and needs the Workbench operator access role, which the local operator holds on a Mac.
+
+DOWNLOAD
+
+Choose Download Design Workbook. The link shows the current design revision, for example "Download Design Workbook (revision 16)". The revision is a counter that goes up with every change to the design, and the workbook records the revision it was downloaded at.
+
+The workbook opens with a START_HERE sheet that explains how to use it. Sheets with a dark-blue header can be edited: Parties, Governance_Register, Roles, Role_Job_Functions, Eligibility_Rules, Access_Profiles, Profile_Entitlements, Role_Profiles, Map_Technical_Roles, SoD_Functions, SoD_Function_Members, SoD_Rules, SoD_Mitigations and Exceptions. Sheets whose names start with REF_ have a grey header. They are generated reference data, such as the job functions and organisation units of the project, and drop-down lists in the editable sheets use them. The Decisions, Candidate_Decisions and Recon_Decisions sheets let reviewers write down what they decided in a workshop. Those entries are kept as history only and never count as a gate decision: decisions are recorded in Role Studio itself, by the person who holds the authority.
+
+EDIT AND APPLY
+
+1. Edit the dark-blue sheets in Excel. Keep the column headers as they are and do not merge cells.
+2. Save the workbook as .xlsx.
+3. On Imports, under Edited workbook, choose the file and choose Apply workbook.
+
+Role Studio confirms with a message such as "Design Workbook NWA-design.xlsx applied: 12 row change(s), 0 load issue(s). Decisions in a workbook are history only - gate decisions are recorded in the workbench." The changes appear in the design straight away and in the design change history on Audit trail [page rs.04.audit-trail].
+
+The workbook is refused, and nothing is changed, in these cases:
+
+- The design changed after you downloaded it. Role Studio reports "the design changed since revision" followed by the two revision numbers, and asks you to reload and reapply your changes. This protects colleagues' work from being overwritten. Download a new workbook and make your edits again.
+- A read-only sheet was edited. The message says that edits to the read-only sheet are not imported. Undo them, or download a new workbook.
+- The workbook contains a sheet that is not part of the Design Workbook, merged cells, a column name that appears twice, or a cell Role Studio cannot read, such as a formula that Excel has not calculated or rich text. The message names the sheet and the cell.
+
+If Role Studio reports a formula without a calculated value, open the workbook in Excel, let it recalculate, save it and apply it again.
+
+You can also edit the workbook in another spreadsheet application that saves Excel files, such as LibreOffice Calc. Save it in the Excel format (.xlsx), and keep that format if the application asks. A workbook that was only opened and saved there applies with no change to the design. Edits made there go through the same checks as edits made in Excel, so a formula that the application saved without a calculated value is refused in the same way.
+
+A workbook downloaded from an earlier release that has no change detection for read-only sheets is still accepted. Role Studio then adds the notice "This Design Workbook predates read-only change detection; edits to read-only sheets are not imported." to the confirmation: edits on its grey sheets are ignored rather than refused, so make your changes on the dark-blue sheets only.
+
+As an example, the Northwind Appliances role owner for finance wants to add an entitlement to three access profiles before a workshop. The operator downloads the workbook at revision 16, adds three rows to Profile_Entitlements, and applies the workbook the same afternoon. If someone had changed a role in the meantime, Role Studio would refuse the workbook, and the operator would download revision 17 and add the three rows again.
+
+Related pages: Imports [page rs.04.imports], Business roles [page rs.04.business-roles], Access profiles [page rs.04.access-profiles], Responsibilities [page rs.04.responsibilities].
+
+
+------------------------------------------------------------------------
+
+Data quality
+============
+Page id: rs.04.data-quality
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/data-quality.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+Data quality lists everything in the imported data that Role Studio could not use as delivered. Use it after every import, and before you trust a role mining run or an access finding, because a missing job code or an unmatched account changes those results. Role Studio never corrects a source value. A problem is reported to the people who own the source, they correct it there, and the next import brings the correction in.
+
+Open the page from the sidebar under Data. It needs an access role that may view HR data: Workbench operator, HR or IAM Product Owner. On a Mac the local operator has it.
+
+Screenshot pending update: the screenshots of this page show the previous release, so they are not shown for Role Studio macOS. On a Mac the page shows, from top to bottom:
+
+1. The heading Data quality and quarantine, with the line "Quarantined records are excluded from analysis and reported to the owning source. Nothing is silently corrected."
+2. The filters Severity (all, Blocker, Major or Minor) and Area (all, HR data, Access data or Account matching), and the button Filter.
+3. The issues table, with the columns severity, area, record, origin, problem, who corrects it and rule. The severity is shown as a coloured label.
+4. The heading Rows quarantined at import, and a table with the columns data type, row, item, problem, severity and rule.
+5. Under that table, when rows were set aside, Show the original rows. Choose it to open a table with the data type, the row number and the original row as it was delivered.
+
+A table with nothing in it reads "No rows." Look first for Blocker issues, and use the who corrects it column to see whom to send each problem to.
+
+BEFORE YOU START
+
+Import the extracts first, on Imports [page rs.04.imports]. The page checks the data of the open project, so make sure that the project you imported into is the one that is open. You need an access role that may view HR data, as described above.
+
+THE TWO LISTS ON THE PAGE
+
+The first table lists the issues found when Role Studio validates the project's data as a whole: references between HR tables, effective dates, ownership of applications, and the matching of accounts to people.
+
+In Role Studio macOS each issue shows its severity, the area (HR data, Access data or Account matching), the record concerned, its origin, the problem, who corrects it, and the rule code as a reference. Origin is source when the record was delivered as such by an imported file, and derived when Role Studio made it from rows of another data type (for example job functions named in a job-code worksheet, with codes beginning DERIVED-JF-, or organisation units built from level columns). It is empty when the issue does not come from a source row. Correct a derived record in the rows it was derived from. Use the Severity and Area filters and choose Filter to narrow the list.
+
+The second table, Rows quarantined at import, lists the rows that were set aside while a file was being imported.
+
+In Role Studio macOS each row shows the data type, the row number in the file, the item, the problem, the severity and the rule code.
+
+A quarantined row is not in the project's data at all. Because a re-import replaces what its own source delivered before, the earlier version of that record from the same source is removed too (see Imports [page rs.04.imports]).
+
+Choose Show the original rows, under the table, to see each row as it was delivered.
+
+Severities mean the following. A Blocker excludes the record from analysis. A Major issue keeps the record but makes some result unreliable, for example an account that cannot be matched to a person. A Minor issue is worth fixing but does not change results.
+
+WHAT THE RULE CODES MEAN
+
+| Code | What Role Studio found | Usual owner |
+| DQ-IMP-001 | A required field is empty in the row | Source of the file |
+| DQ-IMP-002 | The same key appears twice with different values | Source of the file |
+| DQ-IMP-003 | A date cannot be read, for example 12/31/2025 in month-first order | Source of the file |
+| DQ-IMP-004 | A value is not a number, or not a yes or no value, where one is required | Source of the file |
+| DQ-IMP-005 | An exact duplicate row, collapsed to one | Source of the file |
+| DQ-IMP-006 | Role Studio macOS: a cell holds an Excel error, a formula without a saved result or an unreadable value | Source of the file |
+| DQ-IMP-007 | Role Studio macOS: a date-formatted cell in a text field, for example an employee number that Excel shows as a date | Source of the file |
+| DQ-IMP-008 | Role Studio macOS: a job-code worksheet gives one job function code different names, or one name to different codes | HR |
+| DQ-IMP-009 | Role Studio macOS: a row of an organisation hierarchy (one column per level) has a gap between levels, or a name without a code, or a code without a name | HR |
+| DQ-IMP-010 | Role Studio macOS: a job function or organisation unit derived from a worksheet is already imported from another source with different values; the existing record is kept | HR |
+| DQ-IMP-011 | Role Studio macOS: a job function code was derived from the job function name (DERIVED-JF-...), or could not be derived because of a conflict | HR |
+| DQ-IMP-012 | Role Studio macOS: two files deliver the same record identically; it is kept once | Source of the file |
+| DQ-IMP-013 | Role Studio macOS: another file already delivered the same record with different values; the existing record is kept and this row is not imported | Source of the file |
+| DQ-IMP-014 | Role Studio macOS: a file no longer delivers a record, and another file of the same data type may still deliver it | Source of the file |
+| DQ-HR-002 | A job code or position refers to an unknown job function or job code | HR |
+| DQ-HR-003 | An assignment refers to an organisation unit, legal entity or location that does not exist | HR |
+| DQ-HR-004 | A person has overlapping effective-dated employment records | HR |
+| DQ-HR-005 | There is a gap between a person's effective-dated employment records | HR |
+| DQ-HR-006 | An organisation unit has an unknown parent, is part of a cycle, or sits below a quarantined unit | HR |
+| DQ-HR-007 | A manager in an assignment is unknown | HR |
+| DQ-HR-009 | An end date lies before a start date | HR |
+| DQ-HR-011 | An assignment belongs to an unknown or quarantined person | HR |
+| DQ-HR-012 | An employment status is not recognised | HR |
+| DQ-HR-013 | An identity type is not recognised | HR |
+| DQ-HR-014 | The worker type of a person is missing | HR |
+| DQ-HR-015 | An active worker has no valid assignment on the evaluation date, so eligibility cannot be evaluated | HR |
+| DQ-HR-016 | Role Studio macOS: an organisation unit names itself as its parent. By default it is set aside with its subtree; see Project & members [page rs.04.project-and-members#recognise-a-self-parent-organisational-root] | HR |
+| DQ-HR-017 | Role Studio macOS: an assignment without its own job code or organisation unit takes it from its position; nothing is stored | HR |
+| DQ-HR-018 | Role Studio macOS: an assignment's job code or organisation unit differs from its position's; the assignment's own value is used | HR |
+| DQ-HR-019 | Role Studio macOS: an organisation unit has no hierarchy level in the source; its depth in the hierarchy is reported instead | HR |
+| DQ-HR-020 | An email address or account name given for matching is not usable, for example a sAMAccountName without its domain | Application owner or IAM operations |
+| DQ-HR-021 | The same matching value is delivered for several people, so accounts that carry it stay unresolved | Application owner or IAM operations |
+| DQ-AC-001 | An assignment, hierarchy, authorisation or technical role refers to an account or entitlement that is not in the catalogue | Application owner |
+| DQ-AC-002 | An account is not matched to any person | Application owner or IAM operations |
+| DQ-AC-003 | An account matches more than one person | Application owner or IAM operations |
+| DQ-AC-004 | An account is active but its person is not active on the evaluation date | IAM operations |
+| DQ-AC-005 | The entitlement hierarchy contains a cycle | Application owner |
+| DQ-AC-010 | An observed role assignment belongs to an unknown person | IAM operations |
+| DQ-AC-011 | The owner of an application is unknown | IAM governance |
+| DQ-AC-012 | An entitlement or account belongs to an unknown application | Application owner |
+| DQ-AC-013 | An assignment ends before it starts | Application owner |
+| DQ-AC-014 | Accounts have no type or status because no user master was imported; they are treated as personal accounts | Application owner |
+| DQ-AC-020 | The identifiers of one account point to different people, so it is left unresolved | Application owner or IAM operations |
+
+WORKING THROUGH THE ISSUES
+
+1. Filter on Blocker first. Blockers remove records from every analysis.
+2. Group the issues by suggested owner and send each owner their list. The HR action list on Reports and publishing [page rs.04.reports-and-publishing] packages the HR issues for HR.
+3. When a corrected extract arrives, import the complete file of that category again. Issues that are fixed disappear, and the quarantine list shows only what is still wrong.
+
+If an issue is still listed after a corrected extract arrived, check that the complete file was imported into the same project and under the same category, and look at the import history on Imports for rows that were quarantined again.
+
+Unmatched accounts (DQ-AC-002) deserve particular attention before role mining. Role mining only uses access that belongs to a known person, and the role mining page reports how many accounts it had to exclude, with a link back to this page. Account correlation [page rs.05.account-correlation] explains how accounts are matched and which fields improve the match.
+
+WHAT YOU SHOULD SEE
+
+The issues table lists the problems found in the project's data as a whole, and Rows quarantined at import lists the rows that an import set aside, each with its row number in the file. A table with nothing to report reads "No rows." Every line carries a severity, Blocker, Major or Minor, and a rule code that the table above explains.
+
+CHECK IT WORKED
+
+The Import history on Imports [page rs.04.imports] shows, for each import, how many rows were quarantined. Each of those rows is listed here with its data type and its row number, so you can find it in the source file and send it to the person who corrects it.
+
+Before you run role mining, review the account-matching issues. Among them are the accounts that could not be matched to exactly one person (DQ-AC-002, DQ-AC-003 and DQ-AC-020). Role mining leaves those accounts out and reports how many in a limitation, with a link that opens this page showing only the account-matching issues.
+
+IF IT FAILS
+
+If the page reads "Not authorized", your access role does not include viewing HR data; see My access [page rs.04.my-access]. When rows you expected to find in quarantine are missing, look at the result of the import. A file that cannot be read at all is refused as a whole with "File not imported - nothing was changed:", and nothing from it is quarantined: correct the file and import it again. Other messages are explained in Common errors [page rs.08.common-errors].
+
+Related pages: Imports [page rs.04.imports], Import file formats [page rs.05.import-file-formats], Role mining [page rs.04.role-mining], Access findings [page rs.04.access-findings].
+
+
+------------------------------------------------------------------------
+
+Reports and publishing
+======================
+Page id: rs.04.reports-and-publishing
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/reports-and-publishing.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+Reports and publishing is where the results of the role engineering work leave Role Studio. Generate Excel reports for the people who must review or act on the role model, export the vendor-neutral IGA package for the team that will implement the roles in your identity governance platform, check recorded approval evidence, and publish a set of reports to a folder for distribution.
+
+Open it from the sidebar under Outputs, with Command-7, from Go › Reports & Publishing, or with File › Reports & Publishing (Command-E). Generating reports and packages needs the Workbench operator access role. Other users receive their reports on Reports for you [page rs.04.reports-for-you]. On a Mac the local operator does everything on this page.
+
+[image: Reports and publishing page in the fictional demonstration project: the Excel deliverables with six reports selected, the Reconciliation basis, the vendor-neutral IGA package with its scope, Verify approval evidence, an empty Packages table and the publication target This computer - Documents/RBAC Workbench (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/reports-and-publishing.png)]
+
+Figure: Reports & publishing.
+
+[image: Annotated screenshot of the Reports & publishing page, with 8 numbered callouts that the list below the figure explains (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/reports-and-publishing-annotated.png)]
+
+Figure: Reports & publishing, annotated.
+
+1. Which report for whom?: a table of audiences and their reports.
+2. Generate Excel deliverables: select the reports you need.
+3. Reconciliation basis: Current design or Approved model.
+4. Generate: generates the selected reports.
+5. Scope and Export package: exports the vendor-neutral IGA package.
+6. Verify evidence: checks recorded evidence references.
+7. Packages: every package with its id and status.
+8. Deliverables you may download: every generated file, with the publication target below it.
+
+BEFORE YOU START
+
+The reports describe the open project as it is when you choose Generate, so import the data and design the roles first. The Readiness checks table at the bottom of the page appears only when the project has business roles. Generating reports and packages needs the Workbench operator access role, as described above.
+
+WHICH REPORT FOR WHOM
+
+Open Which report for whom? at the top of the page for a table of audiences and the reports that answer their questions. In short:
+
+| Audience | Reports |
+| Programme sponsor and management | Readiness dashboard |
+| IAM Product Owner | Readiness dashboard, Governance readiness, Reconciliation and SoD |
+| Business function owners and role owners | Owner review packages, Role catalogue |
+| Application owners | Owner review packages, Reconciliation and SoD |
+| HR | HR action list |
+| Risk and assurance | Reconciliation and SoD, Governance readiness |
+| IGA implementation team | Vendor-neutral IGA package, Role catalogue, SAP technical roles |
+
+Source or derived. The sheets that list job functions or data-quality findings carry an origin column: Data_Quality and Eligibility_Matrix in the role catalogue, HR_Data_Quality and Job_Functions_No_Role in the HR action list. It reads source for a record an imported file delivered as such, derived for one Role Studio made from rows of another data type (for example job functions with ids beginning DERIVED-JF-, or organisation units built from level columns), and is empty for a finding that does not come from a source row. HR corrects a derived record in the rows it was derived from.
+
+GENERATE THE EXCEL REPORTS
+
+1. Under Generate Excel deliverables, select the reports you need. All are selected except Owner review packages and SAP technical roles, which you select when you need them.
+2. Choose the Reconciliation basis. Current design, the default, compares access with the latest version of each role, including drafts. Approved model uses only versions that have been approved. The basis applies to the reconciliation workbook, the owner review packages, the HR action list and the readiness dashboard, and is written into each of them.
+3. Choose Generate.
+
+Role Studio confirms with "Generated 6 workbook(s):" followed by the file names, for example RBW_Role_Catalogue_FY27-PILOT_v1.xlsx. Generating again never overwrites a file: the next set is saved as v2, and so on. Owner review packages are generated per owner, so each business role owner and application owner receives a workbook with only their roles and applications.
+
+EXPORT THE IGA PACKAGE
+
+The vendor-neutral IGA package is a JSON file with the role definitions, eligibility rules, access profiles, entitlements and SoD rules of the project. It is the hand-over to the team that configures roles in an identity governance platform. IGA package [page rs.05.iga-package] describes its content.
+
+Under Scope, choose all current roles (draft) or production-ready roles only, and choose Export package. Role Studio reports, for example, "Package PKG-73446CD0E77A written (DRAFT)". A package is marked production only when every role in it passes all readiness checks: gate decisions, segregation of duties, access findings, confirmed owners, verified approval evidence, references, tier and design. Otherwise it is a draft, and a draft must not be used to configure production access. The Packages table lists every package with its id, status, checksum, creation time and creator. Choose the package id to download the file.
+
+The Readiness checks table at the bottom of the page lists, for every role, each check with its result and the reason, so you can see why a package is a draft.
+
+VERIFY APPROVAL EVIDENCE
+
+Verify evidence checks every evidence reference recorded with an approval against the approved evidence systems that are integrated with Role Studio. The result reads, for example, "Evidence checked for 12 decision(s): 0 verified, 0 rejected, 12 pending". When no evidence system is integrated, as in the current release, the message adds that production stays blocked. Production publication fails closed until approvals can be verified.
+
+DOWNLOAD AND PUBLISH
+
+Deliverables you may download lists every generated file with its type, audience, creation time and checksum. Choose a file name to download it. On a Mac the file is saved in your Downloads folder and Role Studio confirms "Saved to Downloads:" with the file name, with a Show in Finder button. A file of the same name already in Downloads is never changed: the new download is saved under a new name and the message says so. To stop a download that is running, choose File › Cancel Download. If a download does not finish, Role Studio reports "The download was not saved:" with the reason, and no existing file in Downloads is changed. Every download and every publication is recorded in the audit trail [page rs.04.audit-trail], with who did it and which file or target it concerned.
+
+To publish several reports at once, select them in the list, check the Publication target and the Folder, and choose Publish selected. On a Mac the target This computer - Documents/RBAC Workbench writes to that folder on your Mac, and the folder defaults to the project name. Role Studio confirms "Published 3 file(s) to" the target "with manifest", and the manifest lists the files and their checksums. Existing documents are never overwritten. If nothing is selected, Role Studio reports "select at least one deliverable to publish - nothing was published".
+
+If OneDrive synchronises a folder on your Mac, Role Studio lists a OneDrive target first and selects it. Anything published there is copied to Microsoft's cloud by OneDrive. Before you choose Publish selected, check the target and choose This computer unless your organisation, and for client data your client, has agreed to that storage.
+
+CHECK IT WORKED
+
+The audit trail [page rs.04.audit-trail] records an event for every generated file, with an action that starts with output. and the file as its object, and one for every package, with an action that starts with export. and the outcome production or draft. Filter on these starts to confirm what was produced and by whom. On a Mac you can also confirm that a downloaded or published file is unchanged: in Terminal, run shasum -a 256 on the file and compare the first 12 characters with the checksum in the list.
+
+IF IT FAILS
+
+The messages of this page are listed under Reports and publishing in Common errors [page rs.08.common-errors]: a package limited to production-ready roles when no role is ready, a publication with nothing selected, a report file that changed after it was generated, and a conflict after Generate that follows a partial restore of the data folder.
+
+Related pages: Reports for you [page rs.04.reports-for-you], IGA package [page rs.05.iga-package], Approvals and publication [page rs.04.approvals-and-publication], Access findings [page rs.04.access-findings], Data handling [page rs.07.data-handling].
+
+
+------------------------------------------------------------------------
+
+Reports for you
+===============
+Page id: rs.04.reports-for-you
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/reports-for-you.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+Reports for you lists the reports in the open project that you may download: packages addressed to you, and shared reports meant for your access role. It is the page for business role owners, application owners, HR and management, who do not generate reports themselves but receive them. The reports are generated by the operator on Reports and publishing [page rs.04.reports-and-publishing].
+
+Open it from the sidebar under Outputs. Every signed-in user can open it, and the lists show only what that person may download.
+
+BEFORE YOU START
+
+Nothing needs to be set up on this page. The reports must first be generated on Reports and publishing [page rs.04.reports-and-publishing] in the open project: each project keeps its own reports, and they are listed here for the people who may download them.
+
+WHAT YOU SHOULD SEE
+
+Each list heading shows its count, for example Addressed to you (0). On a Mac the local operator is not mapped to a governance party, so Addressed to you stays empty, and every generated report, the owner review packages included, appears under Shared reports you may download with the party it is addressed to as its audience.
+
+The page has two lists. Addressed to you holds the owner review packages and other reports generated for your governance party. Shared reports you may download holds reports that your access role may see, for example the readiness dashboard for management and business role owners, or the HR action list for HR. For each report the list shows its type, the audience (You, the party it is addressed to, or Shared), when it was created and the first characters of its SHA-256 checksum. Choose the report name to download it. The file name is shown below it.
+
+Every download is checked again when you choose it and is recorded in the audit trail. On a Mac the file goes to your Downloads folder, and the download never replaces an existing file there.
+
+If a report you expected is missing, check that the project in which it was generated is open: the lists show the reports of the open project only.
+
+When a list is empty the page says so: "No report is addressed to you in this project yet." or "No shared report is available to your access role yet." Ask the operator to generate the report you need.
+
+On a Mac the local operator sees every report here and on Reports and publishing.
+
+[image: Reports for you page in the fictional Northwind Appliances demonstration project with both lists empty: Addressed to you (0) and Shared reports you may download (0) (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/reports-for-you-empty.png)]
+
+Figure: Reports for you, before any report has been shared.
+
+[image: Annotated screenshot of the Reports for you page, with 4 numbered callouts that the list below the figure explains (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/reports-for-you-empty-annotated.png)]
+
+Figure: Reports for you, annotated.
+
+1. Addressed to you: reports generated for your governance party.
+2. Empty list: the page says when nothing is addressed to you yet.
+3. Shared reports you may download: reports that your access role may see.
+4. Empty list: the page says when no shared report is available yet.
+
+CHECK IT WORKED
+
+On a Mac you can confirm that a downloaded file is the report in the list. In Terminal, run shasum -a 256 followed by the path of the file in your Downloads folder, and compare the first 12 characters of the result with the checksum shown in the list. They are the same when the file is the one Role Studio generated.
+
+IF IT FAILS
+
+If a download does not finish, Role Studio reports "The download was not saved:" with the reason, and no file in Downloads is changed. A report whose file no longer matches the file that was generated cannot be downloaded; ask the operator to generate it again. Other messages are explained in Common errors [page rs.08.common-errors].
+
+Related pages: Reports and publishing [page rs.04.reports-and-publishing], Access roles [page rs.06.access-roles].
+
+
+------------------------------------------------------------------------
+
+Audit trail
+===========
+Page id: rs.04.audit-trail
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/audit-trail.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+The audit trail is the project's permanent record of what happened and who did it: every sign-in, refused action, change to the design, gate decision, evidence check, download and publication. Use it to answer an auditor's question about a role ("who changed this profile, and when?"), to confirm what an import changed, or to prove that the records have not been altered since they were written.
+
+Open it from the sidebar under Outputs. It needs the Workbench operator or IAM Product Owner access role. On a Mac the local operator has it.
+
+[image: Top of the Audit trail page in the fictional demonstration project: Decision log 0 records - chain intact, Audit log 18 events - chain intact, and the filters Action starts with and Object starts with (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/audit-trail-chain-status-and-filters.png)]
+
+Figure: Chain status of the two logs. The event table below is not shown.
+
+[image: Annotated screenshot of the Audit trail page, with 5 numbered callouts that the list below the figure explains (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/audit-trail-chain-status-and-filters-annotated.png)]
+
+Figure: Chain status and filters, annotated.
+
+1. Decision log: its chain status.
+2. Audit log: its chain status.
+3. Action starts with: matches the action name.
+4. Object starts with: matches the object id.
+5. Filter: applies the two filters.
+
+BEFORE YOU START
+
+The page shows the records of the open project, so open the project you want to examine first. Both filters match the start of a name, so note the action name or the object id you are looking for: a role id, a profile id, a package id or the name of an imported file.
+
+CHECK THAT THE RECORDS ARE INTACT
+
+The two figures at the top report on the decision log and the audit log, for example "1,284 events - chain intact". Both logs are append-only, and each record carries a hash that covers the record before it. A record that was modified, deleted or put in a different order breaks the chain, and the figure then reads "BROKEN at" followed by the position of the first broken record. A broken chain means the project's records can no longer be relied on as evidence. Stop work in the project and restore it from a backup (see Data folder and backup on a Mac [page rs.06.macos-data-folder-and-backup]).
+
+FIND EVENTS
+
+The events table lists the latest 500 events with their sequence number, time, actor, action, outcome, object, detail and request id. Narrow it with the two filters and choose Filter:
+
+- Action starts with matches the action name, for example governance. for gate decisions, authz. for authorisation refusals or auth.login for sign-ins.
+- Object starts with matches the object id, for example ROLE-T3-AP for one role, AP- for access profiles or PKG- for IGA packages.
+
+If an event you expect is not listed, remember that the table shows only the latest 500 events, and that both filters match the start of the name or id. Narrow the table with a longer prefix.
+
+The object filter also narrows the two tables below.
+
+DECISIONS AND DESIGN HISTORY
+
+The governance decision log lists every gate decision with its sequence number, decision id, the role and version, the gate, the outcome, the governance party, the role the decision was taken in, the person who signed in, the time, the evidence reference and the first characters of the record hash.
+
+Design change history lists the latest 300 changes to the role design: the design revision, the time, who made the change, the table and record changed, the operation, the record version, the fields that changed with their old and new values, and the reason given. Imports, edits on the Role Studio pages and applied Design Workbooks all appear here.
+
+As an example, an auditor asks who added the entitlement for vendor maintenance to the accounts payable profile. Enter the profile id in Object starts with and choose Filter. The design change history shows the change, the person, the time, and the design revision at which it was made.
+
+WHAT YOU SHOULD SEE
+
+In a project whose records are intact, both figures at the top read "chain intact". Under the filters, the events table lists the latest events, newest first, followed by the Governance decision log and the Design change history.
+
+CHECK IT WORKED
+
+Use the audit trail to confirm that an action was recorded. Enter the start of its action name under Action starts with and choose Filter; the newest event is at the top, with its outcome and its object. Useful starts are:
+
+- imports: data., with the file name as the object and the outcome success, partial or nothing; an import that was refused names the file by its checksum (sha256: followed by the digest) instead of its name;
+- generated reports: output., one event for each file;
+- IGA packages: export., with the outcome production or draft;
+- Mark all as read on Notifications: notification.;
+- every attempt that an access role did not permit, whether to open a page or to act: authz..
+
+IF IT FAILS
+
+If the page reads "Not authorized", your access role does not include the audit trail; it needs the Workbench operator or IAM Product Owner role. A figure that reads "BROKEN at" is explained under Check that the records are intact. Other messages are explained in Common errors [page rs.08.common-errors].
+
+Related pages: Approvals and publication [page rs.04.approvals-and-publication], Design Workbook [page rs.04.design-workbook], Imports [page rs.04.imports], Notifications [page rs.04.notifications].
+
+
+------------------------------------------------------------------------
+
+Project and members
+===================
+Page id: rs.04.project-and-members
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/project-and-members.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+A project is a self-contained piece of role engineering work: its own imported files, role design, governance register, decisions, history, audit trail and results. Nothing is shared between projects. Use a separate project for each organisation or scope you work on, and a separate one again for trials, so that test imports never touch real work.
+
+Project & members is where you open, create, archive and reactivate projects, manage who may open a project, and move a project's evaluation date. Open it with Settings (Command-comma) from the application menu, or with File › Switch Project (Shift-Command-P). Every user sees the projects they may open. Creating projects and changing members, the lifecycle and the evaluation date need the Workbench operator or IAM Product Owner access role. On a Mac the local operator has them.
+
+OPEN A PROJECT
+
+Your projects lists each project with its status, its members, when it was created and the actions you may take. Choose Open next to a project to make it the open project. The open project's name appears in the header of every page, and everything you do from then on happens in that project. An archived project opens read-only.
+
+On a Mac, Role Studio remembers the project you opened last and opens it again the next time you start Role Studio. If that project can no longer be opened, the primary project opens instead.
+
+The primary project, called LOCAL on a Mac, is open to every user of the installation. It has no member list and no lifecycle actions.
+
+MEMBERS AND LIFECYCLE
+
+Below the project list, the open project's section shows its status, its number of members, its evaluation date and the date of the last import, followed by its members. Members may open the project. What they may see and decide still depends on their access role and on the governance register, and membership never gives decision authority.
+
+To add someone, open Add a member, choose the person under Person known to the workbench and choose Add member. To end a membership, choose Remove next to the person. You cannot end your own membership. Ended memberships are kept under Former members as history and never give access, and every change is recorded in the project's audit trail. On a Mac there is normally one member: the person signed in as the local operator.
+
+The list under Person known to the workbench holds the people who have signed in or are mapped in the identity mapping; nobody is looked up outside Role Studio. Someone who is not listed can be added by sign-in subject: enter the Sign-in subject as My access shows it, optionally the Tenant id, and choose Add by sign-in subject.
+
+When a project's work is finished, archive it under Project lifecycle. Archiving makes the project read-only: its members can still open it to inspect its data, results, membership history and audit evidence, but nothing can be changed. Any change is refused with a message such as "project Northwind pilot is archived and read-only. Nothing was changed." Choose Reactivate to make it editable again.
+
+Role Studio has no action that deletes a project. When the data of a finished engagement must be deleted, delete the whole data folder as described in Data folder and backup on a Mac [page rs.06.macos-data-folder-and-backup].
+
+MOVE THE EVALUATION DATE
+
+Eligibility, exceptions, the validity of the governance register, readiness and access findings are all evaluated on the project's evaluation date. It is set when the project is created and is today's date if you leave the As-of date empty.
+
+The evaluation date only moves forward, and never beyond today. To move it, enter the New evaluation date and a Reason, for example "New HR and access extracts imported", and choose Advance evaluation date. Before the date moves, Role Studio records the evaluation at the current date, so earlier results stay explainable. The confirmation reads, for example, "Evaluation date of Northwind pilot advanced from 2026-11-30 to 2026-12-14; the evaluation at 2026-11-30 is recorded in the history." Decisions and evidence never change. Periodic review due dates are always evaluated on today's date, whatever the evaluation date is.
+
+If the evaluation date is already today, no later date can be chosen and Advance evaluation date stays unavailable. That is expected: move the date when new data arrives on a later day.
+
+RECOGNISE A SELF-PARENT ORGANISATIONAL ROOT
+
+Some HR systems mark the top of the organisation by letting that unit name itself as its parent. By default Role Studio reports such a unit on Data quality [page rs.04.data-quality] (DQ-HR-016, Blocker) and sets it aside with every unit below it, because a unit that is its own parent can also be a data error.
+
+Screenshot pending update: there is no screenshot of the HR import panel yet. The steps below describe it.
+
+If that unit really is the root of your organisation, switch the setting on:
+
+1. Open Project & members. The HR import panel shows whether the self-parent root is recognised and when, by whom and why it was last changed, or "Never changed: off."
+2. Tick Recognise a valid self-parent organisational root.
+3. Enter a Reason of at least five characters, for example "unit 1000 is the group root in the HR extract". The reason is kept with the setting.
+4. Choose Save HR import setting.
+
+Role Studio confirms that the setting "Recognise a valid self-parent organisational root" is now on for the project, and that the change is in the audit trail. The unit is then read as the root and is still listed on Data quality, now as a Minor finding that names who switched the setting on. The imported data is not changed. The setting recognises exactly one root: when several units name themselves as parent, all of them stay set aside, and a circular hierarchy is always reported. Only the Workbench operator and the IAM Product Owner can change the setting; on a Mac the local operator can. The change is in the audit trail as the action hr_import.settings, with the value before and after.
+
+CREATE A PROJECT
+
+Open New project at the bottom of the page. The form asks for a Project id of 2 to 31 letters, digits, hyphens or underscores (for example FY27-PILOT), a Name, an Organisation code of 2 to 20 such characters (for example NWA) and an optional As-of date. Choose Create project. The step-by-step procedure, with the choices to make, is in Create a project [page rs.03.create-a-project].
+
+Related pages: Create a project [page rs.03.create-a-project], Access roles [page rs.06.access-roles], Audit trail [page rs.04.audit-trail].
+
+
+------------------------------------------------------------------------
+
+My access
+=========
+Page id: rs.04.my-access
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/my-access.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+My access shows who Role Studio thinks you are and what you may do. Use it when a page refuses an action and you want to know why, or when you set up access for someone and want to check the result.
+
+Open it from the account menu at the top right with My access and permissions. Every signed-in user can open it.
+
+The first table shows your name, your sign-in, the subject and tenant of the sign-in, the sign-in mode, your access roles, the governance party you are mapped to, and the business domains, applications and roles that the governance register gives that party. A line below the table explains where your access roles come from.
+
+The Permissions table lists every permission in Role Studio with Yes or No, and a note that gives the reason. The reason is exactly what Role Studio checks when you act. "granted" means the permission is yours without restriction. A scoped grant reads, for example, "scoped listing (results filtered to your domains)". A refusal names the permission and your access roles, for example "candidate.promote is not granted to operator, local_designer".
+
+A permission marked Yes, such as decision.record, only lets you use the function. It is not approval authority. When you record a gate decision, Role Studio also checks that the governance register resolves your governance party as accountable for that role and gate, and, for the validation and approval gates, that you did not design the role. See Access roles [page rs.06.access-roles] and Responsibilities [page rs.04.responsibilities].
+
+If an action is refused, find the permission that the refusal names in the Permissions table. Its note gives the reason, and the reason is the same check that refused the action.
+
+On a Mac you are signed in automatically as the local operator of the computer. The sign-in mode is local, and your access roles are Workbench operator (role engineering) and Local role design on this computer (no approval authority). The governance party normally reads "(not mapped)". That is why, on a Mac, you can prepare a complete role design but cannot record approvals: gate decisions need a governance party that the register resolves for the role, and an approver other than the designer. Access roles [page rs.06.access-roles] lists what each access role may do.
+
+[image: Account menu of the local operator, open over the Notifications page, showing the workstation sign-in, the access roles Workbench operator and Local role design, No governance party mapped, My access and permissions, and Stop Role Studio (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/account-menu-local-operator.png)]
+
+Figure: The account menu.
+
+[image: Permissions table of the local operator listing each permission with Yes or No and a note: promoting a candidate locally, importing data and generating outputs are granted, recording candidate and outlier decisions are not (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/my-access-permissions-table.png)]
+
+Figure: Part of the permissions table on My access.
+
+[image: Annotated screenshot of the Permissions table on My access, with 4 numbered callouts that the list below the figure explains (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/my-access-permissions-table-annotated.png)]
+
+Figure: Part of the Permissions table, annotated.
+
+1. Permissions: every permission in Role Studio.
+2. Yes or No: whether the permission is granted.
+3. Refusal: names the permission and your access roles.
+4. granted: the permission is yours without restriction.
+
+Related pages: Access roles [page rs.06.access-roles], Responsibilities [page rs.04.responsibilities], Approvals and publication [page rs.04.approvals-and-publication].
+
+
+------------------------------------------------------------------------
+
+Notifications
+=============
+Page id: rs.04.notifications
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/notifications.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+Notifications tells you what has changed in the open project that concerns you: roles assigned to you, gate decisions on roles you are responsible for, and changes to the project and to your access. Each notification links to the object it is about. You act there, because nothing on this page records a decision.
+
+Open the page with the bell at the top right. Every signed-in user can open it, and it always shows the signed-in person's own notifications in the open project.
+
+[image: Notifications page in the fictional demonstration project, headed Unread with 0 notifications, with the message You are up to date, a link to My Work and Show all (0) (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/notifications-up-to-date.png)]
+
+Figure: Notifications when you are up to date.
+
+[image: Annotated screenshot of the Notifications page, with 4 numbered callouts that the list below the figure explains (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/notifications-up-to-date-annotated.png)]
+
+Figure: Notifications, annotated.
+
+1. Bell: opens the page.
+2. Unread: the page opens on Unread, newest first.
+3. Show all: includes notifications you have already read.
+4. Up to date: when nothing is waiting, the page points to My Work.
+
+BEFORE YOU START
+
+Nothing needs to be set up. A notification appears when something happens in the open project that concerns you: a Role Engineer assignment, a gate decision, a new project member, a change to the project's status, or a change to how sign-ins are mapped to governance parties. On a Mac the local operator is not mapped to a governance party and records no gate decisions, so the list is often empty and the page reads "You are up to date."
+
+READ AND CLEAR NOTIFICATIONS
+
+The page opens on Unread, newest first. Each row says what happened, why you see it, when it happened, and has an Open link to the role, decision or project concerned. A New label marks unread items, and the second line of each item shows its kind: Assignment, Decision, Project or Access.
+
+Choose Show all (n) to include notifications you have already read, and Show unread only (n) to go back; n is the number of notifications in each view. Choose Mark all as read when you have dealt with the list. Role Studio confirms "All notifications marked as read", or "You are up to date - nothing changed" if there was nothing unread. When nothing is waiting, the page says "You are up to date." and points to My Work [page rs.04.my-work], which lists everything that needs your action.
+
+WHERE NOTIFICATIONS COME FROM
+
+Notifications are derived from the project's audit trail each time you open the page. Only how far you have read is stored, and marking them as read is itself recorded in the audit trail. In an archived project, Mark all as read is refused like every other change.
+
+WHAT YOU SHOULD SEE
+
+The heading reads Unread followed by the number of unread notifications, or All notifications after Show all. The table has the columns What happened, Why you see it, When and Open, newest first.
+
+CHECK IT WORKED
+
+After Mark all as read, the confirmation "All notifications marked as read" appears, the unread view reads "You are up to date.", and Show all lists the same notifications without the New label. The audit trail [page rs.04.audit-trail] records how far you have read: enter notification. under Action starts with to see it.
+
+IF IT FAILS
+
+Mark all as read is shown only while something is unread. In an archived project it is refused with "project … is archived and read-only. Nothing was changed."; an operator or the IAM Product Owner can reactivate the project on Project and members [page rs.04.project-and-members] if the work should continue. Other messages are explained in Common errors [page rs.08.common-errors].
+
+Related pages: My Work [page rs.04.my-work], Audit trail [page rs.04.audit-trail].
+
+
+------------------------------------------------------------------------
+
+RBAC mapping
+============
+Page id: rs.04.rbac-mapping
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/rbac-mapping.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+RBAC mapping shows the whole access model in one table: each current business role, its access profiles, the application of each profile and the entitlements it grants, together with the role's governance state, owners, next periodic review and the evidence that the role is implemented. Use it to answer questions such as "which roles grant this SAP role?" or "which business roles reach the payroll application?", and to find gaps in the chain from role to entitlement. The page is read-only. Roles and profiles are edited on their own pages.
+
+Open it from Business roles with the RBAC mapping link at the top of the page. Workbench operators, the IAM Product Owner, business role owners and governance approvers see every row. Application owners see the rows of their applications. HR and management see the rows of the business roles in their domains, without person-level data. When the view is scoped, the page says which applications and domains it shows.
+
+READ THE MAPPING
+
+The figures at the top count the business roles, the access profiles, the links from role through profile to entitlement, and the chain gaps. A chain gap is a row where the chain is incomplete, for example a profile without entitlements or a role without profiles.
+
+Filter by Business role (id or name), Application, Access profile, Entitlement (id or name), Role status, and Gaps, where unmapped / incomplete only shows only the broken chains. Choose Filter. The page shows 200 rows at a time, with previous and next links.
+
+Each row shows the role id and version, the role name, the stage, the status, whether the role is governance-ready, the next review, the implementation evidence, the profile, the application, the profile owner, the entitlement with its name and owner, whether the entitlement is mandatory, and the gap. Role, profile and entitlement ids link to their pages.
+
+If a role you expect is not in the table, clear the Role status and Gaps filters and choose Filter again, and check that the role has a current version. A chain gap is closed where the chain breaks: add entitlements to the profile on Access profiles, or link a profile on the role's page.
+
+STAGE AND IMPLEMENTATION EVIDENCE
+
+The stage tells you how far a role version has come. Proposed means it is not yet approved. Approved means it passed the approval gate, which is not the same as published. Published means its publication was recorded with a reference to a production IGA package that contains the version. Published (evidence incomplete) means a publication was recorded without that evidence. Implemented means it is published and the imported target extracts show it in the application.
+
+Implementation evidence is derived from three facts: the version is in a production export package, a publication decision refers to that package, and the imported extracts show the access in the target system. Only when all three hold, with nothing required missing, is the role shown as present in the target system. The review column gives the next periodic review: the last completed approval, publication or review of the governed version plus its review frequency, evaluated on today's date. A role without a governed version reads "Not scheduled (no governed version)".
+
+On a Mac with a single local operator, roles normally stay Proposed: recording an approval needs an approver other than the designer, mapped in the governance register. The mapping is still useful for checking the design before it goes to review.
+
+Related pages: Business roles [page rs.04.business-roles], Access profiles [page rs.04.access-profiles], Technical roles [page rs.04.technical-roles], Approvals and publication [page rs.04.approvals-and-publication].
+
+
+------------------------------------------------------------------------
+
+Worked example: a joiner and a mover in a manufacturing company
+===============================================================
+Page id: rs.04.example-joiner-and-mover
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/04-user-manual/example-joiner-and-mover.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+This example follows one design question through Role Studio from start to finish: if the role design is implemented as it stands, what access will a new employee receive, and what will change for people who move to another job? It uses the demonstration data of the fictional appliance manufacturer Northwind Appliances, which has a finance function, purchasing, quality and manufacturing in operations, and an SAP system with the system id SAP-PRD. Every value below comes from that data, so you can repeat each step and compare what you see.
+
+The people who normally take part are a role engineer, who prepares the design and runs the simulation (Workbench operator access role; on a Mac, the local operator), HR, who confirms the HR events and may run the simulation too, the Business Role Owners and Business Authority Owners of Finance and Operations, who own the roles concerned, an Access Approver, who decides on-demand access, and the Risk and Compliance Owner, who validates segregation of duties.
+
+PREPARE THE PROJECT
+
+1. Create a project for the example and load the demonstration data, as described in Try Role Studio with demonstration data [page rs.03.demonstration-data]. The Dashboard then reports 15 loaded files and 38 roles.
+2. Open Imports. The import history lists the HR extracts in SuccessFactors-style structure (legal entities, locations, departments, job functions, job codes, employments and job information), the access extracts of the directory and business applications with their accounts and entitlements, and the SAP role export, imported with the system id SAP-PRD. See Imports [page rs.04.imports].
+3. Open Business roles. The design has three layers of automatic roles: one general birthright role (tier 1, role id ROLE-T1-CORP) for every employee and contractor; one organisational birthright role (tier 2) per business unit, such as Finance Organization and Operations Organization; and one functional role (tier 3) per job function, such as Accounts Payable Clerk, Financial Controller, Buyer and Production Planner. Payment Approver is an on-demand role: Financial Controllers and Treasury Analysts may request it, but nobody receives it automatically.
+4. Open Eligibility to see the same design as job functions against roles, and Access profiles to see what each role contains. The SAP accounts payable profile, for example, holds the SAP composite role ZC_AP_CLERK.
+
+SIMULATE THE JOINER AND THE MOVERS
+
+Open Lifecycle simulation under Roles. Without choosing an event, the page runs the sample scenarios of the demonstration data, all effective on 2026-12-01.
+
+[image: Lifecycle simulation page with the summary of the seven fictional sample scenarios and the first grants of the joiner (https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/images/macos/lifecycle-simulation-sample-scenarios.png)]
+
+Figure: The sample scenarios of the demonstration data on the Lifecycle simulation page.
+
+Read the summary line of each scenario first, then its detail lines.
+
+| Scenario | Event | Person | Grants | Revocations | Review required | New segregation-of-duties conflict |
+| SC-01 | JOINER | PNEW001 | 10 | 0 | 0 | none |
+| SC-02 | MOVER | P00096 | 1 | 2 | 0 | none |
+| SC-06 | MOVER | P00071 | 2 | 2 | 1 | SOD-001 |
+| SC-03 | LEAVER | P00412 | 0 | 9 | 0 | none |
+
+The joiner, PNEW001, starts as an accounts payable clerk in the accounts payable department of Northwind Appliances B.V. in Amsterdam. The detail lists ten grants from three roles. The general birthright role gives the all-staff and remote-access directory groups, the Microsoft 365 licence and the service portal. Finance Organization gives the Finance directory group and the Finance site. Accounts Payable Clerk gives read access to the finance data mart and three SAP roles: invoice entry, vendor master maintenance and finance display. The clerk does not receive the composite ZC_AP_CLERK as one line: Role Studio lists the SAP single roles it contains, because those are what the person can actually use.
+
+The first mover, P00096, is a buyer who moves to production planning. Buyer is replaced by Production Planner: the SAP production planning role is granted, the SAP purchase order role and the product lifecycle viewer are revoked, and SAP materials display is kept because both roles contain it. The birthright and Operations organisation access is kept as well, so the detail shows it as Keep.
+
+The second mover, P00071, is a financial controller who moves to accounts payable. The two SAP roles of a controller, period close and controlling reports, are revoked, and invoice entry and vendor master maintenance are granted. The controller also holds Payment Approver, which was requested and approved rather than derived from eligibility. Role Studio does not remove it automatically: the line reads ReviewRequired, with the Access Approver as the person to decide. Until that decision, the person would hold payment approval and vendor master maintenance together, so the granted lines name SOD-001, the rule "Vendor master vs payment approval".
+
+The leaver, P00412, is a sales representative. All nine entitlements that the design gives a sales representative are revoked: the birthright access, the Sales & Marketing organisation access and the sales role.
+
+Nothing is executed by a simulation. It tells HR, the business and the IGA team what the design will do, before anyone implements it. To try your own case, choose MOVER, enter P00096 and a different job code and organisation unit, and choose Simulate. See Lifecycle simulation [page rs.04.lifecycle-simulation].
+
+ACT ON THE RESULTS
+
+1. Open Segregation of duties to read SOD-001 and its severity, and agree with the Risk and Compliance Owner how the move is handled: the Access Approver ends the payment approval at the move, or the conflict is mitigated. See Segregation of duties [page rs.04.segregation-of-duties].
+2. Open Access findings to compare the intended access of these people with the access they hold today in the imported extracts. A simulation works on the design; access findings show where reality already differs. See Access findings [page rs.04.access-findings].
+3. Open Responsibilities. In the demonstration data the Business Authority Owner for Finance is confirmed, while the one for Operations is still proposed and awaiting confirmation. Decisions by a proposed owner count only provisionally and block production publication, so the Production Planner role cannot become production-ready until the Operations owner is confirmed. See Responsibilities [page rs.04.responsibilities].
+4. Open the role pages of Accounts Payable Clerk and Production Planner to see where each stands on the approval path and which readiness checks still fail. See Approvals and publication readiness [page rs.04.approvals-and-publication].
+5. On Reports & publishing, generate the reports for the role owners and build the IGA package with all current roles as a draft for the IGA team to review. A package of production-ready roles only contains no roles until every readiness check passes, including verified approval evidence. See Reports and publishing [page rs.04.reports-and-publishing].
+
+EDITION DIFFERENCES
+
+On a Mac, the local operator runs every step above but does not record gate decisions: the decision form on a role page is shown with the reason it is not available.
+
+Related pages: Lifecycle simulation [page rs.04.lifecycle-simulation], Eligibility [page rs.04.eligibility], Birthright access [page rs.04.birthright-access], Business roles [page rs.04.business-roles].

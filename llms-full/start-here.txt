@@ -1,0 +1,167 @@
+IntentGate Role Studio documentation, plain text: Start here
+Section of llms-full.txt; the entry point is llms.txt.
+
+------------------------------------------------------------------------
+
+IntentGate Role Studio documentation
+====================================
+Page id: rs.index
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/index.md
+Edition: Role Studio macOS
+Product version: macOS 1.4.0
+Status: Accepted
+
+IntentGate Role Studio is a role engineering and access governance application. It takes the workforce data your HR system holds and the access your applications actually grant, and helps an IAM team design business roles, decide who should receive them, find access that nobody can explain and get each role approved by the people accountable for it. The output is a role model that an identity governance (IGA) platform can implement, together with the evidence of how every decision was made.
+
+Role Studio macOS [page rs.macos] is a desktop application for one role engineer. It runs entirely on a Mac, keeps every project in a private folder on that Mac and needs no server, no database administrator and no corporate sign-in. It suits assessments, pilots and design work by a consultant or a small IAM team.
+
+If you are new to the product, read What Role Studio is [page rs.01.what-is-role-studio]. If you already have the macOS app, go straight to First start on a Mac [page rs.03.first-start-macos] and Try Role Studio with demonstration data [page rs.03.demonstration-data].
+
+To use Role Studio macOS on a pilot or a first engagement, follow Start here [page rs.start-here]. Documentation contents [page rs.contents-macos] lists every macOS page.
+
+Every page states the edition it applies to, the product version it describes and the acceptance status of what it describes. A page whose content is not yet accepted says so in a notice directly under its title. Terms are defined once, in the glossary [page rs.01.glossary].
+
+
+------------------------------------------------------------------------
+
+Role Studio macOS
+=================
+Page id: rs.macos
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/macos.md
+Edition: Role Studio macOS
+Product version: 1.4.0
+Status: Accepted
+
+Role Studio macOS is the desktop edition. It opens in its own window, signs you in automatically as the local operator of the Mac and keeps all of your work on that computer. Nothing is sent to a server, and the application has no network service that other computers can reach.
+
+The desktop edition has no sign-in of its own: there is no Microsoft Entra ID, no single sign-on and no password. The person using the Mac account is signed in automatically as the local operator. Where Role Studio uses OneDrive, it only reads and writes the folder that OneDrive synchronises on the Mac, and it never signs in to Microsoft 365.
+
+For a pilot or a first engagement, begin with Start here [page rs.start-here], which takes you from installation to the deliverables, backup and troubleshooting. Documentation contents [page rs.contents-macos] lists every page with its stable page id.
+
+The pages below follow the order in which most people use the product. The first group gets you running; the second explains everyday work; the third is for reference when something does not behave as you expect.
+
+| Stage | Pages |
+| Decide whether it fits your work | Who Role Studio is for and which edition to choose [page rs.01.audiences-and-edition-choice], Practical use cases for IAM consultants [page rs.01.consultant-use-cases] |
+| Install and start | Install Role Studio on a Mac [page rs.02.macos-installation], First start on a Mac [page rs.03.first-start-macos], Version compatibility [page rs.10.compatibility] |
+| Learn with fictional data | Try Role Studio with demonstration data [page rs.03.demonstration-data], Understand the dashboard [page rs.03.understanding-the-dashboard] |
+| Work with your own data | Create a project [page rs.03.create-a-project], Import your first HR and access data [page rs.03.import-your-first-data], Run your first role analysis [page rs.03.first-role-analysis] |
+| Prepare extracts | Import file formats [page rs.05.import-file-formats], HR extracts [page rs.05.hr-extracts], SAP role extracts [page rs.05.sap-role-extracts] |
+| Reference | Navigation map [page rs.09.navigation-map], Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts] |
+| When something goes wrong | Start-up and service messages on a Mac [page rs.08.macos-start-up-messages], Log file and support information on a Mac [page rs.08.macos-log-file] |
+
+There is one user, the local operator, who does the role engineering. That user can turn a mining candidate into a local design role but cannot record gate decisions. Gate decisions are recorded by the governance parties the register makes accountable, with verifiable evidence, and validation and approval are never recorded by the role's designer. The OneDrive page, which browses OneDrive and document libraries with a Microsoft 365 sign-in, is not offered in the desktop edition. If OneDrive synchronises a folder on the Mac, Role Studio uses that folder as an ordinary folder on the Mac: the Imports page offers it as an import source, and Reports and publishing lists it first as a publication target and selects it. Anything published there is copied to Microsoft's cloud by OneDrive, so check the target before you publish (see Reports and publishing [page rs.04.reports-and-publishing]).
+
+
+------------------------------------------------------------------------
+
+Start here: Role Studio macOS from installation to deliverables
+===============================================================
+Page id: rs.start-here
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/start-here-macos.md
+Edition: Role Studio macOS
+Product version: 1.4.0
+Status: Accepted
+
+This page is the route through the documentation for a pilot or a first engagement with Role Studio macOS. Follow the steps in order. Each step names the page that holds the procedure; this page adds no instructions of its own. Documentation contents [page rs.contents-macos] lists every page, and Role Studio macOS [page rs.macos] introduces the edition.
+
+| Step | What you do | Read |
+| 1. Check the fit | Confirm that a desktop application for one role engineer, which keeps all data on one Mac, suits the work | Run a role engineering pilot on a Mac [page rs.03.macos-pilot-guide], What Role Studio macOS can do [page rs.01.macos-capabilities], Who Role Studio is for and which edition to choose [page rs.01.audiences-and-edition-choice], Practical use cases for IAM consultants [page rs.01.consultant-use-cases], Architecture and supported environments [page rs.01.architecture] |
+| 2. Prepare the Mac | Put the security measures in place before any real workforce data reaches the Mac, and agree them with the data owner | Security and privacy on a Mac [page rs.07.macos-security-and-privacy], Data handling and synthetic data [page rs.07.data-handling], Security and compliance control mapping [page rs.07.macos-control-mapping] |
+| 3. Install | Install the application from the disk image and check the download | Install Role Studio on a Mac [page rs.02.macos-installation], Version compatibility [page rs.10.compatibility] |
+| 4. First start | Open the application, find your way around and practise with fictional data | First start on a Mac [page rs.03.first-start-macos], Try Role Studio with demonstration data [page rs.03.demonstration-data], Understand the dashboard [page rs.03.understanding-the-dashboard] |
+| 5. Create a project | Create a separate project for the engagement | Create a project [page rs.03.create-a-project] |
+| 6. Prepare and import data | Prepare the HR, access and SAP extracts, import them in the recommended order and review the rows that were set aside | Prepare HR and access data for a Mac project [page rs.05.macos-data-preparation], Import file formats [page rs.05.import-file-formats], Import field reference [page rs.05.macos-import-field-reference], HR extracts [page rs.05.hr-extracts], SAP role extracts [page rs.05.sap-role-extracts], Matching accounts to people [page rs.05.account-correlation], Import your first HR and access data [page rs.03.import-your-first-data], Imports [page rs.04.imports], Data quality [page rs.04.data-quality] |
+| 7. Mine and design roles | Run role mining, read the candidates and outliers, and turn a candidate into a draft role | Run your first role analysis [page rs.03.first-role-analysis], Role mining [page rs.04.role-mining], Promote a mining candidate to a draft role [page rs.04.promote-a-candidate], Business roles [page rs.04.business-roles], Role mining methods and their limits [page rs.09.algorithms-and-limitations] |
+| 8. Produce the deliverables | Generate the reports, the design workbook and the IGA package, then download or publish them to a target you checked | Deliverables of Role Studio on a Mac [page rs.01.macos-deliverables], Reports and publishing [page rs.04.reports-and-publishing], Design Workbook (offline review and bulk edit) [page rs.04.design-workbook], Design Workbook sheets [page rs.09.design-workbook-sheets], Vendor-neutral IGA package [page rs.05.iga-package], Approvals and publication readiness [page rs.04.approvals-and-publication] |
+| 9. Back up | Back up the data folder regularly and before every upgrade, and know how to restore and how to delete the data at the end | Data folder and backup on a Mac [page rs.06.macos-data-folder-and-backup], Upgrade Role Studio on a Mac [page rs.02.macos-upgrade] |
+| 10. Troubleshoot | Read a message, find the log file and send support information | Start-up and service messages on a Mac [page rs.08.macos-start-up-messages], Common errors in the application [page rs.08.common-errors], Log file and support information on a Mac [page rs.08.macos-log-file], Performance guidance [page rs.08.performance] |
+| 11. Know the limits | Check what this version does not do, or does only within limits, before you promise a result | Known limitations [page rs.10.known-limitations], Role Studio macOS 1.4.0 release notes [page rs.10.macos-1-4-0-release-notes] |
+
+Terms are defined in the glossary [page rs.01.glossary]. Every page states the edition and version it describes and carries a notice under its title while the release is in acceptance.
+
+
+------------------------------------------------------------------------
+
+Documentation contents for Role Studio macOS
+============================================
+Page id: rs.contents-macos
+URL: https://github.com/IntentGate-app/role-studio-docs/blob/main/docs/contents-macos.md
+Edition: Role Studio macOS
+Product version: 1.4.0
+Status: Accepted
+
+This page lists every page of the Role Studio macOS documentation, in the order of the parts. The page id is the page's stable id: it does not change when a page is renamed or moved, and the machine-readable index uses the same id. To begin, read Start here [page rs.start-here].
+
+| Part | Page | Page id | Summary |
+| Start pages | IntentGate Role Studio documentation [page rs.index] | rs.index | Start page: what Role Studio is, the two editions and where to begin. |
+| Start pages | Role Studio macOS [page rs.macos] | rs.macos | Start page for the macOS desktop edition, with the pages in reading order. |
+| Start pages | Start here: Role Studio macOS from installation to deliverables [page rs.start-here] | rs.start-here | The shortest route through the macOS documentation for a pilot or a first engagement, from installation to deliverables, backup, troubleshooting and limitations. |
+| Product overview | What Role Studio is [page rs.01.what-is-role-studio] | rs.01.what-is-role-studio | The problems Role Studio addresses, its four capabilities and how the work flows from data to approved roles. |
+| Product overview | Architecture and supported environments [page rs.01.architecture] | rs.01.architecture | How each edition is built and where it runs, with the requirements of Role Studio macOS. |
+| Product overview | Glossary [page rs.01.glossary] | rs.01.glossary | The terms Role Studio uses, defined once for both editions. |
+| Product overview | Purpose, value and operating lifecycle [page rs.01.purpose-value-and-lifecycle] | rs.01.purpose-value-and-lifecycle | What Role Studio is for: the problems it addresses, the work it supports and the recurring cycle it fits into. |
+| Product overview | Who Role Studio is for and which edition to choose [page rs.01.audiences-and-edition-choice] | rs.01.audiences-and-edition-choice | The intended audience and suitability of each edition, its business benefits, what it does and does not do, its limits and when to choose each edition. |
+| Product overview | Practical use cases for IAM consultants [page rs.01.consultant-use-cases] | rs.01.consultant-use-cases | How an IAM consultant uses Role Studio macOS on a customer engagement, with each use case mapped to the function and page that does it. |
+| Product overview | What Role Studio macOS can do [page rs.01.macos-capabilities] | rs.01.macos-capabilities | Every function of Role Studio macOS 1.4.0, grouped by area, with the page that describes it and its status. |
+| Product overview | Deliverables of Role Studio on a Mac [page rs.01.macos-deliverables] | rs.01.macos-deliverables | Every file Role Studio macOS produces for a role engineering engagement, what each contains, who it is for, and how to export and publish it safely. |
+| Installation and deployment | Install Role Studio on a Mac [page rs.02.macos-installation] | rs.02.macos-installation | System requirements, installing from the disk image, the first start and removing the app. |
+| Installation and deployment | Upgrade Role Studio on a Mac [page rs.02.macos-upgrade] | rs.02.macos-upgrade | Replacing the application with a newer release while keeping all projects, and going back. |
+| Getting started | First start on a Mac [page rs.03.first-start-macos] | rs.03.first-start-macos | What you see the first time Role Studio opens, the local operator sign-in and how to stop the app. |
+| Getting started | Try Role Studio with demonstration data [page rs.03.demonstration-data] | rs.03.demonstration-data | Loading the fictional Northwind Appliances company to learn the product without real data. |
+| Getting started | Create a project [page rs.03.create-a-project] | rs.03.create-a-project | Projects, their isolation, and how to create and open one. |
+| Getting started | Import your first HR and access data [page rs.03.import-your-first-data] | rs.03.import-your-first-data | The order in which to import extracts, how to check a file before importing it and what happens to rows that cannot be trusted. |
+| Getting started | Run your first role analysis [page rs.03.first-role-analysis] | rs.03.first-role-analysis | Using role mining on imported access and reading the first candidates and outliers. |
+| Getting started | Understand the dashboard [page rs.03.understanding-the-dashboard] | rs.03.understanding-the-dashboard | How the dashboard reports progress on the four capabilities and what blocks production publication. |
+| Getting started | Run a role engineering pilot on a Mac [page rs.03.macos-pilot-guide] | rs.03.macos-pilot-guide | The complete course of a role engineering pilot with Role Studio macOS, from the first start to the deletion of the data at the end, with what the pilot can and cannot deliver on one Mac. |
+| User manual | My Work [page rs.04.my-work] | rs.04.my-work | Your outstanding decisions, validations and assignments. |
+| User manual | Dashboard [page rs.04.dashboard] | rs.04.dashboard | Screen reference for the dashboard. |
+| User manual | Business roles [page rs.04.business-roles] | rs.04.business-roles | The business role catalogue: browsing, filtering and creating draft roles. |
+| User manual | Role page: definition, versions and gate decisions [page rs.04.role-detail] | rs.04.role-detail | Editing a role, creating a new version and recording gate decisions. |
+| User manual | Access profiles [page rs.04.access-profiles] | rs.04.access-profiles | Bundling the entitlements of one application into a profile. |
+| User manual | Eligibility [page rs.04.eligibility] | rs.04.eligibility | The eligibility matrix and eligibility rules. |
+| User manual | Birthright access [page rs.04.birthright-access] | rs.04.birthright-access | How tier 1 and tier 2 birthright roles are granted automatically through eligibility rules. |
+| User manual | Lifecycle simulation (joiner, mover, leaver) [page rs.04.lifecycle-simulation] | rs.04.lifecycle-simulation | Simulating role assignments for joiner, mover, leaver, rejoiner, legal-entity change and role retirement. |
+| User manual | Role mining [page rs.04.role-mining] | rs.04.role-mining | Screen reference for role mining: candidates, outliers, sensitive access and limitations. |
+| User manual | Promote a mining candidate to a draft role [page rs.04.promote-a-candidate] | rs.04.promote-a-candidate | Turning a recommendation into a draft role, and the rules that refuse it. |
+| User manual | Technical roles [page rs.04.technical-roles] | rs.04.technical-roles | Exploring imported technical roles and mapping them to access profiles. |
+| User manual | Access findings (reconciliation) [page rs.04.access-findings] | rs.04.access-findings | Intended versus observed access and recording how each finding is resolved. |
+| User manual | Segregation of duties [page rs.04.segregation-of-duties] | rs.04.segregation-of-duties | SoD rules and findings. |
+| User manual | Responsibilities (governance register) [page rs.04.responsibilities] | rs.04.responsibilities | Naming accountable owners per domain, application and role, and mapping sign-ins to governance parties. |
+| User manual | Approvals and publication readiness [page rs.04.approvals-and-publication] | rs.04.approvals-and-publication | The gate path from request to publication, who may decide each gate and why typed approvals do not count. |
+| User manual | Imports [page rs.04.imports] | rs.04.imports | Bringing HR, access and SAP extracts into a project, and what a re-import changes. |
+| User manual | Design Workbook (offline review and bulk edit) [page rs.04.design-workbook] | rs.04.design-workbook | Downloading the role design as an Excel workbook, editing it offline and applying it again. |
+| User manual | Data quality [page rs.04.data-quality] | rs.04.data-quality | Reviewing validation issues and quarantined rows, with the meaning of every rule code. |
+| User manual | Reports and publishing [page rs.04.reports-and-publishing] | rs.04.reports-and-publishing | Generating Excel reports and the IGA package, verifying evidence, downloading and publishing. |
+| User manual | Reports for you [page rs.04.reports-for-you] | rs.04.reports-for-you | The reports you may download: those addressed to you and shared reports for your access role. |
+| User manual | Audit trail [page rs.04.audit-trail] | rs.04.audit-trail | The append-only, hash-chained record of events, decisions and design changes, and how to search it. |
+| User manual | Project and members [page rs.04.project-and-members] | rs.04.project-and-members | Opening, creating and archiving projects, managing members and moving the evaluation date. |
+| User manual | My access [page rs.04.my-access] | rs.04.my-access | Your identity, access roles, governance party and permissions, with the reason for each. |
+| User manual | Notifications [page rs.04.notifications] | rs.04.notifications | Assignments, decisions and changes in the open project that concern you. |
+| User manual | RBAC mapping [page rs.04.rbac-mapping] | rs.04.rbac-mapping | The read-only role to profile to entitlement mapping, with governance stage and implementation evidence. |
+| User manual | Worked example: a joiner and a mover in a manufacturing company [page rs.04.example-joiner-and-mover] | rs.04.example-joiner-and-mover | End-to-end example from HR and SAP extracts to an approved role model, using synthetic data. |
+| Integration guide | Import file formats [page rs.05.import-file-formats] | rs.05.import-file-formats | The source categories Role Studio recognises in CSV and Excel extracts, with their required fields. |
+| Integration guide | SAP role extracts [page rs.05.sap-role-extracts] | rs.05.sap-role-extracts | Preparing SAP role and user extracts (AGR and USR tables) and importing them with a system id. |
+| Integration guide | HR extracts [page rs.05.hr-extracts] | rs.05.hr-extracts | Preparing workforce extracts in the SuccessFactors-style structure Role Studio expects. |
+| Integration guide | Matching accounts to people [page rs.05.account-correlation] | rs.05.account-correlation | How accounts in application extracts are linked to people, and how to improve the match. |
+| Integration guide | Vendor-neutral IGA package [page rs.05.iga-package] | rs.05.iga-package | The vendor-neutral IGA package: what it contains and how implementers use it. |
+| Integration guide | Prepare HR and access data for a Mac project [page rs.05.macos-data-preparation] | rs.05.macos-data-preparation | The minimum HR and access extracts a role engineering project needs, the key that links them, the values Role Studio interprets, and a checklist for the people who produce the extracts. |
+| Integration guide | Import field reference [page rs.05.macos-import-field-reference] | rs.05.macos-import-field-reference | File types, encodings, dates and size limits Role Studio reads, the checks on every row, the messages a file can produce, and the fields of the HR catalogue and access categories. |
+| Administration | Access roles and permissions [page rs.06.access-roles] | rs.06.access-roles | The access roles of Role Studio and what each may do, generated from the product's policy. |
+| Administration | Data folder and backup on a Mac [page rs.06.macos-data-folder-and-backup] | rs.06.macos-data-folder-and-backup | Where Role Studio keeps data on a Mac, how to back it up and restore it, and how to delete it. |
+| Security and privacy | Security and privacy on a Mac [page rs.07.macos-security-and-privacy] | rs.07.macos-security-and-privacy | What Role Studio protects on a Mac and what the Mac should have in place before real data is used. |
+| Security and privacy | Data handling and synthetic data [page rs.07.data-handling] | rs.07.data-handling | How workforce and access data moves through Role Studio, what leaves it, and how it is removed. |
+| Security and privacy | Security and compliance control mapping for Role Studio macOS 1.4.0 [page rs.07.macos-control-mapping] | rs.07.macos-control-mapping | Which ISO/IEC 27001:2022 Annex A controls Role Studio macOS 1.4.0 supports, what remains your responsibility, and how they relate to the GDPR, NIS2 and NIST CSF 2.0. |
+| Operations and troubleshooting | Start-up and service messages on a Mac [page rs.08.macos-start-up-messages] | rs.08.macos-start-up-messages | Every message Role Studio shows when it cannot start or its local service stops, with what to do. |
+| Operations and troubleshooting | Log file and support information on a Mac [page rs.08.macos-log-file] | rs.08.macos-log-file | Finding the log file, what it contains and what to send to your IAM team. |
+| Operations and troubleshooting | Common errors in the application [page rs.08.common-errors] | rs.08.common-errors | How to read Role Studio's messages, and the messages you are most likely to meet with what to do. |
+| Operations and troubleshooting | Performance guidance [page rs.08.performance] | rs.08.performance | The data volumes Role Studio has been measured with, and how to keep large projects manageable. |
+| Technical reference | Menus and keyboard shortcuts on a Mac [page rs.09.macos-menus-and-shortcuts] | rs.09.macos-menus-and-shortcuts | Every menu command and keyboard shortcut of the macOS edition. |
+| Technical reference | Navigation map [page rs.09.navigation-map] | rs.09.navigation-map | Every page of Role Studio, where it sits in the navigation and the permission it needs. |
+| Technical reference | Data model [page rs.09.data-model] | rs.09.data-model | The access model, people and eligibility, role versions and governance that Role Studio works with. |
+| Technical reference | Configuration reference [page rs.09.workspace-configuration] | rs.09.workspace-configuration | What can be configured in Role Studio macOS, in the application and by IT administrators. |
+| Technical reference | Role mining methods and their limits [page rs.09.algorithms-and-limitations] | rs.09.algorithms-and-limitations | How role mining, access comparison and simulation behave, and what limits their results. |
+| Technical reference | Design Workbook sheets [page rs.09.design-workbook-sheets] | rs.09.design-workbook-sheets | The editable sheets of the Design Workbook, column by column, with the columns that must be filled and what to enter. |
+| Release documentation | Role Studio macOS 1.4.0 release notes [page rs.10.macos-1-4-0-release-notes] | rs.10.macos-1-4-0-release-notes | What is new in Role Studio macOS 1.4.0 and its known limitations. |
+| Release documentation | Version compatibility [page rs.10.compatibility] | rs.10.compatibility | Supported macOS versions and hardware, and how projects from earlier versions are treated. |
+| Release documentation | Known limitations [page rs.10.known-limitations] | rs.10.known-limitations | What Role Studio macOS 1.4.0 does not do, or does only within limits, and what to do instead. |
+| Release documentation | Upgrade guidance [page rs.10.upgrade-guidance] | rs.10.upgrade-guidance | Which upgrade procedure to follow, and what to check before and after an upgrade. |
